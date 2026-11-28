@@ -1,9 +1,16 @@
 {
-  "asof": "2026-11-28 02:00:57",
+  "asof": "2026-11-29 02:01:05",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Florida man got Home Depot to refund him $149K for hundreds of products he never sent back — faces 20 years in prison",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 28 Nov 2026 17:00:00 +0000",
+      "url": "https://finance.yahoo.com/small-business/articles/florida-man-got-home-depot-170000595.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Is Home Depot Stock Outperforming the S&amp;P 500?",
       "publisher": "Yahoo Finance",
@@ -47,38 +54,17 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot vs. Williams-Sonoma: Which Stock Holds More Promise?",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 11:38:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-williams-sonoma-113800868.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot Is Down 23% From Its High. Here's Why I'd Hold It for a Decade.",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 09:25:02 +0000",
-      "url": "https://www.fool.com/investing/2026/11/25/home-depot-down-23-from-high-why-i-d-hold-it-for-a-decade/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "13% Upside for Home Depot? Guggenheim Thinks So, and Here’s How",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 08:42:06 +0000",
-      "url": "https://www.tikr.com/blog/13-upside-for-home-depot-guggenheim-thinks-so-and-heres-how?ref=yahoofinance&amp;tlnk=yf-261125-hq26cvcv&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot Has Raised Its Dividend 17 Straight Years. Here's What $10,000 Invested Pays Annually.",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 08:35:02 +0000",
-      "url": "https://www.fool.com/investing/2026/11/25/home-depot-has-raised-its-dividend-17-straight-years-here-s-what-usd10-000-invested-pays-annually/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Walmart Soars 10% in a Month as Tech Sinks. Michael Burry Calls It One of the Market’s “Generals”",
       "publisher": "Yahoo Finance",
       "published": "Thu, 26 Nov 2026 09:09:12 +0000",
       "url": "https://www.tikr.com/blog/walmart-soars-10-in-a-month-as-tech-sinks-michael-burry-calls-it-one-of-the-markets-generals?ref=yahoofinance&amp;tlnk=yf-261126-h2xh8829&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 28 Nov 2026 13:00:43 +0000",
+      "url": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -117,5 +103,5 @@
       "src": "yahoo-rss"
     }
   ],
-  "count": 16
+  "count": 14
 }
