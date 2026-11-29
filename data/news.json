@@ -1,9 +1,16 @@
 {
-  "asof": "2026-11-29 02:01:05",
+  "asof": "2026-11-30 02:01:08",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 28 Nov 2026 18:20:02 +0000",
+      "url": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Florida man got Home Depot to refund him $149K for hundreds of products he never sent back — faces 20 years in prison",
       "publisher": "Yahoo Finance",
@@ -86,13 +93,6 @@
       "publisher": "Yahoo Finance",
       "published": "Wed, 25 Nov 2026 20:17:45 +0000",
       "url": "https://247wallst.com/investing/2026/11/25/how-much-youd-need-in-dividend-stocks-to-generate-5000-a-month-in-passive-income/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "How To Avoid Turning Holiday Shopping Into A Yearlong Debt Trap",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 12:00:56 +0000",
-      "url": "https://finance.yahoo.com/m/17643985-e4fc-388e-a94b-ad64c46ca5ad/how-to-avoid-turning-holiday.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
