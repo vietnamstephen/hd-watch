@@ -1,19 +1,19 @@
 {
  "source": "walmart.com/reviews?sort=rating-asc",
- "captured_at": "2026-11-30",
+ "captured_at": "2026-12-01",
  "note": "差评样本取自每个商品「最低分优先」前 2 页；痛点主题由关键词表对 1–2 星正文命中统计，仅供定性参考。",
  "products": [
   {
    "avg_rating": 4.7,
-   "total_reviews": 8416,
+   "total_reviews": 8427,
    "with_text": 1920,
    "recommended_pct": 95,
    "dist_n": {
-    "1": 285,
-    "2": 93,
+    "1": 286,
+    "2": 94,
     "3": 186,
     "4": 554,
-    "5": 7298
+    "5": 7307
    },
    "dist_pct": {
     "1": 3,
@@ -147,25 +147,18 @@
    },
    "top_positive": {
     "rating": 5,
-    "title": "",
-    "text": "Perfect fit for our little townhome and the back porch area we are given to use. I love how easily it all folds up and how compact it looks when stacked together! Makes it easy to bring inside for those torrential rainy days. Great price, great quality, happy customer!",
-    "date": "6/10/2025",
-    "helpful": 12
+    "title": "best bistro set",
+    "text": "there is absolutely no assembly required. you simply open the chairs, and the table just opens and snaps in place. Perfect! the chairs are sturdy and comfortable, the table is made of a beautiful thick glass. it's nicely assembled and seems to be good quality and the price was amazing. it was shipped quickly to my home from Walmart. I've wanted a little Bistro Set like this for years and so happy I chose to get this set. I have my coffee on the porch every morning now. very easy to clean the chairs, the table is easy to wipe off and it will be very easy to store for the winter because there's no disassembly required, just fold it up and store.",
+    "date": "7/15/2025",
+    "helpful": 15
    },
    "neg_samples": [
     {
      "rating": 1,
      "title": "",
-     "text": "i ordered a tan one and a red one both as presents to people. and the tan one when they opened it today a chair was broken.",
-     "date": "7/27/2025",
-     "helpful": 2
-    },
-    {
-     "rating": 1,
-     "title": "Another damaged product…",
-     "text": "It came with deep gouges in the arms of the chairs.",
-     "date": "5/22/2025",
-     "helpful": 2
+     "text": "I ordered beige and got navy blue",
+     "date": "10/27/2026",
+     "helpful": 0
     },
     {
      "rating": 1,
@@ -183,9 +176,9 @@
     },
     {
      "rating": 1,
-     "title": "no way to deal with damage to one of three pieces",
-     "text": "the small table was crushed in on one segment... the chairs are fine. Id like to have the table replaced, but there doesn't appear to be anyway to initiate partial replacements and know way to chat with a representative about this order.",
-     "date": "4/10/2026",
+     "title": "",
+     "text": "black was delivered and i ask for teal. it's very clear I ordered teal. now I have to figure out how I'm going to return it. Way to heavy for me to load in my car.",
+     "date": "4/22/2026",
      "helpful": 0
     },
     {
@@ -212,30 +205,58 @@
     {
      "rating": 1,
      "title": "",
-     "text": "black was delivered and i ask for teal. it's very clear I ordered teal. now I have to figure out how I'm going to return it. Way to heavy for me to load in my car.",
-     "date": "4/22/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
      "text": "although the frame quality is good, the fabric stiching is not. its already starting to tear and we have only sat on it for a 5 -10 times. we are all under the waight limit for this product.",
      "date": "7/2/2025",
      "helpful": 7
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "The chairs was ok the table was broke",
-     "date": "8/21/2025",
+     "title": "Breaks easily poorly made.",
+     "text": "Chair broke in 1 week",
+     "date": "7/24/2025",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "Disappointed",
+     "text": "I never received the item. According to the picture the driver took, it was delivered to the wrong address",
+     "date": "8/11/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Non receipt of set",
-     "text": "Never received delivery",
-     "date": "8/13/2025",
+     "title": "",
+     "text": "Never received it….",
+     "date": "5/8/2026",
      "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "On aug 2, I paid over $********* for an item that was supposed to arrived on 09AUG, then delayed until 11 aug, promised to be delivered in the morning of 12 aug. and its 10AM and my package hasn't not arrived. I have made several calls to customer services and seems like no one know what they are doing.",
+     "date": "8/12/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "They want a review . Whenever I feel I'm right on the price that I'm supposed to get. Whenever I ask for a manager they always say she's not there . Well why is she a manager if she's not there she's never there . They're hypocrites because on the app it says you can go into the store and get that item for certain price. Then when you get there they say you have to order it online. Well if it's saying that I can get it in the store why is it telling me to go to a certain aisle. That's what I asked for the manager. And that's what they say she's not there .",
+     "date": "8/14/2025",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "My package box came opened. Nothing was damaged but the box was open upon arrival.",
+     "date": "8/10/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "ORST DELIVERY EXPERIENCE-CAME BROKEN -GLASS EVERYWHERE AND STEPPED ON IHE GLAS",
+     "date": "3/28/2025",
+     "helpful": 2
     },
     {
      "rating": 1,
@@ -243,13 +264,6 @@
      "text": "Been trying for a month to get my two year warranty to get my chairs replaced because they are ripping nobody can seem to find the number to get a hold of the company. I have tried contacting Walmart at least five times.. do not purchase. These only lasted three months and rarely even get used..",
      "date": "1/16/2026",
      "helpful": 2
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "I thought I liked it until I noticed one of my chairs is tearing by the seat only less than 2 weeks after i received it. I weigh less than 120 lbs. Ive been working with Walmart about getting a replacement but we will see. Can't recommend this item",
-     "date": "8/10/2025",
-     "helpful": 3
     },
     {
      "rating": 1,
@@ -267,30 +281,16 @@
     },
     {
      "rating": 1,
-     "title": "Very disappointing",
-     "text": "The material on the chairs is already coming apart after 2 weeks of using them. we are not large people.",
-     "date": "8/17/2025",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Used for 5 days & the seams are coming apart on the chairs. I weigh 115 lbs, so I can't be to heavy for them.",
-     "date": "9/16/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Material for the chairs will easily rip",
-     "text": "Didn't have it a week and notice one of the chairs started tearing. Looks great table perfect size the material easily rips.",
-     "date": "10/18/2025",
+     "title": "Customer not satisfied",
+     "text": "Table crack when taken out the box been waiting for someone to pick and still to this date no one come I want a refund",
+     "date": "11/4/2025",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "my chairs started falling apart in rhe threads in 2 weeks.",
-     "date": "10/26/2025",
+     "text": "the chair seats are coming apart at the seams, both chairs. can I get return?",
+     "date": "1/5/2026",
      "helpful": 0
     }
    ],
@@ -298,7 +298,7 @@
    "title": "Mainstays Albany Lane 3-Piece Outdoor Bistro Set, Red",
    "short": "Mainstays Albany Lane 3-Piece Outdoor Bistro Set, Red",
    "rating": 4.7,
-   "reviews": 8396.0,
+   "reviews": 8411.0,
    "image": "https://i5.walmartimages.com/seo/Mainstays-Albany-Lane-3-Piece-Bistro-Set-Red_ae36779d-1237-467f-b746-e667507d65ad.415208dc9acd312775204a774a318807.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "patio_set",
    "cat_label_zh": "成套家具",
@@ -408,6 +408,12 @@
    ],
    "bullets": [
     {
+     "polarity": "Neutral",
+     "pill": "Guides",
+     "aspect": "assembly instructions",
+     "summary": "Documentation aids assembly, but some packages lack manuals or hardware."
+    },
+    {
      "polarity": "Positive",
      "pill": "Great value for money",
      "aspect": "value for money",
@@ -430,12 +436,6 @@
      "pill": "Very comfortable seating",
      "aspect": "seating comfort",
      "summary": "The cushions provide thick, supportive padding for lounging and naps."
-    },
-    {
-     "polarity": "Neutral",
-     "pill": "Guides",
-     "aspect": "assembly instructions",
-     "summary": "Documentation aids assembly, but some packages lack manuals or hardware."
     }
    ],
    "top_negative": {
@@ -462,10 +462,45 @@
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "I love this set. However one of the frame pieces was snapped when we received this item. Unfortunately we didn’t realize this until we had put together the other chair and almost finished with this one. Contacted customer service and they want me to return the whole set… after building it or give me 5% of the cost back. Ummm 27.50 doesn’t cover an unusable chair. I’d like a replacement piece or chair",
-     "date": "6/17/2023",
+     "title": "Missing chair parts",
+     "text": "Bought this as a whole set with chairs. The chairs were missing the main seat parts. I received more replacement but have waited over 2 months for the 2nd chair. Still have no idea when it will come in & Better Homes & Garden doesn't know either. So disappointed!! Please, help!",
+     "date": "3/31/2026",
+     "helpful": 2
+    },
+    {
+     "rating": 1,
+     "title": "Disappointed in Customer Service",
+     "text": "This item was very challenging to put together as nothing lined up. Its together as best as possible and is decent so far. The star review is for the customer service. One of the sodes is damaged so I called to see if they would refund a discount amount off. i was told by 6 different people that it would be processed. Not once was anything processed, I was bounced around. Finally came to the resolution that I would have to return the whole thing and just get a full refund. Its a shame that they would rather lose a sale then give a small discount off. I wont purchase anything large or furniture again from WalMart.",
+     "date": "9/14/2024",
+     "helpful": 3
+    },
+    {
+     "rating": 1,
+     "title": "?",
+     "text": "This item was returned on the 9th of September and I have yet to receive my refund. I called Pilot and requested that it be sent back due to quality of other items ordered from this collection. It has been confirmed by Walmart that it has been received. I am forced to make payments on my credit card for items that have been returned. Can this please be corrected . Thank you",
+     "date": "9/26/2022",
+     "helpful": 3
+    },
+    {
+     "rating": 1,
+     "title": "Worst customer service",
+     "text": "I will never order a large furniture item from Walmart again. After the couch coming slightly damaged- I was given no resolution but to return the whole couch. Three separate chat representatives told me a replacement couch was coming in each time. I would get back on the new representative would say no couch was ordered. The slightly damaged couch was picked up and now I can get no couch even after a representative told me I could place a new order. I am shocked at the horrible customer service I have received through this ordeal. Walmart does not stand by their products or their customer service representatives. I will continue with Amazon prime as this has not been rectified and the customer service representative have no idea what they're doing besides providing false promises.",
+     "date": "9/16/2025",
      "helpful": 4
+    },
+    {
+     "rating": 1,
+     "title": "Horrible experience",
+     "text": "One of the chairs has a broken base so it does not spin correctly. We did not know this until the chairs were assembled. The only solution is for us to send back both chairs, despite the fact that only one is broken. We spent quite a bit of time assembling them and it's very frustrating that the only solution is for us to return both. This is our first time with a large Walmart purchase and after working with their customer service, it will be our last time. 60 minutes and I was offered a $15 promo code in place of a $300 broken chair. The one working chair is lovely but it's not worth the hassle.",
+     "date": "5/13/2023",
+     "helpful": 7
+    },
+    {
+     "rating": 1,
+     "title": "Lousy Customer Service.",
+     "text": "Horrid customer service by Walmart. I purchased this set and it was just delivered. Put it together. Decided to get the matching coach. Noticed the price dropped. Contacted Walmart for a price adjustment and was told NO! WOW they no longer price match. It hasn’t even been two weeks since ordered and that doesn’t shipping time since order. Nice set of furniture that I overpaid for.",
+     "date": "3/20/2023",
+     "helpful": 10
     },
     {
      "rating": 1,
@@ -483,6 +518,13 @@
     },
     {
      "rating": 1,
+     "title": "DO NOT BUY",
+     "text": "Warning!! Do not order this or any other large item from Walmart. It's been a nightmare trying to return the items which were received damaged. We ordered the sofa, nesting tables and the 2 swivel chairs which all came as a set. The frame of one chair was bent so badly we could barely put it together and once we did it was unsafe to sit in. Also one of the sofa cushions had a giant slash in it like it had been cut with a knife (the box was not damaged and I did not use anything sharp to open the box). I did not want to return them and asked for replacements but customer service kept telling me different stories. One person said I could get a replacement chair and a cushion, the next person said I couldn't then returned everything when I didn't want to return them. Then the chairs sold out and they said they would send me a replacement sofa but could not guaranteed the chairs would ever be back in stock so I agreed to return the entire set and the customer service person I was talking to said they had processed the return. Then out of the blue they tried to ship me another sofa which I had to cancel myself through the shipping company. After a month of this headache I returned everything via the shipping method and company Walmart chose. Now Walmart is saying I only returned the sofa set and refuses to refund me for the chairs which were returned along with the sofa. I literally helped the driver load all of the items into his truck! I have even spoken with the shipping company and they assured me they received all of the pieces, including the chairs, and turned them over to Walmart the following day. Walmart is still refusing to refund my money and is no longer answering my emails to customer service. I know this is a popular item with Instagram influencers and my experience has proved that Walmart doesn't care about its normal customers only those that advertise for them.",
+     "date": "7/13/2024",
+     "helpful": 3
+    },
+    {
+     "rating": 1,
      "title": "Very disappointing",
      "text": "The item was damaged. The calling and talking with someone for picking up the item, was a joke. Very disappointing as I love the swivel chairs and wanted it all set up for the weekend. Now I have to haul it in myself as it seemed much too difficult for the customer rep to figure it out. I don't think I'll waste my time on ordering again.",
      "date": "6/13/2025",
@@ -490,10 +532,24 @@
     },
     {
      "rating": 1,
-     "title": "Horrible service",
-     "text": "The sofa came broken. When I called they said I had to repackage (almost impossible) and return before they will send a replacement. First the box is huge and heavy and second I don't have vehicle large enough to bring it back. Finally the CSR said he could send me a return slip and someone would be in touch to pick it up. Again, I needed this set for a party I was having… and I haven't even heard from the trucking company to pick it up and it's been 3 days. I also sent an email 3 days ago for help and haven't heard back. The Walmart customer service is horrendous!!! I'm actually not sure what to do at this point.",
-     "date": "8/31/2022",
-     "helpful": 24
+     "title": "Not Worth the Hassle…",
+     "text": "This patio sofa arrived in a box that was torn up and damaged, then wrapped in black plastic to try to cover the damage. Of course the sofa inside was also damaged and needed to be returned. It took 3 different attempts to return because Walmart kept sending UPS ground instead of freight despite multiple calls to try to get the correct truck. After one of the UPS ground carriers angrily managed to get the box in his truck, I have yet to receive my refund. It's been 2 months. I would not recommend this headache to anyone.",
+     "date": "11/12/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Buy something else!",
+     "text": "This item arrived extremely damaged. The right arm piece was warped and bent, which did not allow me to attach it to the chair itself. The chair arm should lay flat against the backing. I saw this chair set all over social media ; however, it truly is not worth your money. Ended up returning and will not reorder.",
+     "date": "4/20/2025",
+     "helpful": 2
+    },
+    {
+     "rating": 1,
+     "title": "Need replacement part. They won't send",
+     "text": "Please send me the right piece!! I would give this a 5 star but I can't get the warranty dept to send me the correct piece. Purchased the sofa last summer and love it purchased the chairs April 1 2023. Began putting them together. One chair was great. The other chair…the back piece and LEFT arm were bent. Called the 1800 number and 6 days later had the replacement parts. Great!! Unfortunately they sent me a right arm instead of a LEFT arm. I have called and sent an email but now I can't get them to dispatch a LEFT arm. They said they did. Their system may say left but I have a right arm and can't put the other chair together. Could someone respond to me please. Just send me the left arm! LEFT arm NEEDED. Thank you",
+     "date": "4/21/2023",
+     "helpful": 2
     },
     {
      "rating": 1,
@@ -511,87 +567,10 @@
     },
     {
      "rating": 1,
-     "title": "Nightmare return experience",
-     "text": "We received this product and it was damaged. We started the replacement process and then they lost our item. It's been almost a month. We still do not have a new item and have not received a refund. This process has been a nightmare.",
-     "date": "7/26/2023",
+     "title": "Completely dissatisfied and unlike Walmart",
+     "text": "This item is nice but the boxes arrived damaged and It had a hole on the back of it. I tried several times reaching out to exchange it but I got nothing. They were supposed to send me another set and I received nothing. I am so disappointed with the customer service. I sent several follow up emails and here it is September and I am still waiting. I ordered this set in April. I have never had an issue with Walmart customer service until now. Utterly ridiculous.",
+     "date": "9/17/2023",
      "helpful": 2
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Because it came damaged - it actually looked like it had been already returned once since the box was so taped up - no excuses for the Murphy store to send that product out for delivery. It came in someones mini-van and they asked us to help unload.",
-     "date": "2/19/2023",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Lack of integrity.",
-     "text": "I'm sure the product is OK. Walmart really dropped the ball on this order. The online store said one was available locally but when it came time to pick it up the store tried to sell me a dirty, wet, already put together set. Not much integrity for this transaction. Then it was listed as returned because I didn't pick it up giving me a bad reputation. At least I got a refund. I still turned around an ordered a different set online from Walmart. We would have liked to have had this one.",
-     "date": "4/17/2021",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "DAMAGED with NO refund or replacement- AWFUL",
-     "text": "DONT BUY THIS! Item arrived damaged with no box, bent and ripped pieces, not even enough parts to assemble as box was destroyed so incomplete set due to shipping. Called customer service and they are awful. Took 2 days of 4 hrs trying to get someone to help, even manager offered no help. Said it was a shipping issue so call Pilot to file a claim or file claim with Amex! Would take no responsibility for damage. Wouldn't refund me, send me replacement and said I would have to repurchase— although item is now SOLD OUT and $200 more than the sale price I paid. So I'm out $500 with no recourse as they can't help! Makes NO sense. I bought the gliders too for a set so bone out the money and wouldn't have bought chairs if I couldn't get missing couch. I don't understand how Walmart can do nothing, although reviews from others say same thing. I was told I couldn't return to the store wither so am at a loss. Pilot was purchased by Maersk so my attempts to reach out to them have been unanswered. To add insult to injury, Walmart sends me customer service review about my refund which I haven't received!!! The Walmart chatbot and email requests for help also go unanswered. I can't believe it! I have pics of the damaged item but they don't care to see. They say there's nothing they can do!!! Shameful! Don't waste your money or time!",
-     "date": "9/8/2023",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Damaged product",
-     "text": "Purchased the set put chairs together and they are beautiful! Went to put the sofa together and the back panel was bent. I called the customer service dept and they said they could replace the panel but it was on back order for at least 3 months. They said call the store that they are just the warranty dept. Called the store and they told me to bring it in! That's impossible!!! Too big! I'm waiting for a call back now.",
-     "date": "4/26/2023",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Not quality furniture. You get what you pay for!",
-     "text": "Not happy the furniture is not aligned. Missing pieces too.",
-     "date": "5/30/2021",
-     "helpful": 2
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Received half of it and it was damaged. Have yet to receive the rest of it and it's 5 days past the scheduled delivery.",
-     "date": "6/11/2023",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "DAMAGED PRODUCT AND TERRIBLE CUSTOMER CARE",
-     "text": "VERY DISSAPOINTED IN THE CUSTOMER SERVICE CARE I RECEIVED. THE SWIVEL CHAIRS WERE RECEIVED DAMAGED AND WHEN I CALLED 2 DIFFERENT TIMES AND SPOKE TO 3 DIFFRENT PEOPLE I WAS LIED TO AND HUNG UP ON.",
-     "date": "4/22/2024",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Price Adjust",
-     "text": "This item is nice.. however when the price dropped $100, walmart would not price adjust for me even though I had just purchased the item less than 30 days. They put me through the hassle of returning and repurchasing. Walmart.. do better!!!!",
-     "date": "5/31/2023",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Shipping took forever and we could not get an update on location or ETA. Missed work multiple days because of the faulty shipping and we had to be present when delivered. When it arrived one of the chairs was damaged due to warehouse handling.",
-     "date": "8/1/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "DO NOT BUY",
-     "text": "I would never buy another piece of this furniture. Screw wholes don't line up. Then you can't get tightened down once you push and pull to get them to. It's awful@.",
-     "date": "5/11/2024",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "not worth the trouble",
-     "text": "ordere the set. only got the 2 chairs. walmart cant help with missing couch bc order fulfillment by outside freight. now i have partially furnished porch and had to open duspute with my bank. what a mess.",
-     "date": "5/27/2023",
-     "helpful": 0
     }
    ],
    "id": "18974664688",
@@ -603,19 +582,19 @@
    "cat": "patio_set",
    "cat_label_zh": "成套家具",
    "cat_label_en": "Patio Sets",
-   "url": "https://www.walmart.com/ip/Better-Homes-Gardens-River-Oaks-Outdoor-5-Piece-Wicker-Conversation-Set-with-Patio-Cover-Natural/18974664688?classType=VARIANT&athbdg=L1105"
+   "url": "https://www.walmart.com/ip/Better-Homes-Gardens-River-Oaks-Outdoor-5-Piece-Wicker-Conversation-Set-with-Patio-Cover-Natural/18974664688?classType=VARIANT"
   },
   {
    "avg_rating": 4,
-   "total_reviews": 1384,
-   "with_text": 292,
+   "total_reviews": 1409,
+   "with_text": 300,
    "recommended_pct": 74,
    "dist_n": {
-    "1": 210,
-    "2": 71,
-    "3": 82,
-    "4": 161,
-    "5": 860
+    "1": 218,
+    "2": 72,
+    "3": 83,
+    "4": 163,
+    "5": 873
    },
    "dist_pct": {
     "1": 15,
@@ -696,18 +675,6 @@
    ],
    "bullets": [
     {
-     "polarity": "Negative",
-     "pill": "Loose screws",
-     "aspect": "screw quality",
-     "summary": "Screws may not provide a secure hold over time."
-    },
-    {
-     "polarity": "Negative",
-     "pill": "Dented top surface",
-     "aspect": "top surface",
-     "summary": "The item arrived with dents, bumps, and misalignment."
-    },
-    {
      "polarity": "Positive",
      "pill": "Robust build sturdiness",
      "aspect": "sturdiness",
@@ -730,6 +697,18 @@
      "pill": "Affordable price point",
      "aspect": "value for money",
      "summary": "Offers good quality at lower cost."
+    },
+    {
+     "polarity": "Negative",
+     "pill": "Loose screws",
+     "aspect": "screw quality",
+     "summary": "Screws may not provide a secure hold over time."
+    },
+    {
+     "polarity": "Negative",
+     "pill": "Dented top surface",
+     "aspect": "top surface",
+     "summary": "The item arrived with dents, bumps, and misalignment."
     }
    ],
    "top_negative": {
@@ -791,6 +770,13 @@
     },
     {
      "rating": 1,
+     "title": "Thin and fragile",
+     "text": "The table is very thin and fragile. Seems as though it might cave in",
+     "date": "11/2/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
      "title": "Table has hole it in!",
      "text": "No star!! My table has a hole on it!!! How am I suppose to do my dinner party tomorrow now??? There's no holes in package so not shipping fault!!!",
      "date": "4/13/2025",
@@ -801,6 +787,13 @@
      "title": "",
      "text": "Came bent up on the corners",
      "date": "4/19/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Table was damaged when we took it out of the box.",
+     "date": "11/22/2026",
      "helpful": 0
     },
     {
@@ -819,23 +812,23 @@
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "Table is flimsy. When it arrived there were stress fractures and indentations all over (looked like fatty tumors). I would not trust it to support anything. Returning.",
-     "date": "11/12/2026",
+     "title": "Arrived Damaged",
+     "text": "Ordered 2 of these and 1 of two came damaged. Had to return to Fedex to get a new one shipped, the new one also arrived damaged. They need to find a better way to ship these.",
+     "date": "10/12/2025",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "No legs came with table and only half of the top came in",
-     "date": "11/11/2026",
+     "text": "Folding table I asked for two white tables and received one color and the other another color. Very bad experience! I called and stated I would get it replaced and no replacement til the moment",
+     "date": "11/5/2025",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "Dents on top of tables",
-     "date": "11/12/2026",
+     "title": "NO HANDLE TO CARRY WITH",
+     "text": "I does not have a handle to carry it with which makes it hard to transport. The poto looks like it has a handle but it didn't come with one.",
+     "date": "11/6/2025",
      "helpful": 0
     },
     {
@@ -847,23 +840,30 @@
     },
     {
      "rating": 1,
-     "title": "Would not recommend.",
-     "text": "Less than acceptable in stability. Need to return this item.",
-     "date": "11/27/2025",
+     "title": "",
+     "text": "Table broke immediately on first use",
+     "date": "10/26/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "table is damaged",
+     "text": "",
+     "date": "9/25/2025",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Very cheap quality! Waste money dont buy it!",
-     "date": "1/4/2026",
+     "text": "Table was too flimsy",
+     "date": "11/25/2025",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "no screws!",
-     "text": "the screws were out and the ones that were in it fell out!",
-     "date": "11/11/2025",
+     "title": "damaged",
+     "text": "came damaged",
+     "date": "4/10/2025",
      "helpful": 0
     }
    ],
@@ -871,7 +871,7 @@
    "title": "Leumius 6 Foot Folding Table,Indoor Outdoor Folding Table,White",
    "short": "Leumius 6 Foot Folding Table,Indoor Outdoor Folding Table,White",
    "rating": 4.0,
-   "reviews": 1360.0,
+   "reviews": 1382.0,
    "image": "https://i5.walmartimages.com/seo/6-Foot-Folding-Table-Indoor-Outdoor-Folding-Table-White_e01b4412-539a-4c5d-9736-b28e9e4881db.a0031ccf47a05763dd92c415961e7969.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "mix_match",
    "cat_label_zh": "单件组合家具",
@@ -879,272 +879,264 @@
    "url": "https://www.walmart.com/ip/6-Foot-Folding-Table-Indoor-Outdoor-Folding-Table-White/14368659472?classType=VARIANT&athbdg=L1300"
   },
   {
-   "avg_rating": 4.6,
-   "total_reviews": 1097,
-   "with_text": 343,
-   "recommended_pct": 75,
+   "avg_rating": 4.7,
+   "total_reviews": 870,
+   "with_text": 169,
+   "recommended_pct": 80,
    "dist_n": {
-    "1": 37,
-    "2": 26,
-    "3": 40,
-    "4": 101,
-    "5": 893
+    "1": 29,
+    "2": 17,
+    "3": 24,
+    "4": 70,
+    "5": 730
    },
    "dist_pct": {
     "1": 3,
     "2": 2,
-    "3": 4,
-    "4": 9,
-    "5": 81
+    "3": 3,
+    "4": 8,
+    "5": 84
    },
    "aspects": [
     {
-     "name": "Ease Of Assembly",
-     "mentions": 88
-    },
-    {
-     "name": "Appearance",
-     "mentions": 67
+     "name": "Seat Comfort",
+     "mentions": 22
     },
     {
      "name": "Sturdiness",
-     "mentions": 67
+     "mentions": 21
     },
     {
      "name": "Value For Money",
-     "mentions": 54
-    },
-    {
-     "name": "For Porch",
      "mentions": 16
     },
     {
      "name": "Build Quality",
-     "mentions": 15
+     "mentions": 11
     },
     {
-     "name": "Seating Comfort",
-     "mentions": 14
-    },
-    {
-     "name": "For Yard Use",
-     "mentions": 13
-    },
-    {
-     "name": "Size",
-     "mentions": 13
-    },
-    {
-     "name": "Backrest",
-     "mentions": 13
-    },
-    {
-     "name": "Material",
+     "name": "Portability",
      "mentions": 8
     },
     {
-     "name": "Seating",
+     "name": "Ease Of Folding",
+     "mentions": 8
+    },
+    {
+     "name": "Lightweight",
      "mentions": 7
     },
     {
-     "name": "Finish Quality",
-     "mentions": 7
-    },
-    {
-     "name": "Plastic Quality",
-     "mentions": 7
-    },
-    {
-     "name": "Durability",
+     "name": "Ease Of Opening",
      "mentions": 6
     },
     {
-     "name": "Packaging",
+     "name": "Color",
      "mentions": 6
     },
     {
-     "name": "Decorative Use",
+     "name": "Ease Of Setup",
      "mentions": 5
     },
     {
-     "name": "Front Door Use",
+     "name": "Side Tray",
+     "mentions": 6
+    },
+    {
+     "name": "For Camping",
      "mentions": 4
+    },
+    {
+     "name": "Functionality",
+     "mentions": 3
+    },
+    {
+     "name": "Carry Handle",
+     "mentions": 3
+    },
+    {
+     "name": "Support",
+     "mentions": 3
+    },
+    {
+     "name": "Side Table",
+     "mentions": 3
     }
    ],
    "bullets": [
     {
-     "polarity": "Positive",
-     "pill": "Sturdy for porch",
-     "aspect": "for porch",
-     "summary": "Suitable for small outdoor spaces with easy setup."
-    },
-    {
-     "polarity": "Positive",
-     "pill": "Affordable price point",
-     "aspect": "value for money",
-     "summary": "Offers great value considering its cost."
-    },
-    {
-     "polarity": "Positive",
-     "pill": "Robust build sturdiness",
-     "aspect": "sturdiness",
-     "summary": "Made with a construction that can hold weight."
-    },
-    {
-     "polarity": "Positive",
-     "pill": "Visually appealing appearance",
-     "aspect": "appearance",
-     "summary": "Has a nice and attractive design."
-    },
-    {
-     "polarity": "Positive",
-     "pill": "Easy to assemble",
-     "aspect": "ease of assembly",
-     "summary": "Most customers found it simple to set up."
-    },
-    {
      "polarity": "Neutral",
-     "pill": "Space efficiency",
-     "aspect": "size",
-     "summary": "Can be ideal for small areas, but also feels cramped for others."
+     "pill": "Tray design",
+     "aspect": "side tray",
+     "summary": "It offers a device slot and convenient layout but limits to 11 lb."
+    },
+    {
+     "polarity": "Positive",
+     "pill": "Reasonable price",
+     "aspect": "value for money",
+     "summary": "The chair delivers good quality relative to its cost."
+    },
+    {
+     "polarity": "Positive",
+     "pill": "Easy foldability",
+     "aspect": "ease of folding",
+     "summary": "The chair collapses and expands smoothly for quick storage."
+    },
+    {
+     "polarity": "Positive",
+     "pill": "Lightweight design",
+     "aspect": "lightweight",
+     "summary": "The chair lifts easily and remains sturdy during transport."
+    },
+    {
+     "polarity": "Positive",
+     "pill": "Spacious supportive seat",
+     "aspect": "seat comfort",
+     "summary": "The chair provides roomy cushioning and alignment while staying lightweight."
+    },
+    {
+     "polarity": "Positive",
+     "pill": "Sturdy construction",
+     "aspect": "sturdiness",
+     "summary": "The chair feels solid and supports weight reliably."
     }
    ],
    "top_negative": {
-    "rating": 1,
-    "title": "not what I was expecting or the way it was handled",
-    "text": "for the price it's not a bad item problem is they don't tell you the entire back is plastic my biggest problem is all the screws on the side or rusting this was put together in June 2026 and I got in touch with Walmart in July I bought two of them paid $50 to put them together not complain about that but I have some pictures that you'll see that shows the plastic the way it was scratched when it got here and the screws that are resting that happened in about 5 weeks so when I got in touch they offered me $15 or I could return them I said to them how do I return them they'd have to be taken apart and that cost me $50 to put together my cost that's fine but I'm not paying someone to take them apart and then they want them back in the same box well the gentleman that put them together took the boxes of the favor to clean up the mess so like I said I'm stuck with two benches that have issues and Walmart's refuses to even return my emails I sent them and I'm a great customer by a lot of stuff never had such an issue for such a little bit of money so what do I do I can't get it back to them because I'm not paying another $50 I will have lost $100 I'm a senior citizen I don't have the answer but I tell you I am so disappointed with Walmart for not following through in this you don't expect to buy something that you pay someone to put it together and have a problem with it and then you got to pay to take it apart and box it up and you're supposed to print out a label I have no printer being a senior citizens tough enough without all this extra stuff to do like I say well I hear from Walmart I doubt it because I still review what I'm saying and if they think it's okay then they'll print it if they don't you won't even read this I'm not even sure who offered me the $15 to keep them it's an insult well you look at the pictures if you notice a lot of people just let them out in the field they're nice to look at but if you look at some of the other pictures you can look on it and you also see rust on this totally disappointed with Walmarts and I guess the company whoever got the first complaint that offered me $15 and then they cut me off and Walmart's cut me off if Walmart's read this and sends me an email saying send it back and then here we go again how do I do that pay $50 again and then put them in the box that I don't have and print out the label that I don't have a printer also you will notice the way this is welded one has a very fine the other are thick weld kind of concerned about thin one as a gentleman who put them together brought it to my attention that could be a concern also",
-    "date": "8/16/2026",
+    "rating": 2,
+    "title": "director chair",
+    "text": "its an okay chair for sitting. The arm rests cushions are woefully thin, the seat is tight but isnt deep enough. When seated the front leg cross braces contact the back of your legs.",
+    "date": "5/6/2026",
     "helpful": 0
    },
    "top_positive": {
     "rating": 5,
     "title": "",
-    "text": "I like the bench because it fits under a tree right where I wanted to put it. I like the finish and the convenience of being able to move it around by myself.",
-    "date": "5/4/2026",
-    "helpful": 3
+    "text": "Comfortable, lightweight, easy to transport and carry. Stable, secure seating, not a flimsy chair. Love the color and the side table. Folding and unfolding the chair was little tricky at first, but easy enough once I got the hang of it.",
+    "date": "7/5/2026",
+    "helpful": 0
    },
    "neg_samples": [
     {
      "rating": 1,
-     "title": "",
-     "text": "The bench arrived in an extremely damaged carton. One end was torn open to the point where the packing material was exposed and coming out. The bench was also damaged with dents, dings, scrapes and scratches where the carton had been compromised. This bench is one of the worst items I have ever purchased. If I could give it 'zero stars' I would. The workmanship is extremely poor. The seams where the individual pieces were joined together were unfinished, lumpy and sharp to the touch.",
-     "date": "7/23/2020",
-     "helpful": 3
-    },
-    {
-     "rating": 1,
-     "title": "Bad material",
-     "text": "The material got rusted in less that a month. The bench is in the garden but according to the pictures and reviews it is water resistant.",
-     "date": "11/11/2023",
-     "helpful": 6
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Defective. Missing parts.",
-     "date": "6/13/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Cheaper bench that arrived with a dangerous flaw",
-     "text": "For the price, this is a nice durable steel bench. It arrived packaged well with Styrofoam and bubble wrap separating the few pieces. The hardware for assembly was packaged in separate sections for easy assembly. The instructions are a little bare, but it is just 8 screws, 8 washers, and 4 nuts. Rubber caps are already in place in the expected corners. The HUGE issue I had was that the top corner on the back piece was pinched, exposing a sharp metal point outside of the cap. This is in a location that someone would likely put their hand to sit down or lay their arm across when sitting down. Because of this, I have to give it a 1 star rating. Since I discovered this after assembly, I just sent the seller feedback and hammered out the pinch. One of the risks of buying online I guess.",
-     "date": "2/7/2022",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Buy American made!",
-     "text": "The seat to this bench is bent on both sides towards the outside. Missing about half the equipment to put it together. Nuts, washers, and bolts. I know someone who bought the same one. There’s included an Allen wrench. Not one in my bag. This is becoming an ongoing problem. Things broken missing parts scratched, faded. Walmart needs to stop using these third-party companies. Not happy whatsoever course it was already all removed from the box. I cannot drive. Use Uber to go anywhere. Not paying for an Uber to take this thing back to Walmart. Trying to find someone with extra parts that can put it together.",
-     "date": "8/19/2024",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Arrived with the side bent in. Returned it",
-     "date": "6/8/2023",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Terrible.",
-     "text": "Rusted terribly after only a month.",
-     "date": "5/12/2023",
+     "title": "Broken Ozark chairs",
+     "text": "I received 2 broken chairs and was suppose to get a refund and never have.",
+     "date": "9/9/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Someone stole it from my porch before I could see it. I am very sad!!!!!",
-     "date": "4/10/2022",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "not what I was expecting or the way it was handled",
-     "text": "for the price it's not a bad item problem is they don't tell you the entire back is plastic my biggest problem is all the screws on the side or rusting this was put together in June 2026 and I got in touch with Walmart in July I bought two of them paid $50 to put them together not complain about that but I have some pictures that you'll see that shows the plastic the way it was scratched when it got here and the screws that are resting that happened in about 5 weeks so when I got in touch they offered me $15 or I could return them I said to them how do I return them they'd have to be taken apart and that cost me $50 to put together my cost that's fine but I'm not paying someone to take them apart and then they want them back in the same box well the gentleman that put them together took the boxes of the favor to clean up the mess so like I said I'm stuck with two benches that have issues and Walmart's refuses to even return my emails I sent them and I'm a great customer by a lot of stuff never had such an issue for such a little bit of money so what do I do I can't get it back to them because I'm not paying another $50 I will have lost $100 I'm a senior citizen I don't have the answer but I tell you I am so disappointed with Walmart for not following through in this you don't expect to buy something that you pay someone to put it together and have a problem with it and then you got to pay to take it apart and box it up and you're supposed to print out a label I have no printer being a senior citizens tough enough without all this extra stuff to do like I say well I hear from Walmart I doubt it because I still review what I'm saying and if they think it's okay then they'll print it if they don't you won't even read this I'm not even sure who offered me the $15 to keep them it's an insult well you look at the pictures if you notice a lot of people just let them out in the field they're nice to look at but if you look at some of the other pictures you can look on it and you also see rust on this totally disappointed with Walmarts and I guess the company whoever got the first complaint that offered me $15 and then they cut me off and Walmart's cut me off if Walmart's read this and sends me an email saying send it back and then here we go again how do I do that pay $50 again and then put them in the box that I don't have and print out the label that I don't have a printer also you will notice the way this is welded one has a very fine the other are thick weld kind of concerned about thin one as a gentleman who put them together brought it to my attention that could be a concern also",
-     "date": "8/16/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "No Walmart return!",
-     "text": "Be aware that if you purchase this item, you can not return it to Walmart! You must pay return shipping to Georgia and a restocking fee. I could find no mention of this policy when I purchased the bench on Walmart.com",
-     "date": "8/1/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "You get what you pay for….",
-     "text": "Such a small bench. Bought it for my neighbor and I honestly don’t think she liked it…. We assembled it for her and she hasn’t put it outside… I am sure because it is so small and not sturdy at all….",
-     "date": "2/6/2026",
+     "text": "Arrived with the fabric ripped!",
+     "date": "7/15/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Missing hardware did not want o return bench, try contacting original seller through email to send me missing hardware but I never got response.",
-     "date": "7/18/2025",
-     "helpful": 3
-    },
-    {
-     "rating": 1,
-     "title": "Bad",
-     "text": "I finally recd my park bench .. was delivered by UPS and they don't know where I am…. Fed X and Walmart In Home know exactly where we live.. I need to order another park bench as these are. Christmas gifts and I'm scared to do so …",
-     "date": "8/6/2026",
+     "text": "Terrible customer service!!!! Walmart does not stand up to guarantees",
+     "date": "10/1/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "I was very disappointed. I ordered two benches and one box was completely empty. So I called Walmart and I am waiting for a replacement. But nothing yet.",
-     "date": "3/11/2026",
+     "text": "Terrible experience with your customer service I know you don't care but the worst experience ever",
+     "date": "10/1/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "too low",
+     "text": "its too low! i cant get out of it !",
+     "date": "7/31/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "not the same item as in-store. saw the item in person. ordered onljne to get a different color. (depending on color - this also had the option to pick-up in store). the item i received was smaller and the fold-out table is a joke. kid's meal toys are stronger than the tray on this chair. This chair is a thin piece of fabric stretched between 2 wishes.",
+     "date": "10/25/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Never received",
+     "date": "11/4/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "no good last about a week and the seat ripped i want a refund.",
+     "date": "10/3/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "my table was broken when i recieved it.",
+     "date": "9/20/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "never received it when it was shipped",
+     "date": "7/4/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Once it's open to sit in you cant fold it up for storage. Returning it.",
+     "date": "6/1/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 2,
+     "title": "director chair",
+     "text": "its an okay chair for sitting. The arm rests cushions are woefully thin, the seat is tight but isnt deep enough. When seated the front leg cross braces contact the back of your legs.",
+     "date": "5/6/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 2,
+     "title": "",
+     "text": "I have others like it. This one has very flimsy armrests Velcroed on with very little padding. The seat slides back and forth and is not very comfortable. The cup holder is only 1 inch deep and the side table is very narrow. Definitely downsized in quality in comparison to the original models.",
+     "date": "7/27/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 2,
+     "title": "",
+     "text": "this chair is very hard to close up .",
+     "date": "7/20/2026",
      "helpful": 0
     }
    ],
-   "id": "389272692",
-   "title": "FDW Outdoor Durable Steel Garden Bench - Black",
-   "short": "FDW Outdoor Durable Steel Garden Bench - Black",
-   "rating": 4.6,
-   "reviews": 1097.0,
-   "image": "https://i5.walmartimages.com/seo/FDW-Outdoor-Durable-Steel-Garden-Bench-Black_5dbf72b5-24bf-4b1c-a975-4081c00ae84e.d15994680dfac20bc8ffc87c2417de8a.jpeg",
+   "id": "17882601787",
+   "title": "Ozark Trail Director Chair with Side Table, Black",
+   "short": "Ozark Trail Director Chair with Side Table, Black",
+   "rating": 4.7,
+   "reviews": 868.0,
+   "image": "https://i5.walmartimages.com/seo/Ozark-Trail-Director-Chair-with-Side-Table-Black_478e7fd8-d5da-4e6d-bfbf-21982091059f.37e393bd6a18a0a71cbfa286d955c8ab.png?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "mix_match",
    "cat_label_zh": "单件组合家具",
    "cat_label_en": "Mix & Match",
-   "url": "https://www.walmart.com/ip/FDW-Outdoor-Durable-Steel-Garden-Bench-Black/389272692?classType=REGULAR&athbdg=L1800"
+   "url": "https://www.walmart.com/ip/Ozark-Trail-Director-Chair-with-Side-Table-Black/17882601787?classType=VARIANT"
   },
   {
    "avg_rating": 4.5,
-   "total_reviews": 7210,
-   "with_text": 2092,
+   "total_reviews": 7223,
+   "with_text": 2096,
    "recommended_pct": 77,
    "dist_n": {
     "1": 423,
-    "2": 164,
+    "2": 167,
     "3": 287,
-    "4": 678,
-    "5": 5658
+    "4": 679,
+    "5": 5667
    },
    "dist_pct": {
     "1": 6,
@@ -1278,16 +1270,86 @@
    "neg_samples": [
     {
      "rating": 1,
-     "title": "BaseLess",
-     "text": "Very disappointed because it did come with Umbrella Base!!!",
-     "date": "10/8/2026",
+     "title": "Don't buy very cheap",
+     "text": "This umbrella has me highly upset… when I put it up a string of lights was out I contacted customer service and asked for an exchange I didn't even want my money back they said no and offered $20 back as if that would fix my problem over the next couple of days the solar panel went out and lights kept going out smh never again will I shop from these ppl I hope y'all don't either",
+     "date": "5/28/2021",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Items are LATE!",
-     "text": "10 different shipments, all different times, one still as of yet not delivered!!!",
-     "date": "7/14/2026",
+     "title": "",
+     "text": "I have wrote over and over to return a umbrella I purchased and no response the umbrella will not go up it was badstraight out of the box we are very upset with these people it was almostv70.00",
+     "date": "8/28/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "I ordered two, one is going back. Unlike every other umbrella I have bought this one has extenders you have to put at the end of each rib. Too much trouble.",
+     "date": "8/5/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Wrong color",
+     "text": "We ordered a Gray umbrella. We received a coffee or cocoa colored umbrella. It would be a real inconvenience to pack it up and return it. Cant anyone do anything correctly anymore?",
+     "date": "7/9/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "The actual pole is so short it stands about eye level for a 5'6 ft woman. Can poke an eye out but Im trying to figure out how to make it higher..Wont buy this again.",
+     "date": "7/7/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "1 trip and it broke",
+     "text": "Lasted 1 trip to the beach and the entire string assembly failed.cant use at all",
+     "date": "9/25/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Missing parts",
+     "text": "Packaged as though someone had returned it. The solar cap was missing and scratch/scuff marks visible.",
+     "date": "8/15/2023",
+     "helpful": 2
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "They sent the wrong item",
+     "date": "9/14/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Defective",
+     "text": "Doesn't even last two months. It won't stay straight up and down (stays in the tilted position). We bought 2 and both have broken and do this same thing.",
+     "date": "6/25/2025",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "Disappointed",
+     "text": "The umbrellas never arrived. What can instead were two baby bibs. Hopefully the seller makes this right and sends the two umbrellas we actually ordered and paid for.",
+     "date": "3/22/2025",
+     "helpful": 2
+    },
+    {
+     "rating": 1,
+     "title": "No base or pole in box",
+     "text": "Getting ready for water Sunday and I couldn't set up my umbrella because parts was missing really bust my day truly upset",
+     "date": "4/9/2021",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "there was no base with this umbrella dissapointing, especially for the price.",
+     "date": "4/17/2021",
      "helpful": 0
     },
     {
@@ -1299,38 +1361,17 @@
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "I need to know who to talk to when we got the umbrella out of the box to put it up something was broken on the inside of the umbrella.How do I get the umbrella replaced.",
-     "date": "5/26/2025",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "Disappointed",
-     "text": "This umbrella was great initially. The lights stopped working after only 6 weeks of owning. Also this does not come with a weight bag as indicated. Very misleading. Wish I went with another option that's lights actually worked.",
-     "date": "7/28/2021",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Need a stand clearly shows w a stand. Please send immediately",
-     "date": "5/18/2021",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Broken Umbrella",
-     "text": "This patio umbrella was purchased as a gift. When it was opened one of the rods was broken. I was unable to return because the return window had expired.",
-     "date": "8/20/2025",
+     "title": "Not what I expected",
+     "text": "Solar lights didn’t work properly, 1 full area without light. Color is ok but the material is very thin. Looks cheap!",
+     "date": "4/17/2026",
      "helpful": 1
     },
     {
      "rating": 1,
      "title": "",
-     "text": "First day umbrella open and broke already!",
-     "date": "4/19/2025",
-     "helpful": 1
+     "text": "Cheaply Made-- Arms are made of plastic. Will not with stand any wind pulls out of base even being tighten into. Falls apart easily. Only have had it a week. And broke. With the cost of it, sure does not hold up.",
+     "date": "6/20/2023",
+     "helpful": 4
     },
     {
      "rating": 1,
@@ -1341,59 +1382,38 @@
     },
     {
      "rating": 1,
-     "title": "Faded after 2 weeks.",
-     "text": "I received this Umbrella a month ago. I set it up in my pool 2 weeks ago. It is closed when not in use. Today opened up after 2 week and there are very visable discoloration.. After 2 weeks.. I hoped it would last thought the summer but it didn't even make to the offical start of summer. Looks great lights are nice. But fading after 2 weeks unexceptable.",
-     "date": "6/1/2021",
+     "title": "",
+     "text": "Umbrella WAS black. After 1 month it is now Grey... Faded. Looks ridiculous",
+     "date": "7/6/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "Wrong size sent",
-     "date": "2/28/2025",
-     "helpful": 3
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "light wouldn't work",
-     "date": "4/17/2025",
+     "title": "Incomplete shipment",
+     "text": "Shipment incomplete . Missing solar cell for lights",
+     "date": "4/14/2025",
      "helpful": 2
     },
     {
      "rating": 1,
      "title": "",
-     "text": "i thought i ordered a gray one, ehen i got it it was brown. other than that it is fine.",
-     "date": "3/8/2025",
+     "text": "The support of my umbrella broke ! I cant not keep my umbrella straight up :((( do u have any suggestion ? I can send a pic",
+     "date": "6/6/2025",
      "helpful": 1
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "Put up up umbrella was broken",
-     "date": "4/22/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Don't waste your money!",
-     "text": "What a waste of money!! I had a much cheaper one that lasted a few years. I bought this one this past spring, took it down during storms, etc. and it still did not hold up. It's almost bald!",
-     "date": "10/4/2024",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "no base to hold umbrella and I really need to know what base fits this umbrella please",
-     "date": "10/16/2026",
-     "helpful": 0
+     "title": "it'll look good for a month",
+     "text": "The color did not hold up",
+     "date": "9/11/2025",
+     "helpful": 1
     }
    ],
    "id": "518672332",
    "title": "Ainfox 7.5ft Beige Outdoor Market Patio Umbrella with Push Button Tilt and Crank, Waterproof UV Protection",
    "short": "Ainfox 7.5ft Beige Outdoor Market Patio Umbrella with Push Button Tilt and Cra",
    "rating": 4.5,
-   "reviews": 7192.0,
+   "reviews": 7208.0,
    "image": "https://i5.walmartimages.com/seo/Ainfox-7-5ft-Patio-Umbrella-Outdoor-Portable-Table-Market-Umbrella-with-Push-Button-Tilt-Crank-Waterproof-UV-proof-Khaki_3e483d26-5b39-4650-8b1f-60b16899364a.32d5ab624db773f617adfed794eea346.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "umbrella",
    "cat_label_zh": "遮阳伞",
@@ -1402,15 +1422,15 @@
   },
   {
    "avg_rating": 4.6,
-   "total_reviews": 5295,
+   "total_reviews": 5290,
    "with_text": 1986,
    "recommended_pct": 76,
    "dist_n": {
     "1": 239,
-    "2": 89,
+    "2": 88,
     "3": 173,
     "4": 481,
-    "5": 4313
+    "5": 4309
    },
    "dist_pct": {
     "1": 5,
@@ -1422,7 +1442,7 @@
    "aspects": [
     {
      "name": "Color",
-     "mentions": 425
+     "mentions": 424
     },
     {
      "name": "Value For Money",
@@ -1430,7 +1450,7 @@
     },
     {
      "name": "Build Quality",
-     "mentions": 335
+     "mentions": 334
     },
     {
      "name": "Sturdiness",
@@ -1446,7 +1466,7 @@
     },
     {
      "name": "For Patios",
-     "mentions": 79
+     "mentions": 78
     },
     {
      "name": "Crank Mechanism",
@@ -1499,12 +1519,6 @@
    ],
    "bullets": [
     {
-     "polarity": "Neutral",
-     "pill": "Wind durability",
-     "aspect": "wind resistance",
-     "summary": "Umbrella resists gusts at times, but can bend or topple."
-    },
-    {
      "polarity": "Positive",
      "pill": "Compact size",
      "aspect": "size",
@@ -1533,6 +1547,12 @@
      "pill": "Excellent quality price",
      "aspect": "value for money",
      "summary": "Offers high-quality products at a reasonable cost."
+    },
+    {
+     "polarity": "Neutral",
+     "pill": "Wind durability",
+     "aspect": "wind resistance",
+     "summary": "Umbrella resists gusts at times, but can bend or topple."
     }
    ],
    "top_negative": {
@@ -1552,51 +1572,72 @@
    "neg_samples": [
     {
      "rating": 1,
-     "title": "Not satisfied",
-     "text": "Wrong color came and they are cheaply made. I am returning 2 of them because I opened one. I’ll have to keep it.",
-     "date": "5/13/2025",
+     "title": "",
+     "text": "haven't got it yet",
+     "date": "9/1/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "the umbrella will not raise. the rope is broken",
-     "date": "5/20/2025",
+     "text": "I never got this item",
+     "date": "11/11/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Broken",
-     "text": "Broken, I’m returning tomorrow and debating on trying again?!?!",
-     "date": "5/16/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "I have had it for a week and it broke already not sure what to do?",
-     "date": "6/20/2026",
+     "title": "Not food",
+     "text": "This umbrella is not.of good quality and weight...the least wind and it flys all over the place....200 ft away....next neighbor's backyard. Its not worth the trouble.",
+     "date": "9/6/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "cheap material very poor no strength",
-     "date": "5/17/2026",
+     "text": "Second time I've ordered 7.5' umbrellas and have been shipped 4.5' 😡😡😡 Best Choice is NOT the best choice!!!",
+     "date": "7/30/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Not worth it",
-     "text": "The wind took it it was not strong enough the cheap metal rods that hold the umbrella bend upwards",
-     "date": "10/13/2026",
+     "title": "Disappointed",
+     "text": "You sent the wrong color! Ordered colbalt blue and received white..",
+     "date": "5/12/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Nope",
-     "text": "The cranking to expand the umbrella does not work",
-     "date": "10/5/2024",
+     "title": "Sent the wrong item",
+     "text": "this is not what I ordered",
+     "date": "5/30/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Poor quality",
+     "text": "Very poor quality material. Rod pickets did last through the second use. Have had these only a couple of weeks.",
+     "date": "5/23/2024",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "so sad. was excited for it",
+     "text": "it broke immediately day i set it up.",
+     "date": "6/22/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "never received it the picture is not my house!",
+     "date": "6/26/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "i never got",
+     "date": "5/29/2025",
      "helpful": 0
     },
     {
@@ -1608,30 +1649,23 @@
     },
     {
      "rating": 1,
-     "title": "Don’t waist your time and money!",
-     "text": "I gently used this umbrella for less than a year and just recently the rope that pulls the umbrella to open broke and there is no way I can fix it so I have to get a new umbrella. This umbrella is poorly made, I would not recommend.",
-     "date": "2/19/2022",
-     "helpful": 5
-    },
-    {
-     "rating": 1,
-     "title": "Damaged",
-     "text": "I ordered this umbrella online and it was delivered. Product arrived with damaged poles that would not fit together as one was bent. Could not be assembled and had to be physically returned to the store which was very inconvenient.",
-     "date": "4/30/2026",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "My umbrella does not screw",
-     "text": "[This review was collected as part of a promotion.] My umbrella does not screw onto the base properly..good quality other than that.I couldn't find my receipt to return.",
-     "date": "7/4/2022",
+     "title": "broken",
+     "text": "it is broken",
+     "date": "11/13/2024",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Drink Umbrella",
-     "text": "[This review was collected as part of a promotion.] This umbrella is more suitable for a tropical drink than for a table.",
-     "date": "10/31/2023",
+     "title": "Will never buy again",
+     "text": "Horrible product The stitching where each of the umbrella spokes meets the fabric just tears within days of purchasing. Its not reinforced or anything. Just poor stitching and cheap fabric.",
+     "date": "8/22/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "They have faded and look awful",
+     "date": "9/10/2025",
      "helpful": 0
     },
     {
@@ -1643,30 +1677,23 @@
     },
     {
      "rating": 1,
-     "title": "Lasted one day",
-     "text": "This umbrella is not heavy duty. The pockets holding the spines of the umbrella tore open on day one. This umbrella only cost about $45 so I didn’t expect much but I thought it would last more than one day. I took a needle and thread and repaired the torn pockets myself rather than return it but I was disappointed it was sewn with such low quality thread.",
-     "date": "3/25/2025",
-     "helpful": 3
-    },
-    {
-     "rating": 1,
      "title": "",
-     "text": "didn't get the color I wanted and I dont want the hassle of doing a return, also does not come with base",
-     "date": "8/25/2026",
+     "text": "cheap material very poor no strength",
+     "date": "5/17/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "Didn't last me a full summer like my other umbrellas have. The screw on the top silver part every few days comes loose by itself. Constantly having to tighten it. The stitching was bad, one of the shade pieces on top came undone and the black framing pokes through. All around waste of money.",
-     "date": "9/12/2026",
-     "helpful": 0
+     "title": "Unhappy with the quality of product.",
+     "text": "This umbrella is not the quality at all that we expected. We had a wind storm, the wind bent the one we bought from Walmart Before, and expected this one to be of the same quality. They look the same, but it is not up to our expectations. In fact they look just like the one so J thought this one was the same . Very thin light weight fabric that is almost like thin silk. I would like to return it, but it would take too much in postage to do so. Poor. Poor quality. I certainly am not happy with it. And the tie that goes around the umbrella is too buy and does not hold the fabric tight. So, glad you asked me. It was on sale, in fact maybe 60 off, don’t remember, but very overpriced at full price, and still don’t want it at sale price.",
+     "date": "5/11/2025",
+     "helpful": 2
     },
     {
      "rating": 1,
-     "title": "broken",
-     "text": "it is broken",
-     "date": "11/13/2024",
+     "title": "",
+     "text": "Cranking this umbrella down takes a lot of hand and arm strength. Feels like something is jammed inside cranking mechanism.",
+     "date": "7/15/2025",
      "helpful": 0
     }
    ],
@@ -1674,7 +1701,7 @@
    "title": "Best Choice Products 7.5ft Heavy-Duty Outdoor Market Patio Umbrella w/ Push Button Tilt, Easy Crank - Ivory",
    "short": "Best Choice Products 7.5ft Heavy-Duty Outdoor Market Patio Umbrella w/ Push Bu",
    "rating": 4.6,
-   "reviews": 5280.0,
+   "reviews": 5290.0,
    "image": "https://i5.walmartimages.com/seo/Best-Choice-Products-7-5ft-Heavy-Duty-Outdoor-Market-Patio-Umbrella-w-Push-Button-Tilt-Easy-Crank-Ivory_9d1edfa9-b2ec-4a7d-b3eb-6a8e824c7f93.e17b55442d01ba042304ab9bfaa5a50e.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "umbrella",
    "cat_label_zh": "遮阳伞",
@@ -1683,15 +1710,15 @@
   },
   {
    "avg_rating": 4.4,
-   "total_reviews": 6042,
-   "with_text": 844,
+   "total_reviews": 6070,
+   "with_text": 851,
    "recommended_pct": 79,
    "dist_n": {
-    "1": 536,
-    "2": 167,
-    "3": 305,
-    "4": 626,
-    "5": 4408
+    "1": 537,
+    "2": 169,
+    "3": 307,
+    "4": 633,
+    "5": 4424
    },
    "dist_pct": {
     "1": 9,
@@ -1788,6 +1815,12 @@
    ],
    "bullets": [
     {
+     "polarity": "Neutral",
+     "pill": "Wind stability",
+     "aspect": "wind resistance",
+     "summary": "It holds in strong gusts when staked but breaks in light wind."
+    },
+    {
      "polarity": "Positive",
      "pill": "Decent materials build",
      "aspect": "build quality",
@@ -1816,12 +1849,6 @@
      "pill": "Great value for money",
      "aspect": "value for money",
      "summary": "The canopy offers reasonable quality and features for its asking price."
-    },
-    {
-     "polarity": "Neutral",
-     "pill": "Wind stability",
-     "aspect": "wind resistance",
-     "summary": "It holds in strong gusts when staked but breaks in light wind."
     }
    ],
    "top_negative": {
@@ -1849,8 +1876,29 @@
     {
      "rating": 1,
      "title": "",
+     "text": "If you live in the country like I do and this item is delivered to the post office like it was when I bought it. It will cost you $90.80 postage like it did with me.",
+     "date": "9/27/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
      "text": "I am very disappointed because I still have not received this item. I was told that it is delayed but not given a date to expect it. I really need this item because I am having my grandkids for their fall break starting tomorrow. Very unhappy 🙁",
      "date": "10/3/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Delivered late",
+     "text": "Terrible it said delivered by October 2 and I received it until the 7 and I needed it by October 3.",
+     "date": "10/8/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Looks used",
+     "text": "It seems to be used, scratches on legs",
+     "date": "10/23/2026",
      "helpful": 0
     },
     {
@@ -1862,10 +1910,17 @@
     },
     {
      "rating": 1,
-     "title": "Delivered late",
-     "text": "Terrible it said delivered by October 2 and I received it until the 7 and I needed it by October 3.",
-     "date": "10/8/2026",
+     "title": "Haven't had it 12 hours and already failing",
+     "text": "I've only had this up for 6 hours and a very light rain has been pouring through holes we didn't even see.",
+     "date": "11/1/2026",
      "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Terrible Canopy",
+     "text": "If I could give this canopy a 0 star rating, I would. The fabric ripped immediately when we set it up, the stakes wouldn't hold a plastic bag into the ground, and the metal legs bent faster than green grass through a goose. We threw it away after less than 24 hours use. Would not recommend.",
+     "date": "6/21/2025",
+     "helpful": 8
     },
     {
      "rating": 1,
@@ -1883,30 +1938,37 @@
     },
     {
      "rating": 1,
-     "title": "cheaply made.pat a little more get one more sturdy",
-     "text": "never got to use.put it u got hot sun to have shady spot for holidays.wi d bent one side where 2:poles kjoin andd 2 oles from center broke.made of very thin aluminum.i wouldn't buy again.",
-     "date": "7/22/2026",
+     "title": "",
+     "text": "I haven't used the item yet so I can't evaluate it. You are stupid to make me give it stars when I haven't been able to use it yet!",
+     "date": "11/4/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "I bought this in a hurry and done a pick up order to grab on the way to the lake. Nothing looked damaged but when I opened it a whole plastic corner was destroyed. I was to far away to take it back",
-     "date": "7/9/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "pass on this one",
-     "text": "i did not like how hard it was to open on grass by myself or how thin the cover is, let the heat right through.",
-     "date": "8/1/2026",
+     "text": "item arrived damaged with 2 of the 4 corner poles having large dents in them. The dents caused the sides to bow out so much that the tent couldn't even be raise past them to lock into place.",
+     "date": "5/25/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "PSA: THIS IS NOT A true 10x10. Maybe 8x8 at best. I measured. I ordered a true 10x10 and it's crazy what the difference in size was. Do not purchase",
-     "date": "9/22/2026",
+     "text": "This is the product that wasn't delivered because they said it was unavailable",
+     "date": "11/5/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Fairly easy to setup. Only complaint is the wind takes it fairly easily. We used the stakes it came with and had to make it work.",
+     "date": "8/5/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "The frames seem to break easier than similar items from Amazon",
+     "date": "10/23/2026",
      "helpful": 0
     },
     {
@@ -1919,72 +1981,30 @@
     {
      "rating": 1,
      "title": "",
-     "text": "Unacceptable to have delivery drivers not knowing how to deliver items. Was late for work because driver didn't know what he was doing.",
-     "date": "6/30/2026",
+     "text": "bought 2 and both broke with the slightest winds within a couple months",
+     "date": "10/4/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Very bad",
+     "text": "Very bad , never received the product , was told it wasn't a signed to a driver. Worst ever experience.",
+     "date": "5/23/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Doesnt survive in any storm. only had this for 2 days when a storm came thru and destroyed this. purchased before and the same thing happened.",
-     "date": "4/15/2026",
+     "text": "Carrying bag lacked the actual canopy, not once but twice this tent was delivered with issues.",
+     "date": "8/15/2026",
      "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Good for one use only",
-     "text": "Canopy ripped the first time we set it up. Not well made, signs of rust after a short time set up.",
-     "date": "8/17/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Used Canopy",
-     "text": "Opened up my canopy to use for the first time and it's ripped and definitely used",
-     "date": "8/16/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "The tent material was so cheap it ripped the first night I had it up",
-     "date": "9/25/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "piece of crap. collapsed because of some rain",
-     "date": "8/10/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Never arrived",
-     "date": "11/4/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Leaks at the seams",
-     "date": "11/5/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "We purchased for a camping trip. When we started to set it up at the campsite we noticed that one corners metal poles were broken. I started a return online yesterdayand need to drop it off for an exchange or refund. Hopefully that process will go well as we have another camping trip coming up and really need an affordable yet sturdy canopy.",
-     "date": "6/30/2025",
-     "helpful": 1
     }
    ],
    "id": "5464754172",
    "title": "Ozark Trail 10' x 10' Blue Slant Leg Instant Pop-up Outdoor Canopy",
    "short": "Ozark Trail 10' x 10' Blue Slant Leg Instant Pop-up Outdoor Canopy",
    "rating": 4.4,
-   "reviews": 6016.0,
+   "reviews": 6042.0,
    "image": "https://i5.walmartimages.com/seo/Ozark-Trail-10-x-10-Instant-Slant-Leg-Pop-up-Canopy-Outdoor-Shading-Shelter-Blue_c48f1041-7605-480d-9041-bc82d9a943f4.d8a4ab179f86fd21f4e00edc30b711ac.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "canopy",
    "cat_label_zh": "篷房与凉亭",
@@ -1993,15 +2013,15 @@
   },
   {
    "avg_rating": 4.1,
-   "total_reviews": 3978,
-   "with_text": 1231,
+   "total_reviews": 3990,
+   "with_text": 1234,
    "recommended_pct": 86,
    "dist_n": {
-    "1": 582,
-    "2": 159,
-    "3": 206,
-    "4": 429,
-    "5": 2602
+    "1": 583,
+    "2": 160,
+    "3": 207,
+    "4": 430,
+    "5": 2610
    },
    "dist_pct": {
     "1": 15,
@@ -2107,9 +2127,9 @@
    "bullets": [
     {
      "polarity": "Neutral",
-     "pill": "Construction",
-     "aspect": "build quality",
-     "summary": "It ranges from sturdy builds to thin, tear-prone materials."
+     "pill": "Wind performance",
+     "aspect": "wind resistance",
+     "summary": "Can be stable in moderate winds, but may struggle in stronger gusts."
     },
     {
      "polarity": "Positive",
@@ -2137,9 +2157,9 @@
     },
     {
      "polarity": "Neutral",
-     "pill": "Wind performance",
-     "aspect": "wind resistance",
-     "summary": "Can be stable in moderate winds, but may struggle in stronger gusts."
+     "pill": "Construction",
+     "aspect": "build quality",
+     "summary": "It ranges from sturdy builds to thin, tear-prone materials."
     }
    ],
    "top_negative": {
@@ -2151,115 +2171,17 @@
    },
    "top_positive": {
     "rating": 5,
-    "title": "Good quality, practical",
-    "text": "I've only recently received these canopy weight bags, and my first impression is positive. The material feels sturdy, the stitching looks solid, and they seem easy to fill and attach to the canopy legs. I'm looking forward to using them outdoors soon to see how well they perform in windy conditions. One small downside is that the snap closure is a bit hard to open. A zipper or metal knob would probably make it more convenient.",
-    "date": "6/17/2026",
+    "title": "Perfect",
+    "text": "I recently picked up the GVDV Empty Weight Bags to help secure my outdoor canopy, and they have worked out perfectly. The heavy-duty material feels incredibly durable, and the dual-zipper design ensures that whatever sand or ballast you fill them with stays completely contained without leaking. They strap tightly onto the tent legs in seconds, providing excellent stability even when a sudden breeze picks up. This 4-pack offers reliable peace of mind for anyone wanting to keep their popup gazebo firmly grounded.",
+    "date": "6/15/2026",
     "helpful": 0
    },
    "neg_samples": [
     {
      "rating": 1,
-     "title": "Not as expected...simple canvas bags",
-     "text": "The bags appear to be durable although they are made from a canvas type material. I receive led a set of 4 that are split down the center. They did not arrive in any packaging just the shipping box. I'm not so confident in this product due to these aspects of the manufacture's presentation.",
-     "date": "6/18/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Tent didn't hold up and connect",
-     "text": "If there was a choice to put zero stars I would..the latch to hold tent while it's up didn't hold at all..once we pushed the middle part..it did not aline..so all four Corners also did not kept popping out..sliver part in pic is not long enough to hold..and screws kept coming off..also shown in pic",
-     "date": "9/6/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Refund",
-     "text": "I am writing to request a refund for a tent that I purchased a couple of days ago. After installing the tent according to the instructions, I found that it was not stable or sturdy. While setting it up, one of the support rods broke because the tent was not firm enough to hold properly. As a result, the tent is no longer usable. Since the product was defective and did not perform as expected, I kindly request a full refund for my purchase. I would appreciate your prompt attention to this matter and look forward to your response. Thank you for your time and understanding.",
-     "date": "7/21/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Ripped in the couple mins that we opened it. And didn't even last 2 days cause there was wind. Wouldn't recommend.",
-     "date": "10/17/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Looks great … tarp is made if thin plastic and frame bends easily. Purchased four and frames bent very easily (unable to close … frustrating and disappointing)",
-     "date": "6/15/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "It was 8x8, not 10x10 like the description stated on the ad! Not happy about that, as we needed one that was 10x10 for the place where we bought it for...😖So, very disappointed!!!!",
-     "date": "5/14/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Bought in January at $69 and it is now $119. I had set it aside, still unopened and waited fro Spring to set it up for nice warmer weather and shade. My first set up was a nightmare. I am pretty strong but it was really tough to assemble. Since it is so wide, you need 2 grown people to pop up the legs and snap the pegs in the holes-8 of them at different levels. Then since the billions of dollars we spend for weather study and forecasts always fails, we had a wind storm the first night I set it up to use the next morning. Crossbars by the roof snapped like a twig in 4 areas. I took it down and was going to throw it away but two days ago decided to rig it together with gorilla tape. Looked nice, stapled it to the fence for added stability and once again an unpredicted wind storm. I am up at 5am trying to keep it from ripping to shreds and flying off into my neighbors yard. Junk, do not buy waste of money. Will bend, snap, rust, and crater at the slightest hint of wind. Very unsafe!",
-     "date": "4/19/2025",
-     "helpful": 2
-    },
-    {
-     "rating": 1,
-     "title": "I wish I had 2 more hands to give it 4 thumbs down",
-     "text": "I wish I had two more hands to give it 4 thumbs down. I finally used it today for a football game and it broke .",
-     "date": "8/23/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Rip Off",
-     "text": "frame broke in several places and collapsed in first rain.",
-     "date": "10/16/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Flimsy flimsy horrible. Very thin design and assembly.",
-     "date": "10/21/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Top Leaked with first use.",
-     "text": "Overall this canopy is great, but the first vendor event we used it for got a torrential rain and at least 2 different places in the top leaked onto our display. Tiny pinholes that are difficult to see, esp. when your scrambling to save your products. Since most of our events are during sunny days, I will not be returning it, but may have to purchase a new top at some point. All in all, it is a great frame and easy to set up. I'll deal with the leaks later if necessary.",
-     "date": "7/14/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Not Texas Proof!",
-     "text": "Broke the first day I used it. Put it up. I was expecting it to be easy based off of the reviews, but it wasn’t that easy. The directions are extremely vague, no words, just pictures. There wasn’t any rain in the forecast, but I live in Houston so the weather is all over the place. It end up raining medium strength rain, it completely broke. The metal frame broke not bend, broke. Snapped like a tree branch. Safe to say this canopy is not Texas proof.",
-     "date": "7/12/2025",
-     "helpful": 3
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "It is a light weight canopy, meaning the material is not strong at all. On the first attempt to set it up, one pole got bent. On the second set up, the bent pole got broken and the top plastic assembly part, which holds all poles together got broken as well. I assume I didn't do the set up somehow properly but comparing to my previous coleman canopy, this one's material is really weak. Now I have to throw away the whole thing. What a waste. I do not recommend this one.",
-     "date": "8/17/2025",
-     "helpful": 3
-    },
-    {
-     "rating": 1,
      "title": "DO NOT WASTE YOUR MONEY!",
      "text": "Whenever we used this canopy the first time, we followed the directions for setup. It rained. This canopy buckled and the frame was bent and broken in various spots. All of the other canopies in the campground were fine. GVDV nor Walmart would replace it or refund us. DO NOT BUY THIS flimsy unsupported product! If I could rate it zero or negative stars, I would do so.",
      "date": "7/8/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Bad Purchase",
-     "text": "It broke the first time we put it up. The metal frame on the top bent, broke and imploded. We didn't even bother to bring it home - just left it by a dumpster. Wish we had taken pictures but we were on vacation and had another tent - did not let it ruin our vacation. Complete waste of money.",
-     "date": "6/24/2026",
      "helpful": 0
     },
     {
@@ -2271,23 +2193,128 @@
     },
     {
      "rating": 1,
-     "title": "Disappointed in the Quality",
-     "text": "These bags are very poorly made. All of the seams are crooked and none of the hems \"aka bottom seams\" are attached properly. They do not hold up once sand is added. Some of the dividing lines are sewn incorrectly as well, which makes one side of the bags smaller than the other. This causes difficulty when you are trying to weigh down the pole evenly. The loop that the tent pole slips through is very small and may not fit all tent poles. Also, the Velcro doesn't hold up once sand gets into it.",
-     "date": "6/28/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Piece of JUNK",
-     "text": "It Broke the first time we tried to set it up. the way the flimsy tubing meets the plastic hinges is worthless. TERRIBLE QUALITY !!!!!. Might be okay to use indoor at a gym, but trying to use in Normal outdoor conditions? Bad Idea !",
-     "date": "7/30/2026",
+     "title": "",
+     "text": "One of the arms broke the second time I set it up, and the jagged edge of the metal piece put a hole in the fabric top. Not an easy pop up as advertised.",
+     "date": "6/24/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Strong wind came thru and ripped in two places 2 feet long. It was set up by back door so it was shielded in one side. Frame was fine but canopy useless Afterwards 3 month old.",
-     "date": "9/17/2026",
+     "text": "i didn't have it one week and it broke apart with a little wind 100 dollars for nothing ehy sell it if it won't hold ip",
+     "date": "8/31/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "TABS BROKE ON FIRST SET UP",
+     "date": "9/23/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Ripped the first day! Used for shade at ALL STAR game. Three hours, normal weather...rip! Ugh! Returning🙄",
+     "date": "6/30/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Poor material very flimsy",
+     "date": "7/25/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Horrible not worth money broken when took out of box not good outside in rain !!",
+     "date": "9/6/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "I ordered my tent a few months ago and was excited to use it for the 4th of July, but was immediately upset. My tent lasted one day!!!🤬The upper bars snapped and broke. Did not last one day",
+     "date": "7/15/2025",
+     "helpful": 2
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Have it for 1 week and it broke waste of my money",
+     "date": "7/7/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "dont buy",
+     "text": "set up was easy..taking it down a few hours after it was up for the first time bar bent",
+     "date": "6/18/2024",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "it was broken when i opened it",
+     "date": "8/9/2024",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "lasted exactly 10 minutes. the wind blew and the metal rod broke in half",
+     "date": "12/2/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "i never received it!!!!",
+     "date": "4/30/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "pop up",
+     "text": "vary flimsy cheaply made",
+     "date": "6/24/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Not Texas Proof!",
+     "text": "Broke the first day I used it. Put it up. I was expecting it to be easy based off of the reviews, but it wasn’t that easy. The directions are extremely vague, no words, just pictures. There wasn’t any rain in the forecast, but I live in Houston so the weather is all over the place. It end up raining medium strength rain, it completely broke. The metal frame broke not bend, broke. Snapped like a tree branch. Safe to say this canopy is not Texas proof.",
+     "date": "7/12/2025",
+     "helpful": 3
+    },
+    {
+     "rating": 1,
+     "title": "Top Leaked with first use.",
+     "text": "Overall this canopy is great, but the first vendor event we used it for got a torrential rain and at least 2 different places in the top leaked onto our display. Tiny pinholes that are difficult to see, esp. when your scrambling to save your products. Since most of our events are during sunny days, I will not be returning it, but may have to purchase a new top at some point. All in all, it is a great frame and easy to set up. I'll deal with the leaks later if necessary.",
+     "date": "7/14/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "It is a light weight canopy, meaning the material is not strong at all. On the first attempt to set it up, one pole got bent. On the second set up, the bent pole got broken and the top plastic assembly part, which holds all poles together got broken as well. I assume I didn't do the set up somehow properly but comparing to my previous coleman canopy, this one's material is really weak. Now I have to throw away the whole thing. What a waste. I do not recommend this one.",
+     "date": "8/17/2025",
+     "helpful": 3
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "We had to use a screw during the setup because one of the buttons on the top lock was missing. I will attach pictures to demonstrate. It took time to find something that would fit and was strong enough to hold it up.",
+     "date": "7/20/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Looks great … tarp is made if thin plastic and frame bends easily. Purchased four and frames bent very easily (unable to close … frustrating and disappointing)",
+     "date": "6/15/2026",
      "helpful": 0
     }
    ],
@@ -2295,7 +2322,7 @@
    "title": "GVDV Canopy Tent, 10x10 ft Easy Pop up Outdoor Canopy Tent, Portable Straight Leg Gazebo Instant Canopy, Blue",
    "short": "GVDV Canopy Tent, 10x10 ft Easy Pop up Outdoor Canopy Tent, Portable Straight ",
    "rating": 4.1,
-   "reviews": 3969.0,
+   "reviews": 3978.0,
    "image": "https://i5.walmartimages.com/seo/GVDV-Canopy-Tent-10x10-ft-Easy-Pop-up-Outdoor-Canopy-Tent-Portable-Straight-Leg-Gazebo-Instant-Canopy-Blue_7ebd08bf-1c0b-4a72-b436-e73de5308848.e3de9d97e04906270c4a899ab747415f.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "canopy",
    "cat_label_zh": "篷房与凉亭",
@@ -2304,15 +2331,15 @@
   },
   {
    "avg_rating": 4.5,
-   "total_reviews": 33434,
-   "with_text": 8028,
+   "total_reviews": 33460,
+   "with_text": 8032,
    "recommended_pct": 35,
    "dist_n": {
     "1": 1447,
-    "2": 722,
-    "3": 1718,
-    "4": 3623,
-    "5": 25924
+    "2": 723,
+    "3": 1717,
+    "4": 3628,
+    "5": 25945
    },
    "dist_pct": {
     "1": 4,
@@ -2450,73 +2477,73 @@
    "neg_samples": [
     {
      "rating": 1,
-     "title": "small, and cheaply made",
-     "text": "You get what u pay for, its little and cheaply made.",
-     "date": "9/25/2026",
-     "helpful": 0
+     "title": "Not comfortable at all. Not worth it",
+     "text": "Not comfortable at all. When we sit in it our thighs are crushed by the metal. Cut the circulation in the leg. It hurt if you stay in too long, more then 30 minutes. The back you have metal poking us. The seat on itself is too small. It’s made for kids. Not worth it, that’s why the price was down to 7 $.",
+     "date": "9/18/2025",
+     "helpful": 8
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "Very uncomfortable to sit in",
-     "date": "9/8/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Do not buy.",
-     "text": "I am an average size adult, and I cannot fit in it.",
-     "date": "7/8/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Chairs was small not regular size",
-     "date": "8/11/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Child Size!",
-     "text": "These are not normal adult sized chairs. Bought this same brand years ago and they were fantastic. Now they’ve decided to cut corners by making them tiny. What a joke. Will be returning.",
-     "date": "8/3/2024",
+     "title": "These are \"Not\" Adult chairs!!!",
+     "text": "These are \"Not\" Adult chairs. Maybe will fit under 12 yrs old. I had to return these. The supports on sides hit my legs and hurt and I'm thin. Also has a strong chemical odor that says can harm you. I bet some smart people could figure out how to make and not harm or hurt us? Please fix and we will buy!!!",
+     "date": "4/5/2026",
      "helpful": 2
     },
     {
      "rating": 1,
-     "title": "It doesn’t last",
-     "text": "After 2 months, it’s ready for the trash",
-     "date": "6/29/2024",
-     "helpful": 5
-    },
-    {
-     "rating": 1,
-     "title": "REFUND",
-     "text": "I dislike the chair because it was false advertisement it stated adult chairs I expected chairs for adult these chairs are small chairs made for kids YOU KNOW WHAT THESE CHAIRS LOOK LIKE NOTHING IN YOUR PICTURES",
-     "date": "8/21/2024",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "To small for 5”4 and 140 lbs",
-     "text": "",
-     "date": "5/9/2026",
+     "title": "Different color then what's pictured",
+     "text": "This is not Mustard Gold at all as stated in the listing and photos. I got this to match my son's baseball colors and this is just straight Gold. No use for it now and it was a waste of time and money. If you are looking for a Gold chair then it's a great value but the color is way off from what is pictured.",
+     "date": "6/8/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Don’t expect the bag to last.",
-     "text": "The chair is fine. Lower back than our last chair which was nice. But the carrying bag totally shredded before we were able to use it for the first time.",
-     "date": "6/11/2024",
+     "title": "NOT HAPPY",
+     "text": "the chair is really nice and I have no complaints it is well worth the money........................... however I am not happy with Walmart at this time. I was charged 15 times in the amount of $80.81 on June 27th. My bank has a hold of pre-auth's in an amount over $1,200. I did speak by text an associate however it will take up to 10 days to clear this up...................NOT HAPPY!",
+     "date": "6/30/2026",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "To small!",
-     "text": "More for kids not adults. To small in seat",
-     "date": "6/16/2024",
-     "helpful": 1
+     "title": "Terrible customer experience",
+     "text": "Great chair, terrible customer experience. Ordered 2 chairs, only one was delivered. Walmart’s delivery photo shows 2nd chair is missing. After “investigating”, Walmart still denied the refund for the missing item, told me to dispute with my credit card company. Will not shop again.",
+     "date": "9/14/2024",
+     "helpful": 7
+    },
+    {
+     "rating": 1,
+     "title": "Item was obviously a return.",
+     "text": "Can't give real review when this when an item that was an obvious return. I ordered blue, they gave me red. Item was full of sand and this is typical of lazy workers, especially near the shore. I'm disabled and it's easier to throw out than do a return. Basically... Forget you, Walmart! I deserve better.",
+     "date": "7/19/2024",
+     "helpful": 4
+    },
+    {
+     "rating": 1,
+     "title": "Use caution",
+     "text": "Chair sets too low and is not made of good quality. When getting up out of the chair there were two time I almost fell but was able to catch myself however the third time I was not so lucky. As I was getting up the chair slid out from under me and I hit the ground. I was by myself with noone to help me get up and I had a struggle being able to get up which took me approximately 20 to 25 minutes. I'm 65 year's old and luckily I didn't break anything. If you choose to purchase this chair do so at your own risk.",
+     "date": "3/11/2025",
+     "helpful": 7
+    },
+    {
+     "rating": 1,
+     "title": "Disaster!",
+     "text": "i purchased this chair for my husband to use on our camping trip. He is a big guy this is obviously not an adult chair, but didn't say it was for a child or small person, it was very uncomfortable to sit in , the string on the bag came out, I did a return for it and took back to the store.",
+     "date": "6/9/2023",
+     "helpful": 4
+    },
+    {
+     "rating": 1,
+     "title": "Made for kids not adults.",
+     "text": "The chairs are super uncomfortable and don’t fit adults size butts at all. It states on the packaging that it holds up to 250lbs. No way it holds that much. I weigh 195 and I’m 5’11. I can’t fit in this chair at all. It was a cheap purchase but it should at least fit what is says on the package. I don’t recommend this unless you have really small butts or small kids.",
+     "date": "4/6/2024",
+     "helpful": 76
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "this is not my name , not my credit card %23 not my address not my order Walmart is beginning to worry me , who did you send my information to.",
+     "date": "8/5/2026",
+     "helpful": 0
     },
     {
      "rating": 1,
@@ -2593,7 +2620,7 @@
    "title": "Ozark Trail Quad Folding Camp Chair with Cup Holder, Black",
    "short": "Ozark Trail Quad Folding Camp Chair with Cup Holder, Black",
    "rating": 4.5,
-   "reviews": 33395.0,
+   "reviews": 33429.0,
    "image": "https://i5.walmartimages.com/seo/Ozark-Trail-Basic-Quad-Folding-Camp-Chair-with-Cup-Holder-Black_8a3cf080-65de-4e18-86d3-9c14ee02ecff.597848ccbbcdc8f09fe1a81a8a5309a4.png?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "camping",
    "cat_label_zh": "露营与便携",
@@ -2602,15 +2629,15 @@
   },
   {
    "avg_rating": 4.7,
-   "total_reviews": 6764,
-   "with_text": 2277,
+   "total_reviews": 6775,
+   "with_text": 2280,
    "recommended_pct": 57,
    "dist_n": {
     "1": 220,
     "2": 106,
     "3": 159,
-    "4": 497,
-    "5": 5782
+    "4": 499,
+    "5": 5791
    },
    "dist_pct": {
     "1": 3,
@@ -2703,12 +2730,6 @@
    ],
    "bullets": [
     {
-     "polarity": "Neutral",
-     "pill": "Seating",
-     "aspect": "seat",
-     "summary": "The chair offers higher seating but seat depth is short; seams split."
-    },
-    {
      "polarity": "Positive",
      "pill": "Affordable price",
      "aspect": "value for money",
@@ -2737,6 +2758,12 @@
      "pill": "Very comfortable seat",
      "aspect": "seat comfort",
      "summary": "The chair has wide padding and smooth rocking."
+    },
+    {
+     "polarity": "Neutral",
+     "pill": "Seating",
+     "aspect": "seat",
+     "summary": "The chair offers higher seating but seat depth is short; seams split."
     }
    ],
    "top_negative": {
@@ -2787,20 +2814,6 @@
      "title": "",
      "text": "cost!! Same chair on qvc $ 21.00. not right!!!",
      "date": "3/22/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Disgusted with online purchase of chair.",
-     "text": "The chair came in a huge box that was beat up terribly. It was taped up as if it was opened six or seven times. The box was 10 times bigger than the chair itself and just bouncing around in the box. Also, the chair was not wrapped in plastic didn’t have any labels on. It didn’t have any indication of what it was. It looks like it was an old chair that was laying around somewhere, and they threw it in the box and sent it to me.",
-     "date": "5/17/2024",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "NEVER RECEIVED THE ITEMS I ORDERED! I am 100 percent convinced that this screw up will continue, I will be SHOCKED if I actually receive the right item if I get credit for the ones sent back, and my credit card shows up with the correct charges. Trying to speak to someone with an ounce of common sense is impossible, what is so difficult about taking back the chairs you sent me by mistake and sending me the right ones? I would love to speak to a live person with some kind of authority about the situation, my days as a Walmart customer are limited right now. Never have I experienced these issues with Amazon. YOUR COMPANY MADE THE MISTAKE YET I AM PAYING THE PRICE! Was I sent cheaper merchandise on purpose thinking I may not notice the difference because you sure are making it difficult to correct your mistake!",
-     "date": "11/8/2023",
      "helpful": 0
     },
     {
@@ -2893,30 +2906,44 @@
      "text": "I haven't received this order at this time! Was supposed to be delivered today at 7:30 pm on the 29th chairs have not been received.",
      "date": "12/1/2024",
      "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "not quality for price, shocks never been right since day one, do not recommend",
+     "date": "11/14/2024",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Disgusted with online purchase of chair.",
+     "text": "The chair came in a huge box that was beat up terribly. It was taped up as if it was opened six or seven times. The box was 10 times bigger than the chair itself and just bouncing around in the box. Also, the chair was not wrapped in plastic didn’t have any labels on. It didn’t have any indication of what it was. It looks like it was an old chair that was laying around somewhere, and they threw it in the box and sent it to me.",
+     "date": "5/17/2024",
+     "helpful": 1
     }
    ],
    "id": "16328953389",
    "title": "GCI Outdoor Freestyle Rocker XL Oversized Rocking Camping Chair with Cup & Phone Holder, Pewter",
    "short": "GCI Outdoor Freestyle Rocker XL Oversized Rocking Camping Chair with Cup & Pho",
    "rating": 4.7,
-   "reviews": 6755.0,
+   "reviews": 6764.0,
    "image": "https://i5.walmartimages.com/seo/GCI-Outdoor-Freestyle-Rocker-XL-Oversized-Rocking-Camping-Chair-with-Cup-Phone-Holder-Pewter_757b37fa-41df-4d5d-a7ca-820982f64ae6.d47e47043c1c944c2baccce550cf8bef.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "camping",
    "cat_label_zh": "露营与便携",
    "cat_label_en": "Camping",
-   "url": "https://www.walmart.com/ip/GCI-Outdoor-Freestyle-Rocker-XL-Oversized-Rocking-Camping-Chair-with-Cup-Phone-Holder-Pewter/16328953389?classType=VARIANT"
+   "url": "https://www.walmart.com/ip/GCI-Outdoor-Freestyle-Rocker-XL-Oversized-Rocking-Camping-Chair-with-Cup-Phone-Holder-Pewter/16328953389?classType=VARIANT&athbdg=L1800"
   },
   {
    "avg_rating": 4.6,
-   "total_reviews": 2701,
+   "total_reviews": 2704,
    "with_text": 778,
    "recommended_pct": 95,
    "dist_n": {
-    "1": 117,
+    "1": 118,
     "2": 53,
     "3": 105,
-    "4": 231,
-    "5": 2195
+    "4": 232,
+    "5": 2196
    },
    "dist_pct": {
     "1": 4,
@@ -3120,6 +3147,13 @@
     },
     {
      "rating": 1,
+     "title": "",
+     "text": "I don't know about quality yet. Item was delayed so I'm still waiting. To be honest a little annoyed you would send out this survey knowing that the product was delayed. And if you don't know that, its ********* and you should.",
+     "date": "11/4/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
      "title": "One short.",
      "text": "I ordered 4 cushions and received only 3. Please send me the fourth cushion!",
      "date": "4/6/2026",
@@ -3141,44 +3175,9 @@
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "Poorly made not sturdy. Lost it shape after one sitting. Looks as though I've had them for quite some time and in need of replacement. Very disappointed. Waste of time and money!!",
-     "date": "4/16/2025",
-     "helpful": 1
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Where is my other pad ?",
-     "date": "6/3/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Patio Chair cushion",
-     "text": "Stated it was delivered 4/15/25, but was not delivered. Searched and found it won't be delivered until July 14th. This is halfway through summer. Very disappointed.",
-     "date": "4/22/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Shop elsewhere!!!",
-     "text": "This is the 3rd time I’ve ordered from Wal-Mart and all 3 times the order has been messed up and said it was delivered and it wasn’t…….Horrible service!!!!!!!!",
-     "date": "4/21/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "I paid for the bigger ones with the head rest on it and got screwed.Because I got the the little cheapest ones , not the ones I paid for",
-     "date": "6/17/2025",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "I did not received this order eventhoug it says ot hasbeen delivered ! I am requesti ng this matter be handled Asap .",
-     "date": "4/22/2025",
+     "title": "Poor Service",
+     "text": "Walmart, has been sending me the incorrect color for the past 2 orders. i haven't received my correct item or my refund almost a month later.",
+     "date": "11/2/2026",
      "helpful": 0
     }
    ],
@@ -3186,7 +3185,7 @@
    "title": "Mainstays Tan Cabana Striped Outdoor Dining Chair Cushion, Seat and Back, 37 in L x 19.5 in W",
    "short": "Mainstays Tan Cabana Striped Outdoor Dining Chair Cushion, Seat and Back, 37 i",
    "rating": 4.6,
-   "reviews": 2700.0,
+   "reviews": 2701.0,
    "image": "https://i5.walmartimages.com/seo/Mainstays-37-L-x-19-5-W-Tan-Cabana-Stripe-1-Piece-Rectangle-Outdoor-Chair-Cushion_8636b89b-bc45-4e90-8f86-37ffbfa1f624.9b574ba70ffe2926ea1b9b8910643bc7.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "accessories",
    "cat_label_zh": "配件与耗材",
@@ -3195,7 +3194,7 @@
   },
   {
    "avg_rating": 4.5,
-   "total_reviews": 2309,
+   "total_reviews": 2310,
    "with_text": 894,
    "recommended_pct": 93,
    "dist_n": {
@@ -3203,7 +3202,7 @@
     "2": 28,
     "3": 62,
     "4": 146,
-    "5": 1937
+    "5": 1938
    },
    "dist_pct": {
     "1": 6,
@@ -3341,52 +3340,52 @@
    "neg_samples": [
     {
      "rating": 1,
-     "title": "Disappointed",
-     "text": "I ordered the same chairs last year in a different color and the quality of the cushions was much better. What I liked about the other set I ordered was that it had covers for winter storage. The new ones have covers too, but they don't fit! They are too small and no matter how much I try only half of the cover goes on. Since the covers are bundled with the chairs I would have to return everything to try and get covers that fit. Very disappointing Walmart. ☹️",
-     "date": "8/24/2026",
-     "helpful": 0
+     "title": "The worst buying experience, absolute clown show",
+     "text": "Walmart has to be the WORST online shopping experience known to man. Ordering system with constant automated cancelling for no reason. Automated AI customer service system that drops phone calls at random. Humans who, after spending upwards of 20 minutes on the AI system to get to, though nice, know virtually nothing and control nothing. After multiple attempts at purchase and multiple cancellations or delays turned cancellations for no apparent reason and no recourse, we ended up with chairs for this and no sofa with the sofa sold out. Needless to say, its back to Amazon, because Walmart’s online system is a total clown show.",
+     "date": "8/4/2025",
+     "helpful": 2
     },
     {
      "rating": 1,
-     "title": "Awful",
-     "text": "Terrible customer service. Purchase 4 chairs online. They come in a pack of two and have to be assembled. Assembly is awful. One of the chairs came with a severe bent metal frame for the seat. We purchase the 4 for photos that had to be done a week later. All of the documents say do not return to the store and call their customer service number if there’s a problem. When you call, It’s a recording that says to just email them. So we emailed and sent info and photos they responded. They responded saying they would send a new frame seat piece but it would take 10 business days to even process before they could ship the piece. They did not apologize for a damaged piece and did not make any attempt to communicate and care or concern or acknowledge inconvenience whatsoever. We told them nevermind that’s ridiculous we will just return everything . (Again a HUGE inconvenience) They didn’t even respond back. Essentially they want you to just say forget it so they have to do nothing and have no responsibility. Nothing takes 10 business days to process unless your “customer service” doesn’t actually exist. Lesson learned.",
-     "date": "3/6/2026",
+     "title": "Beware! Read all reviews",
+     "text": "Well after reading all the reviews I was silly enough to purchase thinking my experience would be different. I purchased this chair set and the matching sofa set in store. When we got the chairs put up, there’s no screws at the top to keep the side pieces of chair attached and there were large noticeable gaps. It’s a gorgeous and high quality set they just don’t make them where they’ll last. We couldn’t complete putting sofa together as it was missing the frame pieces you sit on… how did they package these without two very large pieces? The clips to keep both pieces of sofa together wasn’t in box either. Box was sealed so it wasn’t a previous return. So disappointed and frustrating having to take everything apart, put back in boxes and take to the store.",
+     "date": "2/8/2025",
      "helpful": 1
     },
     {
      "rating": 1,
-     "title": "Came damaged and impossible to easily return",
-     "text": "Assembled one of the chairs no problem, second chair had a damaged panel. Options were to take the whole thing apart and wait for a freight carrier to come pick it up and wait to get a replacement within a month. Tried to expedite, and took the damaged chair to the store as both don’t fit in my vehicle. They said I’d have to bring both fully assembled chairs in for return. Basically a complete nightmare to deal with. Still not certain of a resolution.",
-     "date": "5/11/2024",
-     "helpful": 5
+     "title": "Do not buy!",
+     "text": "Very poor quality materials",
+     "date": "5/25/2024",
+     "helpful": 1
     },
     {
      "rating": 1,
-     "title": "Damaged Seat",
-     "text": "The order was received quickly; however, one of the pieces was damaged. We have called Customer Care and emailed them (pictures of damaged part, part number and our receipt were provided) as instructed; but have had no response. Phone calls are never answered stating they are unavailable and you should call back during their normal business hours (between 10:30 a.m. and 5:00 p.m.)...which IS when we called. Voicemail message was left. Based on the price paid for these chairs I would think that you would honor our request to replace the damaged seat.",
-     "date": "6/19/2025",
-     "helpful": 3
+     "title": "No assembly",
+     "text": "I am still waiting for someone from Angi to actually assemble my set. We paid for it, but they haven't shown up THREE TIMES for ridiculous reasons (wouldn't get out of car because it was drizzling, yet set was to be assembled in garage). Extremely disappointed in this service.",
+     "date": "4/7/2025",
+     "helpful": 0
     },
     {
      "rating": 1,
-     "title": "disappointed",
-     "text": "the wicker color is not as pictured, it is grey, not natural.",
-     "date": "3/14/2024",
-     "helpful": 3
-    },
-    {
-     "rating": 1,
-     "title": "Delivered to the wrong address",
-     "text": "Items were delivered to the wrong address!! When I called, I was disconnected twice! Went on chat, and was told it had to be escalated to a supervisor. Huge waste of time…and money!! Give me my refund now!!!!",
-     "date": "5/2/2024",
+     "title": "Damaged upholstery",
+     "text": "Bottom cushion was damaged inside the packaging Want a replacement",
+     "date": "7/7/2025",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Didn’t receive my sofa and table",
-     "date": "6/4/2025",
-     "helpful": 0
+     "text": "Faulty parts",
+     "date": "3/30/2025",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "Fumigate Walmart boxes",
+     "text": "Bought 3 boxes were bugs on it some dead and some little ones are a live",
+     "date": "8/7/2024",
+     "helpful": 1
     },
     {
      "rating": 1,
@@ -3397,17 +3396,24 @@
     },
     {
      "rating": 1,
-     "title": "Faulty Chair & Wrong Cushion Covers",
-     "text": "One of the chair backs is faulty. There's supposed to be a hole where a screw can fit, however the hole doesn't fully go through (pictures for reference). Therefore it makes it where you can't fully screw in the back piece. Also, they sent me cushion covers for the couch piece instead of the chairs so the covers are significantly larger than the cushions. Super disappointed because it's going to be such a hassle to box back up for a return.",
-     "date": "10/20/2026",
-     "helpful": 0
+     "title": "WALMART POOR CUSTOMER SERVICE",
+     "text": "After 8-9 months of limited use of our furniture and covers, the covers shredded and the top of furniture disintegrated into small piece. Walmart would NOT do anything to make this right as they have a 90 day return policy. It was an expensive purchase.",
+     "date": "2/3/2026",
+     "helpful": 3
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "We never received the items",
-     "date": "11/5/2026",
-     "helpful": 0
+     "title": "Poor Manufacturing…..holes do not align for screws",
+     "text": "As others have stated, these chairs are poorly manufactured and Walmart still continues to sell the product. The holes for the screws do not align and therefore is useless. I thought I would give it a chance in hopes I would get one that did align…..no such luck. Now, the only option is the repackage the item and send back this huge box. What a pain! Never again Walmart.",
+     "date": "3/26/2024",
+     "helpful": 4
+    },
+    {
+     "rating": 1,
+     "title": "Came damaged and impossible to easily return",
+     "text": "Assembled one of the chairs no problem, second chair had a damaged panel. Options were to take the whole thing apart and wait for a freight carrier to come pick it up and wait to get a replacement within a month. Tried to expedite, and took the damaged chair to the store as both don’t fit in my vehicle. They said I’d have to bring both fully assembled chairs in for return. Basically a complete nightmare to deal with. Still not certain of a resolution.",
+     "date": "5/11/2024",
+     "helpful": 5
     },
     {
      "rating": 1,
@@ -3415,6 +3421,13 @@
      "text": "The customer service at the Antioch store and Round Lake Beach store was horrific! I would have loved the items but one box was not delivered. The item was mysteriously cancelled and the Antioch store blamed on the round lake store and the round lake store blamed it on the Antioch store. I was told the order was fixed by management in round lake and the box should come on Saturday. When Saturday came manager Jaime and Liz didn’t care, they said return the items. when my husband drove over to Round lake to see there were two new boxes available to be purchased. So, when the store made the error, they clearly didn’t care.",
      "date": "6/13/2025",
      "helpful": 4
+    },
+    {
+     "rating": 1,
+     "title": "Damaged Seat",
+     "text": "The order was received quickly; however, one of the pieces was damaged. We have called Customer Care and emailed them (pictures of damaged part, part number and our receipt were provided) as instructed; but have had no response. Phone calls are never answered stating they are unavailable and you should call back during their normal business hours (between 10:30 a.m. and 5:00 p.m.)...which IS when we called. Voicemail message was left. Based on the price paid for these chairs I would think that you would honor our request to replace the damaged seat.",
+     "date": "6/19/2025",
+     "helpful": 3
     },
     {
      "rating": 1,
@@ -3479,15 +3492,15 @@
   },
   {
    "avg_rating": 4.7,
-   "total_reviews": 106345,
-   "with_text": 38130,
+   "total_reviews": 106399,
+   "with_text": 38135,
    "recommended_pct": 46,
    "dist_n": {
-    "1": 2491,
+    "1": 2494,
     "2": 880,
-    "3": 3285,
-    "4": 12365,
-    "5": 87324
+    "3": 3286,
+    "4": 12368,
+    "5": 87371
    },
    "dist_pct": {
     "1": 2,
@@ -3606,9 +3619,9 @@
    ],
    "top_negative": {
     "rating": 1,
-    "title": "burner or valve issue",
-    "text": "my unit arrived defective one of the burners does not stay lit for more than 5 minutes. I've been on the line with Blackstone support and have done some trouble shooting on the unit but it still won't work for me. i bought this at a great price but like they say it was too good to be true. I receive help from Blackstone but its about fixing it myself, i didnt buy it to fix it i bought it to cook on it.",
-    "date": "5/18/2026",
+    "title": "Showed up rusted",
+    "text": "This is a disgrace the way this showed up. Already had a ton of rust on it. I am unable to load this up and take it back to a store so something needs to be done to fix this. Do not buy this piece of junk, you can see photos of how this showed up even though it's brand new. Walmart needs to issue a full refund or send someone out to pick this up and bring me a new one",
+    "date": "5/29/2026",
     "helpful": 3
    },
    "top_positive": {
@@ -3619,41 +3632,6 @@
     "helpful": 3
    },
    "neg_samples": [
-    {
-     "rating": 1,
-     "title": "Damaged",
-     "text": "It was crushed on the edges so bad that the legs could not extend. We had to return it",
-     "date": "3/20/2019",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Unhappy Blackstone Griddle owner",
-     "text": "The griddle does not get hot enough to cook the food thoroughly. Whether it’s pancakes, bacon, sausage, chicken, steaks, everything we’ve tried is not cooked through or evenly.",
-     "date": "1/17/2024",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Delivery",
-     "text": "The driver left the box out in plain view of the road and didn’t read the delivery instructions I left. Product was great and a 5 star! but this is exactly how items get stolen when left out in plane view.",
-     "date": "2/6/2024",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "came dented and company wanted to give me $30 credit",
-     "date": "12/12/2023",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Igniter doesn’t work",
-     "text": "On first use igniter did not work, have to use a lighter",
-     "date": "10/19/2024",
-     "helpful": 0
-    },
     {
      "rating": 1,
      "title": "Huge disappointment",
@@ -3677,16 +3655,16 @@
     },
     {
      "rating": 1,
-     "title": "misleading",
-     "text": "i paid $25 more on line than the unit in the store that had a cover. I contacted Wal-Mart and never heard anything from them.",
-     "date": "10/8/2023",
+     "title": "Horrible product broke within 60 days.",
+     "text": "Bought at black Friday. And the igniter already broken. Trying to get manufacturer to replace or fix but no response. Don't buy this piece of crap.",
+     "date": "1/1/2024",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Horrible product broke within 60 days.",
-     "text": "Bought at black Friday. And the igniter already broken. Trying to get manufacturer to replace or fix but no response. Don't buy this piece of crap.",
-     "date": "1/1/2024",
+     "title": "misleading",
+     "text": "i paid $25 more on line than the unit in the store that had a cover. I contacted Wal-Mart and never heard anything from them.",
+     "date": "10/8/2023",
      "helpful": 0
     },
     {
@@ -3712,6 +3690,13 @@
     },
     {
      "rating": 1,
+     "title": "Damaged",
+     "text": "It was crushed on the edges so bad that the legs could not extend. We had to return it",
+     "date": "3/20/2019",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
      "title": "",
      "text": "Cheaply made. Almost impossible to fold up.",
      "date": "3/18/2018",
@@ -3719,44 +3704,72 @@
     },
     {
      "rating": 1,
-     "title": "Might be good, Walmart has no idea how to deliver",
-     "text": "Beware buying such a large, heavy item if you have no way of picking it up yourself. Walmart will deliver this leaving it practically in the road. It's extremely heavy, and then you'll be on your own. They also will NOT reimburse you when they deliver it practically in the road, after they say they will. I had to spend extra money to hire someone to pick it up. So is it a good product? Sure. But Walmart is a terrible company when it comes to delivery.",
-     "date": "10/10/2026",
+     "title": "",
+     "text": "igniter inoperable",
+     "date": "4/25/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Inaccurate heating",
+     "text": "Each zone is almost 100 degrees different from front to back. I have a lazer heat gun to see what the temperature is.Very disappointed in the product",
+     "date": "7/5/2026",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "My delivery was fine. No problem. We discovered after being out together that the top was bent in 2 corners. I'm not sure how it would be right out the box. For as much as this thing cost, I'm not sure why it would arrive with a dented and chipped lid. I said take it back but it was already put together.",
-     "date": "8/3/2026",
+     "text": "They left my delivery in front of my driveway. My garage if full and had to push this into my house. On the delivery it said they would leave it at the front door. WOW",
+     "date": "12/5/2023",
      "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Worst Customer Service Experience EVER",
-     "text": "If I could give this a lower score I would. Dealing with Walmart has been the worst experience. I received the item from the wal mart store. When I got home the item was so badly damaged it was unusable. I went to exchange it for the same item at the store and they told me they do not do that. I would have to get a refund. I returned the item and initiated the refund process. Over three weeks went by and I still did not get my refund. I called and spoke to customer service who told me there was an error and they would have to reprocess the return. Two weeks later and still no refund. I just called and after being bounced from one customer service person to the next, I finally got someone to help me. the customer service person told me it had been processed incorrectly and that he is going to fix it. I asked if I would get any type of confirmation email for the return and he said maybe you will maybe not but in 10 business days you should have your refund. Horrible experience and I will never order anything online from Walmart again. Such a joke of a company.",
-     "date": "4/6/2025",
-     "helpful": 4
     },
     {
      "rating": 1,
      "title": "",
-     "text": "I would love to review but the \"Angie\" service that I paid nearly $100 for to assemble the grill hasn't made it to me to assembke it yet. it has postponed and changed 2 previous times. Now they are supposed to come Tuesday. if they do, I might actually get to use it and review it",
-     "date": "6/28/2026",
+     "text": "waited 4 hours to sit for 30 minutes to find out the didn't have half my order. It was paid for and I have a house full of people waiting to eat. absolutely horrible",
+     "date": "6/11/2023",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Not happy with item or delivery",
-     "text": "I bought this item as a Mothers Day gift for my daughter. The blackstone Arrived in a bookend box. The driver Left at the bottom of the driver near the sidewalk. Half of the blackstone was inside the broken box. The rest of the items were outside the box and left beside the box. I still have not received the replacement blackstone.",
-     "date": "5/19/2026",
+     "title": "Poor delivery",
+     "text": "Delivery people put outside in pouring rain rather than putting under front door with cover Box was soaked through- I know the box was heavy but come on leaving in rain when it could have been put under a roof is pure laziness",
+     "date": "9/17/2023",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "Do not have this shipped. Order for pickup!!!!!!!",
-     "text": "This is not feedback on the product, but Walmarts customer service. I saw this item on sale for memorial with free shipping from the local store. I typically shop in store,but thought i'd save myself some time. I received an \"on the way\" text from walmart. We went outside to wait for delivery because we live minutes from the local walmart, and to help assist with unloading because it's a heavy item. While outside, I get the \"delivered\" text message. The photo is literally a picture of the box. Not my house, not my door, nothing to help identify if it was delivered the wrong address. A zoomed in picture of the box. I contact walmart immediately, chat told me they'll send refund request. Refund got denied 4 times. After so much back and forth, the latest rep told me to file a chargeback and file a police report. Which I have done, and have provided camera footage that no one ever showed up to my house. I live in a relative small neighborhood and drove around to look if it was misdelivered. I reached out to chat and asked if they could update notes on my profile with the police report number so they could see the video footage. The rep ended the call, and would not take any additional notes. So I am left writing this review to warn future buyers. Do a pickup instead, NEVER order online for delivery. Walmart will never be on your side EVEN with proof and your only hope of recovery is a chargeback.",
-     "date": "5/29/2026",
+     "title": "",
+     "text": "We love the Blackstone itself. The delivery of it was ridiculous. The driver left a box that looked like a bear had clawed it then dropped it off the truck. It was laughable to think that the driver would leave such a damaged package. The photo the driver took showing where our package was left, to prove it was delivered, was blurred. Wonder why????. We had to lift this heavy box back into our vehicle and return it to the store. I could go on and on about the subpar service in the store. We did end up returning and then re-purchasing a new Blackstone in the store . We love it. Delivery gets zero stars! Grill gets 5.",
+     "date": "8/12/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Bad service delivery",
+     "text": "Delivery sucked had to wait till the following day to get it because OGP can’t do their job right",
+     "date": "5/1/2025",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "never received the product",
+     "date": "2/12/2023",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "Never received it",
+     "text": "I disliked how an idiot put it in front of my garage while I wasn’t home and it wasn’t there when I got home. If I could I would give zero stars!",
+     "date": "8/1/2024",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Never received the product. I purchased the item and yall snatched the money. Whole time it was a scam.",
+     "date": "2/23/2024",
      "helpful": 0
     }
    ],
@@ -3764,7 +3777,7 @@
    "title": "Blackstone Original Pre-Seasoned Outdoor Griddle, 36 Inch 4-Burner Flat Top Grill with Omnivore Griddle Top and Hard Cover, Black",
    "short": "Blackstone Original Pre-Seasoned Outdoor Griddle, 36 Inch 4-Burner Flat Top Gr",
    "rating": 4.7,
-   "reviews": 106274.0,
+   "reviews": 106344.0,
    "image": "https://i5.walmartimages.com/seo/Blackstone-Original-Outdoor-Griddle-4-Burner-36-Inch-Flat-Top-Grill-with-Hard-Cover-Black_bb0f19b1-803c-417b-b655-489d1ae2c1da.998a124cf4d114689dc8963c7f5dd8c8.jpeg?odnHeight=180&odnWidth=180&odnBg=FFFFFF",
    "cat": "grill_fire",
    "cat_label_zh": "烧烤与火炉",
@@ -3773,15 +3786,15 @@
   },
   {
    "avg_rating": 4.6,
-   "total_reviews": 20272,
-   "with_text": 6804,
+   "total_reviews": 20278,
+   "with_text": 6805,
    "recommended_pct": 94,
    "dist_n": {
     "1": 512,
     "2": 184,
     "3": 805,
-    "4": 3043,
-    "5": 15728
+    "4": 3044,
+    "5": 15733
    },
    "dist_pct": {
     "1": 3,
@@ -3805,7 +3818,7 @@
     },
     {
      "name": "Value For Money",
-     "mentions": 276
+     "mentions": 277
     },
     {
      "name": "For Travel",
@@ -3837,7 +3850,7 @@
     },
     {
      "name": "Cover",
-     "mentions": 112
+     "mentions": 113
     },
     {
      "name": "Home Use",
@@ -3882,6 +3895,12 @@
    ],
    "bullets": [
     {
+     "polarity": "Negative",
+     "pill": "Unattached cover",
+     "aspect": "cover",
+     "summary": "The lid detaches and has no hinges or screws to secure it."
+    },
+    {
      "polarity": "Positive",
      "pill": "Sleek appearance",
      "aspect": "appearance",
@@ -3910,12 +3929,6 @@
      "pill": "Perfect portable size",
      "aspect": "size",
      "summary": "The 22-inch model accommodates cooking for two to four people."
-    },
-    {
-     "polarity": "Negative",
-     "pill": "Unattached cover",
-     "aspect": "cover",
-     "summary": "The lid detaches and has no hinges or screws to secure it."
     }
    ],
    "top_negative": {
@@ -3935,150 +3948,136 @@
    "neg_samples": [
     {
      "rating": 1,
-     "title": "",
-     "text": "As of yet, ********* I haven't received my order, so I can't rate it.",
-     "date": "11/22/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Missing parts",
-     "date": "10/8/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Never received",
-     "date": "11/5/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "I really needed a griddle for brunch I was planning. I got it last minute and screws were missing and top was dented in making it hard to attach. This is my first griddle, and I love the idea of having one, but I hate the hassle of returning things. So, I will be using broken and all =-)",
-     "date": "9/4/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "My delivery was in a beat upbox and clear taped up",
-     "text": "The item was delivered in a beat up box and the grill was unprotected and then clear taped together. I have pics but Walmart said that they couldn't take them of the box. The delivery person took a pic of the only side the wasn't torn when he delivered it but the other 3 sides were torn and clear taped together and faced away from him. I called Walmart and they pretty much said sorry but that's it! I could bring it back etc so needless to say I won't be getting home delivery or buying from Walmart anymore. Frustrated and disappointed in Walmart.",
-     "date": "7/10/2024",
+     "title": "Dont but this one…lid sucks",
+     "text": "Why would they cheap out and not put a hinge on the lids. What a waste. Buy the one with the hinged lid and stand for a few bucks more. Or better yet…Blackstone make the hard lid hinge instead of me having to go buy hinges a hardware store Corporate cheapness and beancounters suck",
+     "date": "6/27/2026",
      "helpful": 1
     },
     {
      "rating": 1,
-     "title": "",
-     "text": "So disappointed! These are supposed to be amazing grills, to bad they make them with such cheap parts. The regulator wasn't doing its job therefore I couldn't use it.",
-     "date": "8/20/2025",
-     "helpful": 1
+     "title": "Never ordering from Walmart.com again",
+     "text": "They sent me a very used and damaged product with missing parts and no instructions. Grease and rust all over it. No propane regulator. When I tried to get a replacement they were out of stock. I ordered a NEW griddle and got someone's trash with no option to get it replaced, only to return it so they can ship it to someone else.",
+     "date": "9/2/2024",
+     "helpful": 4
+    },
+    {
+     "rating": 1,
+     "title": "Disappointed",
+     "text": "Wow, thought it would be perfect but the auto ignitors are inconsistent, the surface temp is inconsistent, propane bottle sits too close to heat (I used professional heat sensor to check temp) and knobs don't stay on. Used whole bottle of propane to season following directions and hamburger stuck. Don't even ask about pancakes. It was mess to clean. Tried to email customer service for help, but you have to be registered and couldn't figure out where to do that... I'll try calling again when I get time as they weren't available over the weekend",
+     "date": "7/9/2024",
+     "helpful": 3
+    },
+    {
+     "rating": 1,
+     "title": "Damaged.",
+     "text": "Received damaged box and rusted parts. The box looked like it was already opened and new tape was placed over it. The griddle was already rusty in some parts and the lid was dented.",
+     "date": "7/16/2024",
+     "helpful": 10
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Box was smashed, and the propane inlet was broke. We are returning.",
-     "date": "6/3/2025",
+     "text": "Came with a bent lid, missing the hinges, and the base wobbled. Not easy to return but will definitely be looking for another brand",
+     "date": "6/20/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Not what I expected, didn't keep it.",
+     "text": "Looks cheap and can't cook with lid closed.",
+     "date": "8/14/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Sad face",
+     "text": "So I have purchased 3 different black stones. The first one (griddle) lasted about 3 months and the teflon started coming off the 2nd one ( griddle ) lasted about 9 months and my son ONLY USED black stone cooking tools and the Teflon started peeling off and was scratching her so I bout the adventure an we have NO HANDLE with the lid and we just opened the box. So now what? He is only 20 y/o and trying to learn how to cook. The first 2 made great burgers and taco meat, bacon but they didn’t last long for the price… hope they send me handle… or we can’t use it… so there’s that. I don’t know what to do…",
+     "date": "2/8/2026",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "Can’t use the lid for cooking!! Company called!!",
+     "text": "Ordered it to make crumpets precisely because it has a lid. First thing out the box the lid has a warning not to use while cooking. Crumpets need covered when cooking for five minutes. After checking online it was such a mixed bag of reviews whether to use it or not I called the company. Well, they say no, it will rust and warp. It’s a big useless piece of equipment that will be returned today. The bolt holes on the lid don’t match up and came with no bolts. Very dissatisfied as the company does not tell the consumer this problem until the box is opened. The warning is on the lid and NOWHERE in the instruction Manual or any sales description.",
+     "date": "4/16/2025",
      "helpful": 2
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Stopped working after one use",
-     "date": "8/11/2025",
+     "text": "Received defective item that didn't heat up enough to season the griddle. Had to return. Waste of time and money.",
+     "date": "10/12/2025",
+     "helpful": 0
+    },
+    {
+     "rating": 1,
+     "title": "",
+     "text": "Had it shipped to the location we were going. We put it together and put the propane on and it would not start. The valve regulator device would not allow propane to flow through. We ended up returning it.",
+     "date": "10/4/2024",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "Missing hardware",
+     "text": "Well it is apparent that this item was returned and put back to inventory, well they didn’t check if everything was there. Bolts and nuts missing for the lid ….. carton definitely re-taped and carton well used. Carrier took a pic",
+     "date": "1/18/2025",
      "helpful": 1
     },
     {
      "rating": 1,
      "title": "",
-     "text": "order was sent to the wrong address",
-     "date": "7/12/2024",
+     "text": "You never drilled the holes for the lid or supply hardware very upset",
+     "date": "10/12/2025",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "Was a fraud bought by someone we don't know and Walmart wouldn't investigate",
-     "date": "12/19/2024",
+     "text": "Was receive use I don’t understand why something use would be resold if paid full price. It did have scuff marks and looks as if someone cook on it.",
+     "date": "5/11/2025",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "Disappointed.",
+     "text": "Apparently leaking propane. Only cooked 3 small breakfasts but have used 3 small propane cylinders. Tightened all connections and checked for leaks but can't locate where it's leaking.",
+     "date": "12/5/2023",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "We just got this a few days ago, seasoned it, and used it once. The second time we went to use it, it won't heat up. I will be returning this item.",
-     "date": "6/7/2026",
+     "text": "box was all beat up. item looks like its been thrown around roofly. most likely damaged. not impressed this was supposed to be xmas present. but too roof too give as present. not pleased.",
+     "date": "10/23/2024",
+     "helpful": 1
+    },
+    {
+     "rating": 1,
+     "title": "I didn't get all the parts and it's it's only set",
+     "text": "terrible I didn't get all the parts except for a propane canister not a propane tank I didn't get the parts to put the cover on and above all this didn't even come with a cover",
+     "date": "5/20/2024",
      "helpful": 0
     },
     {
      "rating": 1,
      "title": "",
-     "text": "The hood does not attach.",
-     "date": "8/11/2026",
+     "text": "Got to love when you're standing outside your house and you get an alert that says your order was just delivered. And yet there is no delivery, no delivery drivers, and no package. Couldn't have missed it, I was LITERALLY outside. Good ol walmart for you. Then I reach out and it tells me to give it 2 days and if it still doesn't show to contact them. If it says it was delivered at 5:11 but it wasn't, what is waiting two days going to do.",
+     "date": "11/25/2023",
      "helpful": 0
     },
     {
      "rating": 1,
-     "title": "DO NOT SHOP WALMART ONLINE",
-     "text": "Do not buy from Walmart online",
-     "date": "8/29/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Missing parts",
-     "text": "Missing the knobs. Very frustrating.",
-     "date": "6/13/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Would not stay connected.",
-     "date": "7/13/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "I can't get the thing to light. Should have stuck with charcoal",
-     "date": "7/25/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "Better not be broken came all beat up",
-     "date": "6/15/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "Did not come with all parts.....",
-     "text": "Did not come with screws to hold the cover up.",
-     "date": "7/5/2026",
-     "helpful": 0
-    },
-    {
-     "rating": 1,
-     "title": "",
-     "text": "it was not delivered to my address .. have no idea were it was delivered.. walmart delivery drivers just can't seem to do there job and deliver to the right address..",
-     "date": "5/25/2025",
-     "helpful": 2
-    },
-    {
-     "rating": 1,
-     "title": "griddle leg kit made cheaply and is a waste of money",
-     "text": "The base of the griddle kit is adjustable. But the screws you need to remove to adjust it are cheaply made and overtightened. Attempting to remove the screws causes the screws to strip with extreme ease ( indicating a cheap metal) rendering them unremovable.",
-     "date": "5/15/2026",
-     "helpful": 0
+     "title": "I was fooled by walmart mega offers!!!!!!!",
+     "text": "This is the second time i orderered and pay merchandise through walmart on line and after waiting for it for a long time and with high expectatives they cancel the order . I am really unsatisfied with the experience, this last article was a cyber monday great offer with a great price and they didn't even told me they will substitute it for something equal at the spacial price.",
+     "date": "12/16/2023",
+     "helpful": 1
     }
    ],
    "id": "3439939603",
    "title": "Blackstone Adventure Ready Outdoor Griddle, 22 Inch 2-Burner Flat Top Grill with Cover, Black",
    "short": "Blackstone Adventure Ready Outdoor Griddle, 22 Inch 2-Burner Flat Top Grill wi",
    "rating": 4.6,
-   "reviews": 20266.0,
+   "reviews": 20272.0,
    "image": "https://i5.walmartimages.com/seo/Blackstone-Adventure-Ready-Outdoor-Griddle-22-Inch-2-Burner-Flat-Top-Grill-with-Cover-Black_1376c146-68c3-40c6-8cbe-6134ee89c152.49ab51c07859dad1190fb8748a8807c0.jpeg",
    "cat": "grill_fire",
    "cat_label_zh": "烧烤与火炉",
@@ -4091,65 +4090,81 @@
    "key": "value",
    "zh": "失望 / 退款退货",
    "en": "Disappointment & returns",
-   "negative": 73,
+   "negative": 70,
    "products": 14,
    "cats": {
-    "patio_set": 11,
-    "mix_match": 8,
-    "umbrella": 9,
-    "canopy": 12,
+    "patio_set": 17,
+    "mix_match": 5,
+    "umbrella": 8,
+    "canopy": 7,
     "camping": 9,
-    "accessories": 14,
-    "grill_fire": 10
+    "accessories": 11,
+    "grill_fire": 13
    },
-   "quote": "I received this item and was shorted a back pillow from one of the chairs... We have been trying to contact walmart/Better Homes & Gardens for 3 weeks now and keep getting the run around. They told us that we did receive the delivery and we"
+   "quote": "Horrid customer service by Walmart. I purchased this set and it was just delivered. Put it together. Decided to get the matching coach. Noticed the price dropped. Contacted Walmart for a price adjustment and was told NO! WOW they no longer "
   },
   {
    "key": "damage",
    "zh": "到货破损 / 包装差",
    "en": "Arrived damaged / poor packaging",
-   "negative": 39,
-   "products": 12,
+   "negative": 42,
+   "products": 11,
    "cats": {
-    "patio_set": 11,
-    "mix_match": 7,
+    "patio_set": 10,
+    "mix_match": 9,
     "umbrella": 1,
-    "canopy": 3,
-    "camping": 3,
-    "accessories": 6,
+    "canopy": 2,
+    "camping": 5,
+    "accessories": 7,
     "grill_fire": 8
    },
-   "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
+   "quote": "The chairs are super uncomfortable and don’t fit adults size butts at all. It states on the packaging that it holds up to 250lbs. No way it holds that much. I weigh 195 and I’m 5’11. I can’t fit in this chair at all. It was a cheap purchase"
+  },
+  {
+   "key": "service",
+   "zh": "客服与售后不佳",
+   "en": "Customer service & warranty",
+   "negative": 28,
+   "products": 8,
+   "cats": {
+    "patio_set": 12,
+    "mix_match": 3,
+    "umbrella": 2,
+    "accessories": 8,
+    "grill_fire": 3
+   },
+   "quote": "Horrid customer service by Walmart. I purchased this set and it was just delivered. Put it together. Decided to get the matching coach. Noticed the price dropped. Contacted Walmart for a price adjustment and was told NO! WOW they no longer "
+  },
+  {
+   "key": "fabric",
+   "zh": "面料 / 做工瑕疵",
+   "en": "Fabric & workmanship defects",
+   "negative": 26,
+   "products": 12,
+   "cats": {
+    "patio_set": 4,
+    "mix_match": 4,
+    "umbrella": 4,
+    "canopy": 8,
+    "camping": 3,
+    "accessories": 1,
+    "grill_fire": 2
+   },
+   "quote": "If I could give this canopy a 0 star rating, I would. The fabric ripped immediately when we set it up, the stakes wouldn't hold a plastic bag into the ground, and the metal legs bent faster than green grass through a goose. We threw it away"
   },
   {
    "key": "stability",
    "zh": "结构不稳 / 易倒",
    "en": "Sturdiness & stability",
-   "negative": 33,
+   "negative": 26,
    "products": 11,
    "cats": {
     "patio_set": 3,
-    "mix_match": 8,
-    "umbrella": 1,
-    "canopy": 14,
+    "mix_match": 6,
+    "umbrella": 2,
+    "canopy": 10,
     "camping": 3,
-    "accessories": 2,
     "grill_fire": 2
-   },
-   "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
-  },
-  {
-   "key": "assembly",
-   "zh": "安装组装困难",
-   "en": "Hard to assemble",
-   "negative": 30,
-   "products": 7,
-   "cats": {
-    "patio_set": 7,
-    "mix_match": 5,
-    "canopy": 9,
-    "accessories": 2,
-    "grill_fire": 7
    },
    "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
   },
@@ -4157,60 +4172,72 @@
    "key": "durability",
    "zh": "材质耐久性差",
    "en": "Durability & material quality",
-   "negative": 29,
-   "products": 12,
+   "negative": 24,
+   "products": 10,
    "cats": {
-    "mix_match": 7,
-    "umbrella": 5,
-    "canopy": 6,
-    "camping": 4,
+    "patio_set": 1,
+    "mix_match": 2,
+    "umbrella": 7,
+    "canopy": 1,
+    "camping": 3,
     "accessories": 2,
-    "grill_fire": 5
+    "grill_fire": 8
    },
    "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
   },
   {
-   "key": "fabric",
-   "zh": "面料 / 做工瑕疵",
-   "en": "Fabric & workmanship defects",
-   "negative": 28,
-   "products": 11,
-   "cats": {
-    "patio_set": 4,
-    "mix_match": 2,
-    "umbrella": 3,
-    "canopy": 14,
-    "camping": 3,
-    "accessories": 1,
-    "grill_fire": 1
-   },
-   "quote": "although the frame quality is good, the fabric stiching is not. its already starting to tear and we have only sat on it for a 5 -10 times. we are all under the waight limit for this product."
-  },
-  {
-   "key": "service",
-   "zh": "客服与售后不佳",
-   "en": "Customer service & warranty",
-   "negative": 25,
+   "key": "assembly",
+   "zh": "安装组装困难",
+   "en": "Hard to assemble",
+   "negative": 21,
    "products": 7,
    "cats": {
-    "patio_set": 11,
-    "mix_match": 2,
-    "canopy": 1,
-    "accessories": 7,
+    "patio_set": 4,
+    "umbrella": 3,
+    "canopy": 8,
+    "accessories": 2,
     "grill_fire": 4
    },
-   "quote": "The sofa came broken. When I called they said I had to repackage (almost impossible) and return before they will send a replacement. First the box is huge and heavy and second I don't have vehicle large enough to bring it back. Finally the "
+   "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
   },
   {
    "key": "base",
    "zh": "底座 / 配重不足",
    "en": "Weak base / insufficient weight",
-   "negative": 16,
-   "products": 7,
+   "negative": 18,
+   "products": 10,
+   "cats": {
+    "patio_set": 2,
+    "mix_match": 2,
+    "umbrella": 6,
+    "canopy": 4,
+    "camping": 1,
+    "grill_fire": 3
+   },
+   "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
+  },
+  {
+   "key": "wind",
+   "zh": "抗风能力弱",
+   "en": "Poor wind resistance",
+   "negative": 10,
+   "products": 4,
+   "cats": {
+    "umbrella": 3,
+    "canopy": 7
+   },
+   "quote": "Cheaply Made-- Arms are made of plastic. Will not with stand any wind pulls out of base even being tighten into. Falls apart easily. Only have had it a week. And broke. With the cost of it, sure does not hold up."
+  },
+  {
+   "key": "mechanism",
+   "zh": "操作机构故障",
+   "en": "Mechanism & hardware failure",
+   "negative": 6,
+   "products": 6,
    "cats": {
     "mix_match": 1,
-    "umbrella": 7,
-    "canopy": 6,
+    "umbrella": 2,
+    "canopy": 1,
     "grill_fire": 2
    },
    "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
@@ -4219,53 +4246,25 @@
    "key": "size_fit",
    "zh": "尺寸与描述不符",
    "en": "Size / fit mismatch",
-   "negative": 7,
-   "products": 6,
-   "cats": {
-    "umbrella": 2,
-    "canopy": 1,
-    "camping": 1,
-    "accessories": 2,
-    "grill_fire": 1
-   },
-   "quote": "My husband and I bought outdoor cushions at two different places, and one set of four were just too small. So, I ordered two sets for our swing and bench, and they were too large. I need to return them. Will any Walmart do for the return? P"
-  },
-  {
-   "key": "wind",
-   "zh": "抗风能力弱",
-   "en": "Poor wind resistance",
-   "negative": 7,
+   "negative": 4,
    "products": 3,
    "cats": {
-    "umbrella": 1,
-    "canopy": 6
+    "camping": 2,
+    "accessories": 1,
+    "grill_fire": 1
    },
-   "quote": "Bought in January at $69 and it is now $119. I had set it aside, still unopened and waited fro Spring to set it up for nice warmer weather and shade. My first set up was a nightmare. I am pretty strong but it was really tough to assemble. S"
+   "quote": "Not comfortable at all. When we sit in it our thighs are crushed by the metal. Cut the circulation in the leg. It hurt if you stay in too long, more then 30 minutes. The back you have metal poking us. The seat on itself is too small. It’s m"
   },
   {
    "key": "shade",
    "zh": "遮阳效果不足",
    "en": "Insufficient shade",
-   "negative": 5,
-   "products": 3,
+   "negative": 3,
+   "products": 2,
    "cats": {
-    "umbrella": 1,
-    "canopy": 4
+    "canopy": 3
    },
-   "quote": "Bought in January at $69 and it is now $119. I had set it aside, still unopened and waited fro Spring to set it up for nice warmer weather and shade. My first set up was a nightmare. I am pretty strong but it was really tough to assemble. S"
-  },
-  {
-   "key": "mechanism",
-   "zh": "操作机构故障",
-   "en": "Mechanism & hardware failure",
-   "negative": 4,
-   "products": 4,
-   "cats": {
-    "mix_match": 1,
-    "canopy": 1,
-    "grill_fire": 2
-   },
-   "quote": "I purchased this grill on all the fine review I read about it, but I think they were all done by friends and relatives of the manufacturer. Assembly was no problem, BUT! Hose from regulator to burner was crushed, had to make a new one. Spar"
+   "quote": "Ripped the first day! Used for shade at ALL STAR game. Three hours, normal weather...rip! Ugh! Returning🙄"
   }
  ],
  "by_cat": {
@@ -4274,28 +4273,22 @@
    "label_en": "Patio Sets",
    "themes": [
     {
-     "key": "damage",
-     "zh": "到货破损 / 包装差",
-     "en": "Arrived damaged / poor packaging",
-     "negative": 11
+     "key": "value",
+     "zh": "失望 / 退款退货",
+     "en": "Disappointment & returns",
+     "negative": 17
     },
     {
      "key": "service",
      "zh": "客服与售后不佳",
      "en": "Customer service & warranty",
-     "negative": 11
+     "negative": 12
     },
     {
-     "key": "value",
-     "zh": "失望 / 退款退货",
-     "en": "Disappointment & returns",
-     "negative": 11
-    },
-    {
-     "key": "assembly",
-     "zh": "安装组装困难",
-     "en": "Hard to assemble",
-     "negative": 7
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "negative": 10
     },
     {
      "key": "fabric",
@@ -4304,65 +4297,77 @@
      "negative": 4
     },
     {
+     "key": "assembly",
+     "zh": "安装组装困难",
+     "en": "Hard to assemble",
+     "negative": 4
+    },
+    {
      "key": "stability",
      "zh": "结构不稳 / 易倒",
      "en": "Sturdiness & stability",
      "negative": 3
+    },
+    {
+     "key": "base",
+     "zh": "底座 / 配重不足",
+     "en": "Weak base / insufficient weight",
+     "negative": 2
+    },
+    {
+     "key": "durability",
+     "zh": "材质耐久性差",
+     "en": "Durability & material quality",
+     "negative": 1
     }
    ],
-   "total": 47
+   "total": 53
   },
   "mix_match": {
    "label_zh": "单件组合家具",
    "label_en": "Mix & Match",
    "themes": [
     {
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "negative": 9
+    },
+    {
      "key": "stability",
      "zh": "结构不稳 / 易倒",
      "en": "Sturdiness & stability",
-     "negative": 8
+     "negative": 6
     },
     {
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "negative": 8
-    },
-    {
-     "key": "durability",
-     "zh": "材质耐久性差",
-     "en": "Durability & material quality",
-     "negative": 7
-    },
-    {
-     "key": "damage",
-     "zh": "到货破损 / 包装差",
-     "en": "Arrived damaged / poor packaging",
-     "negative": 7
-    },
-    {
-     "key": "assembly",
-     "zh": "安装组装困难",
-     "en": "Hard to assemble",
      "negative": 5
     },
     {
      "key": "fabric",
      "zh": "面料 / 做工瑕疵",
      "en": "Fabric & workmanship defects",
-     "negative": 2
+     "negative": 4
     },
     {
      "key": "service",
      "zh": "客服与售后不佳",
      "en": "Customer service & warranty",
+     "negative": 3
+    },
+    {
+     "key": "durability",
+     "zh": "材质耐久性差",
+     "en": "Durability & material quality",
      "negative": 2
     },
     {
      "key": "base",
      "zh": "底座 / 配重不足",
      "en": "Weak base / insufficient weight",
-     "negative": 1
+     "negative": 2
     },
     {
      "key": "mechanism",
@@ -4371,7 +4376,7 @@
      "negative": 1
     }
    ],
-   "total": 41
+   "total": 32
   },
   "umbrella": {
    "label_zh": "遮阳伞",
@@ -4381,127 +4386,121 @@
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "negative": 9
-    },
-    {
-     "key": "base",
-     "zh": "底座 / 配重不足",
-     "en": "Weak base / insufficient weight",
-     "negative": 7
+     "negative": 8
     },
     {
      "key": "durability",
      "zh": "材质耐久性差",
      "en": "Durability & material quality",
-     "negative": 5
+     "negative": 7
+    },
+    {
+     "key": "base",
+     "zh": "底座 / 配重不足",
+     "en": "Weak base / insufficient weight",
+     "negative": 6
     },
     {
      "key": "fabric",
      "zh": "面料 / 做工瑕疵",
      "en": "Fabric & workmanship defects",
-     "negative": 3
-    },
-    {
-     "key": "size_fit",
-     "zh": "尺寸与描述不符",
-     "en": "Size / fit mismatch",
-     "negative": 2
-    },
-    {
-     "key": "wind",
-     "zh": "抗风能力弱",
-     "en": "Poor wind resistance",
-     "negative": 1
-    },
-    {
-     "key": "stability",
-     "zh": "结构不稳 / 易倒",
-     "en": "Sturdiness & stability",
-     "negative": 1
-    },
-    {
-     "key": "damage",
-     "zh": "到货破损 / 包装差",
-     "en": "Arrived damaged / poor packaging",
-     "negative": 1
-    },
-    {
-     "key": "shade",
-     "zh": "遮阳效果不足",
-     "en": "Insufficient shade",
-     "negative": 1
-    }
-   ],
-   "total": 30
-  },
-  "canopy": {
-   "label_zh": "篷房与凉亭",
-   "label_en": "Canopies & Gazebos",
-   "themes": [
-    {
-     "key": "fabric",
-     "zh": "面料 / 做工瑕疵",
-     "en": "Fabric & workmanship defects",
-     "negative": 14
-    },
-    {
-     "key": "stability",
-     "zh": "结构不稳 / 易倒",
-     "en": "Sturdiness & stability",
-     "negative": 14
-    },
-    {
-     "key": "value",
-     "zh": "失望 / 退款退货",
-     "en": "Disappointment & returns",
-     "negative": 12
+     "negative": 4
     },
     {
      "key": "assembly",
      "zh": "安装组装困难",
      "en": "Hard to assemble",
-     "negative": 9
+     "negative": 3
     },
     {
      "key": "wind",
      "zh": "抗风能力弱",
      "en": "Poor wind resistance",
-     "negative": 6
-    },
-    {
-     "key": "base",
-     "zh": "底座 / 配重不足",
-     "en": "Weak base / insufficient weight",
-     "negative": 6
-    },
-    {
-     "key": "durability",
-     "zh": "材质耐久性差",
-     "en": "Durability & material quality",
-     "negative": 6
-    },
-    {
-     "key": "shade",
-     "zh": "遮阳效果不足",
-     "en": "Insufficient shade",
-     "negative": 4
-    },
-    {
-     "key": "damage",
-     "zh": "到货破损 / 包装差",
-     "en": "Arrived damaged / poor packaging",
      "negative": 3
     },
     {
      "key": "service",
      "zh": "客服与售后不佳",
      "en": "Customer service & warranty",
-     "negative": 1
+     "negative": 2
     },
     {
-     "key": "size_fit",
-     "zh": "尺寸与描述不符",
-     "en": "Size / fit mismatch",
+     "key": "mechanism",
+     "zh": "操作机构故障",
+     "en": "Mechanism & hardware failure",
+     "negative": 2
+    },
+    {
+     "key": "stability",
+     "zh": "结构不稳 / 易倒",
+     "en": "Sturdiness & stability",
+     "negative": 2
+    },
+    {
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "negative": 1
+    }
+   ],
+   "total": 38
+  },
+  "canopy": {
+   "label_zh": "篷房与凉亭",
+   "label_en": "Canopies & Gazebos",
+   "themes": [
+    {
+     "key": "stability",
+     "zh": "结构不稳 / 易倒",
+     "en": "Sturdiness & stability",
+     "negative": 10
+    },
+    {
+     "key": "assembly",
+     "zh": "安装组装困难",
+     "en": "Hard to assemble",
+     "negative": 8
+    },
+    {
+     "key": "fabric",
+     "zh": "面料 / 做工瑕疵",
+     "en": "Fabric & workmanship defects",
+     "negative": 8
+    },
+    {
+     "key": "wind",
+     "zh": "抗风能力弱",
+     "en": "Poor wind resistance",
+     "negative": 7
+    },
+    {
+     "key": "value",
+     "zh": "失望 / 退款退货",
+     "en": "Disappointment & returns",
+     "negative": 7
+    },
+    {
+     "key": "base",
+     "zh": "底座 / 配重不足",
+     "en": "Weak base / insufficient weight",
+     "negative": 4
+    },
+    {
+     "key": "shade",
+     "zh": "遮阳效果不足",
+     "en": "Insufficient shade",
+     "negative": 3
+    },
+    {
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "negative": 2
+    },
+    {
+     "key": "durability",
+     "zh": "材质耐久性差",
+     "en": "Durability & material quality",
      "negative": 1
     },
     {
@@ -4511,7 +4510,7 @@
      "negative": 1
     }
    ],
-   "total": 77
+   "total": 51
   },
   "camping": {
    "label_zh": "露营与便携",
@@ -4524,10 +4523,10 @@
      "negative": 9
     },
     {
-     "key": "durability",
-     "zh": "材质耐久性差",
-     "en": "Durability & material quality",
-     "negative": 4
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "negative": 5
     },
     {
      "key": "fabric",
@@ -4542,19 +4541,25 @@
      "negative": 3
     },
     {
-     "key": "damage",
-     "zh": "到货破损 / 包装差",
-     "en": "Arrived damaged / poor packaging",
+     "key": "durability",
+     "zh": "材质耐久性差",
+     "en": "Durability & material quality",
      "negative": 3
     },
     {
      "key": "size_fit",
      "zh": "尺寸与描述不符",
      "en": "Size / fit mismatch",
+     "negative": 2
+    },
+    {
+     "key": "base",
+     "zh": "底座 / 配重不足",
+     "en": "Weak base / insufficient weight",
      "negative": 1
     }
    ],
-   "total": 23
+   "total": 26
   },
   "accessories": {
    "label_zh": "配件与耗材",
@@ -4564,31 +4569,19 @@
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "negative": 14
+     "negative": 11
     },
     {
      "key": "service",
      "zh": "客服与售后不佳",
      "en": "Customer service & warranty",
-     "negative": 7
+     "negative": 8
     },
     {
      "key": "damage",
      "zh": "到货破损 / 包装差",
      "en": "Arrived damaged / poor packaging",
-     "negative": 6
-    },
-    {
-     "key": "size_fit",
-     "zh": "尺寸与描述不符",
-     "en": "Size / fit mismatch",
-     "negative": 2
-    },
-    {
-     "key": "stability",
-     "zh": "结构不稳 / 易倒",
-     "en": "Sturdiness & stability",
-     "negative": 2
+     "negative": 7
     },
     {
      "key": "durability",
@@ -4603,13 +4596,19 @@
      "negative": 2
     },
     {
+     "key": "size_fit",
+     "zh": "尺寸与描述不符",
+     "en": "Size / fit mismatch",
+     "negative": 1
+    },
+    {
      "key": "fabric",
      "zh": "面料 / 做工瑕疵",
      "en": "Fabric & workmanship defects",
      "negative": 1
     }
    ],
-   "total": 36
+   "total": 32
   },
   "grill_fire": {
    "label_zh": "烧烤与火炉",
@@ -4619,7 +4618,13 @@
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "negative": 10
+     "negative": 13
+    },
+    {
+     "key": "durability",
+     "zh": "材质耐久性差",
+     "en": "Durability & material quality",
+     "negative": 8
     },
     {
      "key": "damage",
@@ -4631,19 +4636,19 @@
      "key": "assembly",
      "zh": "安装组装困难",
      "en": "Hard to assemble",
-     "negative": 7
+     "negative": 4
     },
     {
-     "key": "durability",
-     "zh": "材质耐久性差",
-     "en": "Durability & material quality",
-     "negative": 5
+     "key": "base",
+     "zh": "底座 / 配重不足",
+     "en": "Weak base / insufficient weight",
+     "negative": 3
     },
     {
      "key": "service",
      "zh": "客服与售后不佳",
      "en": "Customer service & warranty",
-     "negative": 4
+     "negative": 3
     },
     {
      "key": "stability",
@@ -4658,9 +4663,9 @@
      "negative": 2
     },
     {
-     "key": "base",
-     "zh": "底座 / 配重不足",
-     "en": "Weak base / insufficient weight",
+     "key": "fabric",
+     "zh": "面料 / 做工瑕疵",
+     "en": "Fabric & workmanship defects",
      "negative": 2
     },
     {
@@ -4668,15 +4673,9 @@
      "zh": "尺寸与描述不符",
      "en": "Size / fit mismatch",
      "negative": 1
-    },
-    {
-     "key": "fabric",
-     "zh": "面料 / 做工瑕疵",
-     "en": "Fabric & workmanship defects",
-     "negative": 1
     }
    ],
-   "total": 42
+   "total": 46
   }
  },
  "cat_stats": [
@@ -4685,32 +4684,32 @@
    "label_zh": "成套家具",
    "label_en": "Patio Sets",
    "n_items": 24,
-   "median_rating": 4.4,
-   "weighted_rating": 4.5,
-   "total_reviews": 21627,
+   "median_rating": 4.5,
+   "weighted_rating": 4.52,
+   "total_reviews": 20881,
    "sampled": 2,
-   "sample_reviews": 12660,
+   "sample_reviews": 12671,
    "pct_1star": 5.5,
    "pct_2star": 1.9,
    "neg_share": 7.5,
    "top_themes": [
     {
-     "key": "damage",
-     "zh": "到货破损 / 包装差",
-     "en": "Arrived damaged / poor packaging",
-     "hits": 11
+     "key": "value",
+     "zh": "失望 / 退款退货",
+     "en": "Disappointment & returns",
+     "hits": 17
     },
     {
      "key": "service",
      "zh": "客服与售后不佳",
      "en": "Customer service & warranty",
-     "hits": 11
+     "hits": 12
     },
     {
-     "key": "value",
-     "zh": "失望 / 退款退货",
-     "en": "Disappointment & returns",
-     "hits": 11
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "hits": 10
     }
    ]
   },
@@ -4718,33 +4717,33 @@
    "cat": "mix_match",
    "label_zh": "单件组合家具",
    "label_en": "Mix & Match",
-   "n_items": 17,
+   "n_items": 16,
    "median_rating": 4.5,
-   "weighted_rating": 4.45,
-   "total_reviews": 6446,
+   "weighted_rating": 4.33,
+   "total_reviews": 4211,
    "sampled": 2,
-   "sample_reviews": 2481,
-   "pct_1star": 10.0,
+   "sample_reviews": 2279,
+   "pct_1star": 10.8,
    "pct_2star": 3.9,
-   "neg_share": 13.9,
+   "neg_share": 14.7,
    "top_themes": [
+    {
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "hits": 9
+    },
     {
      "key": "stability",
      "zh": "结构不稳 / 易倒",
      "en": "Sturdiness & stability",
-     "hits": 8
+     "hits": 6
     },
     {
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "hits": 8
-    },
-    {
-     "key": "durability",
-     "zh": "材质耐久性差",
-     "en": "Durability & material quality",
-     "hits": 7
+     "hits": 5
     }
    ]
   },
@@ -4752,12 +4751,12 @@
    "cat": "umbrella",
    "label_zh": "遮阳伞",
    "label_en": "Umbrellas",
-   "n_items": 46,
+   "n_items": 47,
    "median_rating": 4.5,
    "weighted_rating": 4.52,
-   "total_reviews": 39453,
+   "total_reviews": 38273,
    "sampled": 2,
-   "sample_reviews": 12505,
+   "sample_reviews": 12513,
    "pct_1star": 5.3,
    "pct_2star": 2.0,
    "neg_share": 7.3,
@@ -4766,19 +4765,19 @@
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "hits": 9
-    },
-    {
-     "key": "base",
-     "zh": "底座 / 配重不足",
-     "en": "Weak base / insufficient weight",
-     "hits": 7
+     "hits": 8
     },
     {
      "key": "durability",
      "zh": "材质耐久性差",
      "en": "Durability & material quality",
-     "hits": 5
+     "hits": 7
+    },
+    {
+     "key": "base",
+     "zh": "底座 / 配重不足",
+     "en": "Weak base / insufficient weight",
+     "hits": 6
     }
    ]
   },
@@ -4786,33 +4785,33 @@
    "cat": "canopy",
    "label_zh": "篷房与凉亭",
    "label_en": "Canopies & Gazebos",
-   "n_items": 45,
+   "n_items": 39,
    "median_rating": 4.2,
-   "weighted_rating": 4.21,
-   "total_reviews": 33923,
+   "weighted_rating": 4.2,
+   "total_reviews": 32352,
    "sampled": 2,
-   "sample_reviews": 10020,
-   "pct_1star": 11.2,
+   "sample_reviews": 10060,
+   "pct_1star": 11.1,
    "pct_2star": 3.3,
    "neg_share": 14.4,
    "top_themes": [
     {
-     "key": "fabric",
-     "zh": "面料 / 做工瑕疵",
-     "en": "Fabric & workmanship defects",
-     "hits": 14
-    },
-    {
      "key": "stability",
      "zh": "结构不稳 / 易倒",
      "en": "Sturdiness & stability",
-     "hits": 14
+     "hits": 10
     },
     {
-     "key": "value",
-     "zh": "失望 / 退款退货",
-     "en": "Disappointment & returns",
-     "hits": 12
+     "key": "assembly",
+     "zh": "安装组装困难",
+     "en": "Hard to assemble",
+     "hits": 8
+    },
+    {
+     "key": "fabric",
+     "zh": "面料 / 做工瑕疵",
+     "en": "Fabric & workmanship defects",
+     "hits": 8
     }
    ]
   },
@@ -4820,12 +4819,12 @@
    "cat": "camping",
    "label_zh": "露营与便携",
    "label_en": "Camping",
-   "n_items": 41,
+   "n_items": 40,
    "median_rating": 4.5,
-   "weighted_rating": 4.56,
-   "total_reviews": 77974,
+   "weighted_rating": 4.55,
+   "total_reviews": 68199,
    "sampled": 2,
-   "sample_reviews": 40198,
+   "sample_reviews": 40235,
    "pct_1star": 4.1,
    "pct_2star": 2.1,
    "neg_share": 6.2,
@@ -4837,10 +4836,10 @@
      "hits": 9
     },
     {
-     "key": "durability",
-     "zh": "材质耐久性差",
-     "en": "Durability & material quality",
-     "hits": 4
+     "key": "damage",
+     "zh": "到货破损 / 包装差",
+     "en": "Arrived damaged / poor packaging",
+     "hits": 5
     },
     {
      "key": "fabric",
@@ -4854,13 +4853,13 @@
    "cat": "accessories",
    "label_zh": "配件与耗材",
    "label_en": "Patio Accessories",
-   "n_items": 71,
+   "n_items": 73,
    "median_rating": 4.3,
-   "weighted_rating": 4.39,
-   "total_reviews": 25583,
+   "weighted_rating": 4.36,
+   "total_reviews": 25951,
    "sampled": 2,
-   "sample_reviews": 5010,
-   "pct_1star": 5.0,
+   "sample_reviews": 5014,
+   "pct_1star": 5.1,
    "pct_2star": 1.6,
    "neg_share": 6.7,
    "top_themes": [
@@ -4868,19 +4867,19 @@
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "hits": 14
+     "hits": 11
     },
     {
      "key": "service",
      "zh": "客服与售后不佳",
      "en": "Customer service & warranty",
-     "hits": 7
+     "hits": 8
     },
     {
      "key": "damage",
      "zh": "到货破损 / 包装差",
      "en": "Arrived damaged / poor packaging",
-     "hits": 6
+     "hits": 7
     }
    ]
   },
@@ -4888,12 +4887,12 @@
    "cat": "grill_fire",
    "label_zh": "烧烤与火炉",
    "label_en": "Grills & Fire",
-   "n_items": 52,
-   "median_rating": 4.3,
+   "n_items": 51,
+   "median_rating": 4.2,
    "weighted_rating": 4.64,
-   "total_reviews": 238303,
+   "total_reviews": 237750,
    "sampled": 2,
-   "sample_reviews": 126617,
+   "sample_reviews": 126677,
    "pct_1star": 2.4,
    "pct_2star": 0.8,
    "neg_share": 3.2,
@@ -4902,19 +4901,19 @@
      "key": "value",
      "zh": "失望 / 退款退货",
      "en": "Disappointment & returns",
-     "hits": 10
+     "hits": 13
+    },
+    {
+     "key": "durability",
+     "zh": "材质耐久性差",
+     "en": "Durability & material quality",
+     "hits": 8
     },
     {
      "key": "damage",
      "zh": "到货破损 / 包装差",
      "en": "Arrived damaged / poor packaging",
      "hits": 8
-    },
-    {
-     "key": "assembly",
-     "zh": "安装组装困难",
-     "en": "Hard to assemble",
-     "hits": 7
     }
    ]
   }

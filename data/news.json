@@ -1,9 +1,23 @@
 {
-  "asof": "2026-11-30 02:01:08",
+  "asof": "2026-12-01 02:00:26",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "A $2.9 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 30 Nov 2026 16:01:59 +0000",
+      "url": "https://www.tikr.com/blog/a-2-9-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&amp;tlnk=yf-261130-rj8jhp7x&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot Just Gained 14% in a Month. What Will It Take to Hit $400?",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 30 Nov 2026 11:04:29 +0000",
+      "url": "https://www.tikr.com/blog/home-depot-just-gained-14-in-a-month-what-will-it-take-to-hit-400?ref=yahoofinance&amp;tlnk=yf-261130-568fx678&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
       "publisher": "Yahoo Finance",
@@ -54,13 +68,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Coupang vs. Home Depot: Which Consumer Stock Is a Better Buy for 2027?",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 13:56:05 +0000",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/25/coupang-vs-home-depot-which-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Walmart Soars 10% in a Month as Tech Sinks. Michael Burry Calls It One of the Market’s “Generals”",
       "publisher": "Yahoo Finance",
       "published": "Thu, 26 Nov 2026 09:09:12 +0000",
@@ -68,10 +75,17 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
       "publisher": "Yahoo Finance",
-      "published": "Sat, 28 Nov 2026 13:00:43 +0000",
+      "published": "Mon, 30 Nov 2026 16:01:18 +0000",
       "url": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
+      "publisher": "Yahoo Finance",
+      "published": "Sun, 29 Nov 2026 19:33:14 +0000",
+      "url": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -103,5 +117,5 @@
       "src": "yahoo-rss"
     }
   ],
-  "count": 14
+  "count": 16
 }
