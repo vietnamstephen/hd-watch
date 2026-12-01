@@ -1,14 +1,42 @@
 {
-  "asof": "2026-12-01 02:00:26",
+  "asof": "2026-12-02 02:00:30",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
     {
+      "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 01 Dec 2026 17:34:26 +0000",
+      "url": "https://finance.yahoo.com/m/35a977f5-2a9f-35ce-9a87-1352c718a61d/dow-jones-leader-home-depot%2C.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 01 Dec 2026 09:26:02 +0000",
+      "url": "https://www.fool.com/investing/2026/12/01/donald-trump-investment-team-dumped-home-depot-in-september-purchased-nvidia-on-4-separate-occasions/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "What Are Home Depot Stock Bulls Missing?",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 30 Nov 2026 19:13:11 +0000",
+      "url": "https://www.trefis.com/stock/hd/articles/629698/what-are-home-depot-stock-bulls-missing/2026-11-30?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
       "title": "A $2.9 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
       "publisher": "Yahoo Finance",
       "published": "Mon, 30 Nov 2026 16:01:59 +0000",
       "url": "https://www.tikr.com/blog/a-2-9-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&amp;tlnk=yf-261130-rj8jhp7x&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Better Dividend Stock: Home Depot vs. DICK’S Sporting Goods",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 30 Nov 2026 14:28:31 +0000",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-home-depot-vs-dicks-sporting-goods?ref=yahoofinancedividend&amp;tlnk=yf-261201-gc5vp8pq&amp;.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -40,38 +68,24 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot shoppers can now dodge a classic cart disaster",
+      "title": "Could Rising Yields Hit Rocket Stock Hardest?",
       "publisher": "Yahoo Finance",
-      "published": "Fri, 27 Nov 2026 00:00:00 +0000",
-      "url": "https://www.thestreet.com/investing/stocks/home-depot-shoppers-can-now-dodge-a-classic-cart-disaster?.tsrc=rss",
+      "published": "Tue, 01 Dec 2026 11:23:52 +0000",
+      "url": "https://www.trefis.com/stock/rkt/articles/630000/could-rising-yields-hit-rocket-stock-hardest/2026-12-01?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot (HD) Stock Looks Fully Valued On Future Cash Flow",
+      "title": "Home Depot (HD) Names New CEO CFO And COO",
       "publisher": "Yahoo Finance",
-      "published": "Thu, 26 Nov 2026 05:14:58 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-stock-looks-051458550.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 23:20:15 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-names-ceo-232015629.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Why Home Depot’s Earnings Made Jim Cramer More Bullish on the Stock",
+      "title": "Want $21,000 In Passive Income? Invest $120,000 In Each of These 5 Dividend Stocks",
       "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 18:50:10 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-home-depot-earnings-made-185010833.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "11 Big Funds Bought Home Depot Last Quarter, While 13 Sold. Who’s Right?",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 18:22:43 +0000",
-      "url": "https://www.tikr.com/blog/11-big-funds-bought-home-depot-last-quarter-while-13-sold-whos-right?ref=yahoofinance&amp;tlnk=yf-261125-vm4cw6p7&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Walmart Soars 10% in a Month as Tech Sinks. Michael Burry Calls It One of the Market’s “Generals”",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 26 Nov 2026 09:09:12 +0000",
-      "url": "https://www.tikr.com/blog/walmart-soars-10-in-a-month-as-tech-sinks-michael-burry-calls-it-one-of-the-markets-generals?ref=yahoofinance&amp;tlnk=yf-261126-h2xh8829&amp;.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 21:47:05 +0000",
+      "url": "https://247wallst.com/investing/2026/11/30/want-21000-in-passive-income-invest-120000-in-each-of-these-5-dividend-stocks/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -103,13 +117,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "How Much You’d Need in Dividend Stocks to Generate $5,000 a Month in Passive Income",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 25 Nov 2026 20:17:45 +0000",
-      "url": "https://247wallst.com/investing/2026/11/25/how-much-youd-need-in-dividend-stocks-to-generate-5000-a-month-in-passive-income/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Black Friday Deals, Record Online Sales Put These ETFs in Focus",
       "publisher": "Yahoo Finance",
       "published": "Fri, 27 Nov 2026 12:00:00 +0000",
@@ -117,5 +124,5 @@
       "src": "yahoo-rss"
     }
   ],
-  "count": 16
+  "count": 17
 }
