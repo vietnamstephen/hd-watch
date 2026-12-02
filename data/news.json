@@ -1,9 +1,44 @@
 {
-  "asof": "2026-12-02 02:00:30",
+  "asof": "2026-12-03 02:01:21",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Should You Be Worried About Home Depot Stock?",
+      "publisher": "Yahoo Finance",
+      "published": "Wed, 02 Dec 2026 15:52:40 +0000",
+      "url": "https://www.trefis.com/stock/hd/articles/630519/should-you-be-worried-about-home-depot-stock/2026-12-02?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
+      "publisher": "Yahoo Finance",
+      "published": "Wed, 02 Dec 2026 14:24:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 01 Dec 2026 21:18:01 +0000",
+      "url": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot CEO Targets $700 Billion Pro Market With AI and Faster Delivery",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 01 Dec 2026 19:12:17 +0000",
+      "url": "https://www.marketbeat.com/instant-alerts/event-home-depot-ceo-targets-700-billion-pro-market-with-ai-and-faster-delivery-2026-12-01/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Should Home Depot Shareholders Be Worried Now?",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 01 Dec 2026 18:08:35 +0000",
+      "url": "https://www.trefis.com/stock/hd/articles/630153/should-home-depot-shareholders-be-worried-now/2026-12-01?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
       "publisher": "Yahoo Finance",
@@ -33,6 +68,13 @@
       "src": "yahoo-rss"
     },
     {
+      "title": "Home Depot or Tractor Supply: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 30 Nov 2026 14:28:57 +0000",
+      "url": "https://www.tikr.com/blog/home-depot-or-tractor-supply-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&amp;tlnk=yf-261202-q4cqg8mq&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
       "title": "Better Dividend Stock: Home Depot vs. DICK’S Sporting Goods",
       "publisher": "Yahoo Finance",
       "published": "Mon, 30 Nov 2026 14:28:31 +0000",
@@ -54,17 +96,17 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Florida man got Home Depot to refund him $149K for hundreds of products he never sent back — faces 20 years in prison",
+      "title": "Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think",
       "publisher": "Yahoo Finance",
-      "published": "Sat, 28 Nov 2026 17:00:00 +0000",
-      "url": "https://finance.yahoo.com/small-business/articles/florida-man-got-home-depot-170000595.html?.tsrc=rss",
+      "published": "Wed, 02 Dec 2026 17:17:43 +0000",
+      "url": "https://247wallst.com/investing/2026/12/02/earning-500-a-month-from-these-3-dividend-growers-takes-more-money-than-you-might-think/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Is Home Depot Stock Outperforming the S&amp;P 500?",
+      "title": "A $1,500 Monthly Dividend Paycheck Could Take $300,000 or $600,000",
       "publisher": "Yahoo Finance",
-      "published": "Fri, 27 Nov 2026 10:11:26 +0000",
-      "url": "https://www.barchart.com/story/news/9029779/is-home-depot-stock-outperforming-the-s-p-500?.tsrc=rss",
+      "published": "Tue, 01 Dec 2026 18:47:07 +0000",
+      "url": "https://247wallst.com/investing/2026/12/01/a-1500-monthly-dividend-paycheck-could-take-300000-or-600000/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -101,28 +143,7 @@
       "published": "Sun, 29 Nov 2026 19:33:14 +0000",
       "url": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/?.tsrc=rss",
       "src": "yahoo-rss"
-    },
-    {
-      "title": "The Dividend Portfolio It Takes to Pay $85,000 a Year",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 27 Nov 2026 14:47:52 +0000",
-      "url": "https://247wallst.com/investing/2026/11/27/the-dividend-portfolio-it-takes-to-pay-85000-a-year/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "George Soros, Ken Fisher and 3 Other Big Funds Sold KKR Last Quarter, While 8 Bought. Who’s Right?",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 27 Nov 2026 12:53:38 +0000",
-      "url": "https://www.tikr.com/blog/george-soros-ken-fisher-and-3-other-big-funds-sold-kkr-last-quarter-while-8-bought-whos-right?ref=yahoofinance&amp;tlnk=yf-261127-5wccm654&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Black Friday Deals, Record Online Sales Put These ETFs in Focus",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 27 Nov 2026 12:00:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/black-friday-deals-record-online-120000267.html?.tsrc=rss",
-      "src": "yahoo-rss"
     }
   ],
-  "count": 17
+  "count": 20
 }
