@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-03 02:01:21",
+  "asof": "2026-12-04 02:00:54",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Home Depot or Rollins: The One Dividend Stock I’d Hold for the Next 10 Years",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 17:28:58 +0000",
+      "url": "https://www.tikr.com/blog/home-depot-or-rollins-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&amp;tlnk=yf-261203-fq4x39r5&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Should You Be Worried About Home Depot Stock?",
       "publisher": "Yahoo Finance",
@@ -68,38 +75,38 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot or Tractor Supply: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 30 Nov 2026 14:28:57 +0000",
-      "url": "https://www.tikr.com/blog/home-depot-or-tractor-supply-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&amp;tlnk=yf-261202-q4cqg8mq&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Better Dividend Stock: Home Depot vs. DICK’S Sporting Goods",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 30 Nov 2026 14:28:31 +0000",
-      "url": "https://www.tikr.com/blog/better-dividend-stock-home-depot-vs-dicks-sporting-goods?ref=yahoofinancedividend&amp;tlnk=yf-261201-gc5vp8pq&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot Just Gained 14% in a Month. What Will It Take to Hit $400?",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 30 Nov 2026 11:04:29 +0000",
-      "url": "https://www.tikr.com/blog/home-depot-just-gained-14-in-a-month-what-will-it-take-to-hit-400?ref=yahoofinance&amp;tlnk=yf-261130-568fx678&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
-      "publisher": "Yahoo Finance",
-      "published": "Sat, 28 Nov 2026 18:20:02 +0000",
-      "url": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think",
       "publisher": "Yahoo Finance",
       "published": "Wed, 02 Dec 2026 17:17:43 +0000",
       "url": "https://247wallst.com/investing/2026/12/02/earning-500-a-month-from-these-3-dividend-growers-takes-more-money-than-you-might-think/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "4 Consumer Discretionary Dividend Stocks Built for Retirement Income That Keeps Growing",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 16:29:16 +0000",
+      "url": "https://247wallst.com/investing/2026/12/03/4-consumer-discretionary-dividend-stocks-built-for-retirement-income-that-keeps-growing/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Is Lowe's Worth Buying as Sales Improve but Margin Pressure Builds?",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 14:51:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-worth-buying-sales-improve-145100868.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Can Lowe's Extend Its 19.1% Gain in 3 Months Despite Margin Pressure?",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 14:47:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-extend-19-1-gain-144700867.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 03 Dec 2026 13:59:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-tariff-refund-lift-masks-135900506.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -135,13 +142,6 @@
       "publisher": "Yahoo Finance",
       "published": "Mon, 30 Nov 2026 16:01:18 +0000",
       "url": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
-      "publisher": "Yahoo Finance",
-      "published": "Sun, 29 Nov 2026 19:33:14 +0000",
-      "url": "https://247wallst.com/personal-finance/2026/11/29/how-much-a-500000-dividend-growth-portfolio-pays-now-and-what-it-could-pay-in-10-years/?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
