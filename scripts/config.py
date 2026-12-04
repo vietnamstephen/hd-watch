@@ -232,6 +232,42 @@ STORES = {
                       "公司只披露「其他」合计 400 人，未逐国拆分",
         "src": "FY2025 Form 10-K，Human Capital — Geographic makeup of our workforce（第 7 页）",
     },
+    # ---- 近 5 个财年：员工 / 零售门店 / SRS 网点（均为财年末口径，逐份 10-K 原文核对）----
+    # 公司财年标签 FY 与自然年错位：FY2021 结束于 2022-01-30，FY2025 结束于 2026-02-01。
+    "trend_5y": {
+        "note": "口径说明：员工与门店为各财年末（10-K）数字；SRS 于 2024-06-18 并入，"
+                "故 FY2021–FY2023 无 SRS 网点数，FY2024 为「780 余处」、FY2025 为「1,250 余处」"
+                "（后者含 2025-09 并入的 GMS）。SRS 数值为「超过」口径，非精确计数。",
+        "note_en": "Basis: employees and stores are fiscal year-end figures from each 10-K. SRS closed "
+                   "on 2024-06-18, so there is no SRS branch count for FY2021–FY2023; FY2024 was "
+                   "\"over 780\" and FY2025 \"over 1,250\" (the latter including GMS, merged "
+                   "2025-09). SRS figures are \"more than\" disclosures, not exact counts.",
+        "current": {
+            "label": "FY2026 Q3",
+            "asof": "2026-11-01",
+            "stores": 2372,
+            "srs": 1340,
+            "employees": None,
+            "note": "门店为 2026-11-01 口径（当季净开 8 家）；SRS 为 Q3 电话会「1,340 余处」；"
+                    "员工数仅在年报披露，最新仍为 2026-02-01 的 472,400 人。",
+            "note_en": "Stores as of 2026-11-01 (8 net openings in the quarter); SRS per the Q3 call "
+                       "(\"more than 1,340\"); headcount is disclosed only annually — latest is "
+                       "472,400 as of 2026-02-01.",
+        },
+        "years": [
+            {"fy": "FY2021", "end": "2022-01-30", "employees": 490600, "stores": 2317, "srs": None,
+             "src": "FY2021 Form 10-K"},
+            {"fy": "FY2022", "end": "2023-01-29", "employees": 471600, "stores": 2322, "srs": None,
+             "src": "FY2022 Form 10-K"},
+            {"fy": "FY2023", "end": "2024-01-28", "employees": 463100, "stores": 2335, "srs": None,
+             "src": "FY2023 Form 10-K"},
+            {"fy": "FY2024", "end": "2025-02-02", "employees": 470100, "stores": 2347, "srs": 780,
+             "srs_approx": True, "src": "FY2024 Form 10-K"},
+            {"fy": "FY2025", "end": "2026-02-01", "employees": 472400, "stores": 2359, "srs": 1250,
+             "srs_approx": True, "src": "FY2025 Form 10-K"},
+        ],
+        "src": "FY2021–FY2025 Form 10-K（Human Capital / Item 2. Properties）；Q3 FY2026 新闻稿与电话会",
+    },
     "src": "Q3 FY2026 新闻稿 + 电话会；门店/员工国家分布取 FY2025 10-K",
 }
 

@@ -107,13 +107,24 @@ UI = {
 
     # ---- 五、扩店
     "sec5": ("五、扩店与 Pro 生态", "5. Store Expansion & the Pro Ecosystem"),
-    "c.store": ("门店与分销网络扩张节奏", "Pace of store & branch expansion"),
+    "c.store": ("员工、零售门店与 SRS 网点：近 5 个财年（动态）",
+                "Employees, retail stores and SRS branches: last five fiscal years"),
     "store.note": (
-        "零售门店年增约 15 家已属低速，真正的扩张发生在 SRS 分销网点（年增 40–50 家），"
-        "这反映公司从「零售连锁」向「专业分销平台」的结构性迁移。",
-        "Adding ~15 retail stores a year is a low-growth pace; the real expansion is in SRS distribution "
-        "branches (40–50 a year). This reflects a structural shift from retail chain to professional "
-        "distribution platform."),
+        "图中按财年从左到右逐点绘制（悬停可看具体数值）。员工与门店取各财年末 10-K 数字；SRS 于 2024-06 并入，"
+        "故 FY2021–FY2023 无网点数（图中留空，不补零），FY2024 起为「780 余处 → 1,250 余处」"
+        "（后者含 GMS）。四年间员工减少 3.7%、门店增加 42 家，而 SRS 网点两年内增长约 60% —— "
+        "扩张的重心已从零售门店转到专业分销。",
+        "The chart draws year by year from left to right (hover for exact values). Employees and "
+        "stores are fiscal year-end 10-K "
+        "figures; SRS closed in June 2024, so FY2021–FY2023 have no branch count (left blank, not "
+        "zero-filled), with FY2024 onward at \"over 780\" and \"over 1,250\" (the latter including "
+        "GMS). Over four years headcount fell 3.7% and stores rose by 42, while SRS branches grew "
+        "about 60% in two years — expansion has shifted from retail stores to professional distribution."),
+    "store.emp": ("员工数（千人）", "Employees (thousands)"),
+    "store.stores": ("零售门店（家）", "Retail stores"),
+    "store.srsline": ("SRS 网点（处，虚线）", "SRS branches (dashed)"),
+    "store.unit": ("门店 / 网点（处）", "Stores / branches"),
+    "store.cur": ("当前（不在年度序列内）", "Current (outside the annual series)"),
 
     # ---- 六、关税
     "sec6": ("六、中美贸易与关税影响", "6. US–China Trade & Tariffs"),

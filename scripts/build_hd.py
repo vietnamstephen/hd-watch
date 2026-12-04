@@ -1116,7 +1116,8 @@ __ECHARTS__
 __STORES__
 <div class="card">
   <h3>{{c.store}}</h3>
-  <div id="c-store" class="chart sm"></div>
+  <div id="c-store" class="chart"></div>
+  __STORE_CUR__
   <p class="note">{{store.note}}</p>
 </div>
 
@@ -1406,22 +1407,60 @@ __PB__
     };
   });
 
-  /* ---------- 7. 门店扩张 ---------- */
+  /* ---------- 7. 员工 / 门店 / SRS 网点：近 5 个财年（逐点生长动画） ---------- */
   chart('c-store', function () {
-    var S = D.stores;
+    var S = D.stores || {}, TR = S.trend_5y;
+    if (!TR || !TR.years || !TR.years.length) { return null; }
+    var yrs = TR.years.map(function (y) { return y.fy; });
+    var emp = TR.years.map(function (y) {
+      return y.employees ? +(y.employees / 1000).toFixed(1) : null;
+    });
+    var st = TR.years.map(function (y) { return y.stores; });
+    var srs = TR.years.map(function (y) { return y.srs; });
+    var VIOLET = cv('--violet', '#7a5cd6');
     return {
-      tooltip: TIP({ trigger: 'axis', axisPointer: { type: 'shadow' } }),
+      color: [ACC, WARN, VIOLET],
+      animationDuration: 900,
+      animationEasing: 'cubicOut',
+      animationDelay: function (idx) { return idx * 220; },
+      tooltip: TIP({ trigger: 'axis' }),
       legend: LEG(),
-      grid: { left: 58, right: 18, top: 34, bottom: 28 },
-      xAxis: Object.assign({ type: 'category', data: [t('store.retail'), t('store.srs')] }, AX()),
-      yAxis: Object.assign({ type: 'value' }, AX()),
+      grid: { left: 62, right: 66, top: 46, bottom: 34 },
+      xAxis: Object.assign({ type: 'category', data: yrs, boundaryGap: true }, AX()),
+      yAxis: [
+        Object.assign({
+          type: 'value', name: t('store.emp'), min: 455, max: 500, position: 'left',
+          nameTextStyle: { color: cv('--axis-label', '#6b7686'), fontSize: 10 }
+        }, AX()),
+        Object.assign({
+          type: 'value', name: t('store.unit'), min: 600, max: 2500, position: 'right',
+          nameTextStyle: { color: cv('--axis-label', '#6b7686'), fontSize: 10 },
+          splitLine: { show: false }
+        }, AX())
+      ],
       series: [
-        { name: t('store.total'), type: 'bar', barWidth: '26%',
-          data: [S.retail, S.srs_locations].map(function (v) { return { value: v, itemStyle: { color: ACC } }; }),
-          label: { show: true, position: 'top', fontSize: 11, color: VAL } },
-        { name: t('store.plan'), type: 'bar', barWidth: '26%',
-          data: [S.expansion.fy2026_new_stores, 45].map(function (v) { return { value: v, itemStyle: { color: WARN } }; }),
-          label: { show: true, position: 'top', fontSize: 11, color: VAL } }
+        {
+          name: t('store.emp'), type: 'line', yAxisIndex: 0, symbol: 'circle', symbolSize: 7,
+          lineStyle: { width: 2.4, color: ACC }, itemStyle: { color: ACC },
+          areaStyle: { color: ACC, opacity: 0.08 },
+          label: { show: true, position: 'top', fontSize: 10, color: VAL },
+          data: emp, z: 3
+        },
+        {
+          name: t('store.stores'), type: 'line', yAxisIndex: 1, symbol: 'diamond',
+          symbolSize: 9, lineStyle: { width: 2.2, color: WARN },
+          itemStyle: { color: WARN },
+          label: { show: false },
+          data: st, z: 2
+        },
+        {
+          name: t('store.srsline'), type: 'line', yAxisIndex: 1, symbol: 'triangle',
+          symbolSize: 8, lineStyle: { width: 2, color: VIOLET, type: 'dashed' },
+          itemStyle: { color: VIOLET }, connectNulls: false,
+          label: { show: true, position: 'bottom', distance: 6, fontSize: 10, color: VAL,
+                   formatter: function (p) { return p.value + '+'; } },
+          data: srs, z: 2
+        }
       ]
     };
   });
@@ -1663,6 +1702,10 @@ def build() -> str:
         "__LEADERS__": _leadership_html(),
         "__QUOTES__": _quotes(),
         "__STORES__": _store_html(),
+        "__STORE_CUR__": "<p class='note' style='margin:2px 0 6px'><b>"
+                         + bi("当前口径（不在年度序列内）", "Current snapshot (outside the annual series)")
+                         + "</b>：" + bi(C.STORES["trend_5y"]["current"]["note"],
+                                        C.STORES["trend_5y"]["current"]["note_en"]) + "</p>",
         "__TARIFF_HEAD__": bi(C.TARIFF["headline"], I.FACT_TARIFF["headline"]),
         "__TARIFF__": _tariff_table(),
         "__STRATEGY__": _strategy_html(),
