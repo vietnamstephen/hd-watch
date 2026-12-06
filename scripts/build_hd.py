@@ -394,6 +394,41 @@ def _tariff_table() -> str:
             "<h4>" + S("tar.quotes") + "</h4><ul class='list quote'>" + "".join(mv) + "</ul>")
 
 
+def _sea_sourcing_html() -> str:
+    facts = C.SEA_SOURCING["facts"]
+    en_facts = I.FACT_SEA["facts"]
+    rows = []
+    for i, f in enumerate(facts):
+        e = en_facts[i] if i < len(en_facts) else {}
+        badge = ("<span class='badge'>A</span>" if f.get("grade") == "A"
+                 else "<span class='badge w'>B</span>")
+        rows.append("<tr><th class='row-h'>" + bi(f["k"], e.get("k", f["k"])) + "</th>"
+                    "<td>" + bi(f["v"], e.get("v", f["v"])) + "</td>"
+                    "<td>" + badge + "</td>"
+                    "<td class='src'>" + I.src_bi(f.get("src", "")) + "</td></tr>")
+    tl = []
+    en_tl = I.FACT_SEA["timeline"]
+    for i, t in enumerate(C.SEA_SOURCING["timeline"]):
+        e = en_tl[i] if i < len(en_tl) else {}
+        tl.append("<li><b>" + _esc(t["date"]) + "</b> " +
+                  bi(t["event"], e.get("event", t["event"])) + "</li>")
+    ol = []
+    en_ol = I.FACT_SEA["outlook_3y"]
+    for i, o in enumerate(C.SEA_SOURCING["outlook_3y"]):
+        e = en_ol[i] if i < len(en_ol) else {}
+        ol.append("<tr><td><b>" + _esc(o["year"]) + "</b></td>"
+                  "<td>" + bi(o["focus"], e.get("focus", o["focus"])) + "</td></tr>")
+    return ("<p class='note'>" + bi(C.SEA_SOURCING["headline"],
+                                   I.FACT_SEA["headline"]) + "</p>"
+            "<table class='tbl compact'><thead><tr><th class='row-h'>" + S("sea.h1") + "</th>"
+            "<th>" + S("sea.h2") + "</th><th>" + S("sea.grade") + "</th><th>" + S("sea.h3") +
+            "</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
+            "<h4>" + S("sea.timeline") + "</h4><ul class='list'>" + "".join(tl) + "</ul>"
+            "<h4>" + S("sea.outlook") + "</h4>"
+            "<table class='tbl compact'><thead><tr><th>" + S("sea.year") + "</th><th>" +
+            S("sea.focus") + "</th></tr></thead><tbody>" + "".join(ol) + "</tbody></table>")
+
+
 def _strategy_html() -> str:
     out = []
     en_p = I.FACT_STRATEGY_PILLARS
@@ -1131,6 +1166,11 @@ __STORES__
   <div id="c-tar" class="chart sm"></div>
   <p class="note">{{tar.note}}</p>
 </div>
+<div class="card">
+  <h3>{{c.sea}}</h3>
+  __SEA__
+  <p class="note">{{sea.note}}</p>
+</div>
 
 <h2>{{sec7}}</h2>
 <div class="card">
@@ -1708,6 +1748,7 @@ def build() -> str:
                                         C.STORES["trend_5y"]["current"]["note_en"]) + "</p>",
         "__TARIFF_HEAD__": bi(C.TARIFF["headline"], I.FACT_TARIFF["headline"]),
         "__TARIFF__": _tariff_table(),
+        "__SEA__": _sea_sourcing_html(),
         "__STRATEGY__": _strategy_html(),
         "__TAM_NOTE__": bi(C.STRATEGY["tam"]["note"] + " " + C.STRATEGY["share"],
                            I.FACT_STRATEGY_TAM["note"] + " " + I.FACT_STRATEGY_TAM["share"]),

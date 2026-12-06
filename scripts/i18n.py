@@ -141,6 +141,25 @@ UI = {
     "tar.timeline": ("政策时间线", "Policy timeline"),
     "tar.quotes": ("管理层原话", "Management's own words"),
 
+    # ---- 六（续）：东南亚采购与供应链多元化
+    "c.sea": ("东南亚采购与供应链多元化战略", "Southeast Asia sourcing & supply-chain strategy"),
+    "sea.h1": ("项目", "Item"),
+    "sea.h2": ("数值", "Value"),
+    "sea.h3": ("来源", "Source"),
+    "sea.grade": ("分级", "Grade"),
+    "sea.timeline": ("采购结构演变时间线", "Sourcing-structure timeline"),
+    "sea.outlook": ("未来三年采购方向（本项目归纳，非公司披露）",
+                    "Three-year sourcing outlook (project inference, not company disclosure)"),
+    "sea.year": ("年度", "Year"),
+    "sea.focus": ("方向", "Focus"),
+    "sea.note": (
+        "A 级＝公司高管公开表述；B 级＝第三方海关数据（ImportYeti / 52wmb），非公司披露，"
+        "仅作方向性参考。海关口径的交易份额与提单数反映的是历史出货结构，"
+        "不等于公司当期的采购额占比。",
+        "Grade A = executive statements; Grade B = third-party customs data (ImportYeti / 52wmb), "
+        "not company disclosure, directional only. Customs transaction shares and shipment counts "
+        "reflect historical shipping structure, not the company's current purchase mix."),
+
     # ---- 七、战略
     "sec7": ("七、战略与长期目标", "7. Strategy & Long-Term Targets"),
     "c.pillars": ("三大战略支柱", "Three strategic pillars"),
@@ -818,6 +837,43 @@ FACT_TARIFF = {
                      "risk (see the forward-looking statement's reference to \"trade policy changes… diversify "
                      "our supply chain\"). Distribution assets such as SRS and GMS inherently reduce reliance "
                      "on a single import source."),
+}
+
+FACT_SEA = {
+    "headline": ("Decoupling from China is a decade-long build, not a slogan: within 12 months no single "
+                 "country outside the U.S. may exceed 10% of purchases, Vietnam and Thailand absorb the "
+                 "capacity leaving China, and lumber and power tools migrate back to North America — the "
+                 "goal is to keep trade-policy shifts off the gross-margin line."),
+    "facts": [
+        {"k": "Cap on any single foreign country", "v": "Within 12 months, no country outside the U.S. more than 10% of purchases",
+         "grade": "A"},
+        {"k": "Non-US purchase mix (third-party customs view)",
+         "v": "China 47.93% / Vietnam 32.16% / Thailand 6.72% / India 3.39% (transaction share, 2026-01)",
+         "grade": "B"},
+        {"k": "Top two non-US sea-freight origins (shipments)",
+         "v": "Vietnam 6,487 / Thailand 3,976 bills of lading (2015-01 to 2026-11)",
+         "grade": "B"},
+        {"k": "Domestic sourcing share", "v": "More than 50% of products sourced in the U.S.", "grade": "A"},
+        {"k": "Lumber localisation", "v": "Nearly 80% from North America", "grade": "A"},
+        {"k": "Categories reshoring to the U.S.", "v": "Power tools and luxury vinyl tile (LVT) migrating back to U.S. production",
+         "grade": "A"},
+        {"k": "Supplier relocations", "v": "\"Not a single supplier not moving some form of manufacturing outside China\" — to Taiwan, Vietnam, Thailand, Indonesia and even the U.S.",
+         "grade": "A"},
+        {"k": "Overseas procurement offices", "v": "Offices in China, Vietnam, India and Taiwan place orders directly with factories (mainly for private brands)",
+         "grade": "B"},
+    ],
+    "timeline": [
+        {"event": "Decker goes public: suppliers are relocating capacity out of China to Vietnam, Thailand, Indonesia, Taiwan and the U.S."},
+        {"event": "McPhail sets the frame: under 10% from any single foreign country within 12 months; domestic sourcing above 50%; lumber ~80% North American"},
+        {"event": "Section 101 tariff provision expires, raising the urgency of diversification"},
+        {"event": "Q2 books US$730 million of IEEPA tariff refunds, US$685 million credited straight to cost of sales (see the tariff card)"},
+        {"event": "Q3 call drops further refund mentions; gross margin back to 32.8%; forward-looking statements still stress supply-chain diversification"},
+    ],
+    "outlook_3y": [
+        {"year": "2026", "focus": "Complete the sub-10% single-country cap; Vietnam/Thailand absorb capacity leaving China; IEEPA refunds digested and gross margin back to normal"},
+        {"year": "2027", "focus": "Reshoring continues (power tools, LVT); buybacks stay paused with resources tilted to acquisition integration and deleveraging; track how new trade policy hits SEA costs"},
+        {"year": "2028", "focus": "Diversification matures: North-American sourcing share keeps rising; SEA shifts from backup to a standing second supply base; watch whether Vietnam/Thailand capacity can carry premium categories"},
+    ],
 }
 
 FACT_SEGMENTS = [
