@@ -1,9 +1,37 @@
 {
-  "asof": "2026-12-07 02:01:24",
+  "asof": "2026-12-08 02:01:14",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 13:00:04 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-home-depot-inc-130004042.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Is Home Depot Stock Ready For Another Year Of Slow Sales?",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 11:16:28 +0000",
+      "url": "https://www.trefis.com/stock/hd/articles/631803/is-home-depot-stock-ready-for-another-year-of-slow-sales/2026-12-07?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 04:27:35 +0000",
+      "url": "https://www.tikr.com/blog/trump-says-the-housing-market-is-dead-because-of-the-fed-thats-a-big-problem-for-home-depot?ref=yahoofinance&amp;tlnk=yf-261207-2wqhw935&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Every Weekend Project and Feed Store Run: $90,000 Across These 3 Home Improvement and Farm Retailers Pays More Than $2,100 a Year",
+      "publisher": "Yahoo Finance",
+      "published": "Sun, 06 Dec 2026 21:29:52 +0000",
+      "url": "https://247wallst.com/investing/2026/12/06/every-weekend-project-and-feed-store-run-90000-across-these-3-home-improvement-and-farm-retailers-pays-more-than-2100-a-year/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
       "publisher": "Yahoo Finance",
@@ -75,10 +103,10 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think",
+      "title": "Cautious Guidance Might Change The Case For Investing In Home Depot Stock (HD)",
       "publisher": "Yahoo Finance",
-      "published": "Wed, 02 Dec 2026 17:17:43 +0000",
-      "url": "https://247wallst.com/investing/2026/12/02/earning-500-a-month-from-these-3-dividend-growers-takes-more-money-than-you-might-think/?.tsrc=rss",
+      "published": "Mon, 07 Dec 2026 15:08:40 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cautious-guidance-might-change-case-150840824.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -107,34 +135,6 @@
       "publisher": "Yahoo Finance",
       "published": "Thu, 03 Dec 2026 18:16:49 +0000",
       "url": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "4 Consumer Discretionary Dividend Stocks Built for Retirement Income That Keeps Growing",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 16:29:16 +0000",
-      "url": "https://247wallst.com/investing/2026/12/03/4-consumer-discretionary-dividend-stocks-built-for-retirement-income-that-keeps-growing/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Is Lowe's Worth Buying as Sales Improve but Margin Pressure Builds?",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 14:51:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-worth-buying-sales-improve-145100868.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Can Lowe's Extend Its 19.1% Gain in 3 Months Despite Margin Pressure?",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 14:47:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-extend-19-1-gain-144700867.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 13:59:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-tariff-refund-lift-masks-135900506.html?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
