@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-08 02:01:14",
+  "asof": "2026-12-09 02:00:58",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 08 Dec 2026 14:35:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-sustain-comps-growth-143500130.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?",
       "publisher": "Yahoo Finance",
@@ -89,17 +96,17 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Datavations releases Black Friday 2026 analysis of power tool sales at Home Depot",
+      "title": "Renters are outspending homeowners?! What to make of BofA's new data",
       "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 18:54:00 +0000",
-      "url": "https://finance.yahoo.com/small-business/articles/datavations-releases-black-friday-2026-185400996.html?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 14:55:03 +0000",
+      "url": "https://finance.yahoo.com/video/renters-are-outspending-homeowners-what-to-make-of-bofas-new-data-145503752.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot or Rollins: The One Dividend Stock I’d Hold for the Next 10 Years",
+      "title": "7 Big Funds Bought Amgen Last Quarter, While 5 Sold. Who’s Right?",
       "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 17:28:58 +0000",
-      "url": "https://www.tikr.com/blog/home-depot-or-rollins-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&amp;tlnk=yf-261203-fq4x39r5&amp;.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 14:50:56 +0000",
+      "url": "https://www.tikr.com/blog/amgen-stock-big-funds-bought-vs-sold-who-is-right?ref=yahoofinance&amp;tlnk=yf-261208-hpr3g75c&amp;.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -128,13 +135,6 @@
       "publisher": "Yahoo Finance",
       "published": "Thu, 03 Dec 2026 19:20:21 +0000",
       "url": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Here's What $1,000 a Month From SCHD Costs Now",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 18:16:49 +0000",
-      "url": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
