@@ -1,9 +1,23 @@
 {
-  "asof": "2026-12-09 02:00:58",
+  "asof": "2026-12-10 02:02:41",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Home Depot Stock Looks Expensive: Does Growth Cover It?",
+      "publisher": "Yahoo Finance",
+      "published": "Wed, 09 Dec 2026 12:44:30 +0000",
+      "url": "https://www.trefis.com/stock/hd/articles/632453/home-depot-stock-looks-expensive-does-growth-cover-it/2026-12-09?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 08 Dec 2026 22:19:44 +0000",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
       "publisher": "Yahoo Finance",
@@ -75,24 +89,10 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot (HD) As Conference Focus Tests Whether Its Pro Story Justifies The Valuation",
+      "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release",
       "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 22:10:35 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-conference-focus-221035789.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "10% upside in 2027? Where to put $10K now",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 21:51:12 +0000",
-      "url": "https://www.thestreet.com/video/10-upsides-in-2027-where-to-put-10k-now?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "What Could Go Wrong At Home Depot From Here?",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 19:20:48 +0000",
-      "url": "https://www.trefis.com/stock/hd/articles/630921/what-could-go-wrong-at-home-depot-from-here/2026-12-03?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 13:57:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-135700515.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -131,10 +131,10 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It",
+      "title": "Lawmakers Dumped AI Stocks During the Sell-Off—Here's What They Bought",
       "publisher": "Yahoo Finance",
-      "published": "Thu, 03 Dec 2026 19:20:21 +0000",
-      "url": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/?.tsrc=rss",
+      "published": "Tue, 08 Dec 2026 13:10:00 +0000",
+      "url": "https://www.marketbeat.com/articles/lawmakers-dumped-ai-stocks-during-the-sell-off-heres-what-they-bought/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
