@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-10 02:02:41",
+  "asof": "2026-12-11 02:00:59",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 10 Dec 2026 14:21:01 +0000",
+      "url": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Home Depot Stock Looks Expensive: Does Growth Cover It?",
       "publisher": "Yahoo Finance",
@@ -75,20 +82,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "TD Cowen’s best ideas 2027",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 04 Dec 2026 17:18:16 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-best-ideas-2027-171816707.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "What Could Derail Home Depot Stock?",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 04 Dec 2026 12:52:59 +0000",
-      "url": "https://www.trefis.com/stock/hd/articles/631380/what-could-derail-home-depot-stock/2026-12-04?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release",
       "publisher": "Yahoo Finance",
       "published": "Wed, 09 Dec 2026 13:57:00 +0000",
@@ -138,5 +131,5 @@
       "src": "yahoo-rss"
     }
   ],
-  "count": 19
+  "count": 18
 }
