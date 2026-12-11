@@ -1,9 +1,30 @@
 {
-  "asof": "2026-12-11 02:00:59",
+  "asof": "2026-12-12 02:00:53",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 11 Dec 2026 16:35:01 +0000",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/booking-holdings-vs-home-depot-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign?",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 11 Dec 2026 15:04:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-valuation-looks-expensive-150400394.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "How Many Shares of Lowe’s or Home Depot Pay $1,000 a Month in Dividends?",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 10 Dec 2026 23:35:45 +0000",
+      "url": "https://www.tikr.com/blog/how-many-shares-of-lowes-or-home-depot-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&amp;tlnk=yf-261210-ffhrphvv&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
       "publisher": "Yahoo Finance",
@@ -68,20 +89,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Lowe’s and Sherwin-Williams Have a Century of Combined Dividend Growth. Home Depot Is Still Catching Up",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 04 Dec 2026 19:47:59 +0000",
-      "url": "https://247wallst.com/investing/2026/12/04/lowes-and-sherwin-williams-have-a-century-of-combined-dividend-growth-home-depot-is-still-catching-up/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 04 Dec 2026 19:10:04 +0000",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/04/home-depot-vs-mercadolibre-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Here's What Investors Must Know Ahead of RH's Q3 Earnings Release",
       "publisher": "Yahoo Finance",
       "published": "Wed, 09 Dec 2026 13:57:00 +0000",
@@ -114,13 +121,6 @@
       "publisher": "Yahoo Finance",
       "published": "Sat, 05 Dec 2026 17:03:00 +0000",
       "url": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "With the 10-Year Treasury Above 5%, $1.2 Million Offers About $60,840 a Year. Here’s Why Dividend Stocks Still Deserve a Look",
-      "publisher": "Yahoo Finance",
-      "published": "Fri, 04 Dec 2026 19:54:40 +0000",
-      "url": "https://247wallst.com/personal-finance/2026/12/04/with-the-10-year-treasury-above-5-1-2-million-offers-about-60840-a-year-heres-why-dividend-stocks-still-deserve-a-look/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
