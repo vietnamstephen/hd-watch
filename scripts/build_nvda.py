@@ -202,27 +202,38 @@ def build():
                "gpu": [[g["name"].replace("GeForce ", ""), g["us_prem"], g["cn_prem"]] for g in C.GPU_CARDS],
                "ai": C.AI_BENCH}
 
-    # ---------- header ----------
+    # ---------- header（动态字段从实时数据读取，避免每日更新后残留旧数字） ----------
+    mcap = fund.get("marketCap")
+    mcap_txt = f"市值约 ${mcap/1e12:.2f} 万亿" if mcap else "市值 —"
+    lo_txt = (f"距 52 周低点 {pct(p.get('from_lo52'),2)}"
+              if p.get("from_lo52") is not None else "距 52 周低点 —")
     badges = [
         ("badge", "NASDAQ: NVDA"),
         ("badge", "半导体 / AI 加速计算"),
-        ("badge w", "市值约 $3.01 万亿"),
-        ("badge w", "距 52 周低点 +0.03%"),
+        ("badge w", mcap_txt),
+        ("badge w", lo_txt),
         ("badge", "FY2026 营收 $2,159 亿"),
     ]
     badge_html = "".join(f'<span class="{c}">{esc(t)}</span>' for c, t in badges)
 
     # ---------- ch1 ----------
+    verdict = list(C.VERDICT)
+    if p.get("last") is not None and len(verdict) > 1:
+        verdict[1] = (verdict[1][0],
+            f"估值与股价严重背离基本面：股价 ${n(p.get('last'),2)}（{p.get('last_date','')}）"
+            f"距 52 周高点 {pct(p.get('from_hi52'),1)}、距低点 {pct(p.get('from_lo52'),1)}，"
+            f"PE(TTM) {n(fund.get('trailingPE'),1)} 倍。")
     vlist = "".join(
         f'<li><span class="vtag {c}">{ {"val":"核心","warn":"关注","ok":"正面","neu":"变量"}[c] }</span>'
-        f'<span>{esc(t)}</span></li>' for c, t in C.VERDICT)
+        f'<span>{esc(t)}</span></li>' for c, t in verdict)
 
     hl = "".join(f"<li>{esc(x)}</li>" for x in [
         "Q3 FY2027（截至 2026-10-25）营收 $1,158 亿、同比 +103%；数据中心 $1,076 亿、同比 +110%。",
         "GAAP / 非 GAAP 毛利率 74.8% / 74.9%；GAAP 摊薄 EPS $2.70、非 GAAP $2.68。",
         "Q4 FY2027 指引营收 $1,300 亿（±3%），毛利率 71%–72%，不含中国数据中心收入。",
         "Vera Rubin NVL72 已出货；9 月追加 $1,500 亿回购授权，Q3 回报股东 $281 亿。",
-        "股价 $125.57（2026-12-10，−5.46%），距 52 周高点 −47.5%、距低点 +0.03%。",
+        f"股价 ${n(p.get('last'),2)}（{p.get('last_date','')}），"
+        f"距 52 周高点 {pct(p.get('from_hi52'),1)}、距低点 {pct(p.get('from_lo52'),1)}。",
     ])
 
     # ---------- ch2 KPI ----------
@@ -291,10 +302,16 @@ def build():
         f'<span class="td-sub">来源：{esc(x["src"])}</span></span></li>' for x in C.LEADERSHIP["changes"])
 
     # ---------- ch5 fin ----------
+    fin_kpis = list(C.FIN_METRICS["kpis"])
+    for i, x in enumerate(fin_kpis):
+        if x["k"] == "PE(TTM) / 前瞻 PE":
+            fin_kpis[i] = {"k": x["k"],
+                           "v": f"{n(fund.get('trailingPE'),1)}x / {n(fund.get('forwardPE'),1)}x",
+                           "sub": f"{p.get('last_date','')}，yfinance"}
     fk = "".join(
         f'<div class="kpi"><div class="k-name">{esc(x["k"])}</div>'
         f'<div class="k-big">{esc(x["v"])}</div><div class="k-foot">{esc(x["sub"])}</div></div>'
-        for x in C.FIN_METRICS["kpis"])
+        for x in fin_kpis)
     ftab = "".join(f'<tr><td class="row-h">{esc(x["k"])}</td><td class="td-note">{esc(x["v"])}</td></tr>'
                    for x in C.FIN_METRICS["table"])
 
@@ -320,8 +337,15 @@ def build():
         for x in C.STRATEGY["pillars"])
 
     # ---------- ch8 risks ----------
-    rrow = "".join(f'<tr><td class="row-h">{esc(x["k"])}</td><td class="td-note">{esc(x["v"])}</td></tr>'
-                   for x in C.RISKS)
+    risk_rows = []
+    for x in C.RISKS:
+        v = x["v"]
+        if x["k"] == "估值与波动":
+            v = (f"年化波动率 {n(p.get('vol_1y'),1)}%，Beta {n(fund.get('beta'),2)}；"
+                 f"股价距高点 {pct(p.get('from_hi52'),1)}，"
+                 f"距低点 {pct(p.get('from_lo52'),1)}。")
+        risk_rows.append(f'<tr><td class="row-h">{esc(x["k"])}</td><td class="td-note">{esc(v)}</td></tr>')
+    rrow = "".join(risk_rows)
 
     # ---------- ch9 GPU ----------
     gcards = ""
