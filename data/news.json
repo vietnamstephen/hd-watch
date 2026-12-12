@@ -1,9 +1,30 @@
 {
-  "asof": "2026-12-12 02:00:53",
+  "asof": "2026-12-13 02:00:31",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Lowe's shares plan to solve customer pain point",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 12 Dec 2026 17:17:00 +0000",
+      "url": "https://www.thestreet.com/retail/lowes-plan-to-use-ai-solve-customer-pain-point?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 12 Dec 2026 14:37:29 +0000",
+      "url": "https://247wallst.com/investing/2026/12/12/jim-cramer-just-sold-home-depot-stock-at-a-12-loss/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 12 Dec 2026 09:34:56 +0000",
+      "url": "https://www.tikr.com/blog/opinion-home-prices-could-fall-30-to-50-in-places-per-a-housing-analyst-bad-news-for-home-depot?ref=yahoofinance&amp;tlnk=yf-261212-mx63gq69&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
       "publisher": "Yahoo Finance",
@@ -68,24 +89,17 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+      "title": "A DIY Boom Ahead?",
       "publisher": "Yahoo Finance",
-      "published": "Mon, 07 Dec 2026 04:27:35 +0000",
-      "url": "https://www.tikr.com/blog/trump-says-the-housing-market-is-dead-because-of-the-fed-thats-a-big-problem-for-home-depot?ref=yahoofinance&amp;tlnk=yf-261207-2wqhw935&amp;.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 23:50:00 +0000",
+      "url": "https://finance.yahoo.com/m/3be3384e-65ec-31c8-9b0a-a9a72a080921/a-diy-boom-ahead%3F.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Every Weekend Project and Feed Store Run: $90,000 Across These 3 Home Improvement and Farm Retailers Pays More Than $2,100 a Year",
+      "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85",
       "publisher": "Yahoo Finance",
-      "published": "Sun, 06 Dec 2026 21:29:52 +0000",
-      "url": "https://247wallst.com/investing/2026/12/06/every-weekend-project-and-feed-store-run-90000-across-these-3-home-improvement-and-farm-retailers-pays-more-than-2100-a-year/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
-      "publisher": "Yahoo Finance",
-      "published": "Sun, 06 Dec 2026 06:37:38 +0000",
-      "url": "https://www.tikr.com/blog/18-upside-for-home-depot-td-cowen-thinks-so-and-heres-how?ref=yahoofinance&amp;tlnk=yf-261206-4v26cpxc&amp;.tsrc=rss",
+      "published": "Fri, 11 Dec 2026 23:01:40 +0000",
+      "url": "https://247wallst.com/personal-finance/2026/12/11/500000-in-schd-pays-about-1230-a-month-and-keeps-the-shares-an-annuity-pays-a-65-year-old-3555-and-leaves-nothing-here-is-what-each-looks-like-at-85/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -117,13 +131,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Amazon makes returns harder for customers",
-      "publisher": "Yahoo Finance",
-      "published": "Sat, 05 Dec 2026 17:03:00 +0000",
-      "url": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Lawmakers Dumped AI Stocks During the Sell-Off—Here's What They Bought",
       "publisher": "Yahoo Finance",
       "published": "Tue, 08 Dec 2026 13:10:00 +0000",
@@ -131,5 +138,5 @@
       "src": "yahoo-rss"
     }
   ],
-  "count": 18
+  "count": 19
 }
