@@ -1,123 +1,99 @@
 {
-  "asof": "2026-12-11 22:25:25",
+  "asof": "2026-12-12 12:29:24",
   "errors": [
     "yfinance 新闻失败：*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
   "items": [
     {
-      "title": "Lawmakers slam Jensen Huang after closed hearing",
-      "url": "https://finance.yahoo.com/video/lawmakers-slam-jensen-huang-after-closed-hearing-142039517.html?.tsrc=rss",
+      "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+      "url": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 14:20:39 +0000"
+      "date": "Sat, 12 Dec 2026 00:07:59 +0000"
     },
     {
-      "title": "Nvidia stock stabilizes as chip sector attempts rebound",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-stabilizes-as-chip-sector-attempts-rebound-141557916.html?.tsrc=rss",
+      "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
+      "url": "https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 14:15:57 +0000"
+      "date": "Sat, 12 Dec 2026 00:00:00 +0000"
     },
     {
-      "title": "The 1 Investing Habit That Matters Far More Than Timing the Market",
-      "url": "https://www.fool.com/investing/2026/12/11/investing-habit-matters-far-more-than-timing-the-market/?.tsrc=rss",
+      "title": "Stock Market Ups and Downs — Plus 10 Black Friday Stock Picks",
+      "url": "https://www.fool.com/investing/2026/12/11/stock-market-ups-and-downs-plus-10-black-friday-stock-picks/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 14:05:02 +0000"
+      "date": "Fri, 11 Dec 2026 23:50:02 +0000"
     },
     {
-      "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-      "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing?.tsrc=rss",
+      "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+      "url": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 14:02:30 +0000"
+      "date": "Fri, 11 Dec 2026 23:34:33 +0000"
     },
     {
-      "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-bears-will-rule-in-nvidia-led-category-5-hurricane-of-ai-trade-flags-msft-amzn-meta-googl-stock-as-winners/cN58av9R9yk?.tsrc=rss",
+      "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+      "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:54:15 +0000"
+      "date": "Fri, 11 Dec 2026 23:00:00 +0000"
     },
     {
-      "title": "Nvidia Stock Is Now Back Where It Was Before Huang Returned",
-      "url": "https://247wallst.com/investing/2026/12/11/nvidia-stock-is-now-back-where-it-was-before-huang-returned/?.tsrc=rss",
+      "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.",
+      "url": "https://www.fool.com/investing/2026/12/11/will-nvidia-and-openai-pop-the-ai-bubble-here-s-what-history-suggests/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:52:36 +0000"
+      "date": "Fri, 11 Dec 2026 22:50:02 +0000"
     },
     {
-      "title": "Update: US Equity Futures Slightly Higher Pre-Bell in Rebound After AI-Related Selloffs",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-slightly-higher-134754403.html?.tsrc=rss",
+      "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
+      "url": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:47:54 +0000"
+      "date": "Fri, 11 Dec 2026 22:26:00 +0000"
     },
     {
-      "title": "Nasdaq Futures Edge Higher as Technology Stocks Stabilise and Brent Crude Falls Below $85",
-      "url": "https://investorshub.advfn.com/market-news/article/41703/nasdaq-futures-edge-higher-as-technology-stocks-stabilise-and-brent-crude-falls-below-85?.tsrc=rss",
+      "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+      "url": "https://www.fool.com/investing/2026/12/11/could-nvidia-stock-fall-below-usd100-before-the-end-of-2026/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:45:49 +0000"
+      "date": "Fri, 11 Dec 2026 22:20:02 +0000"
     },
     {
-      "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model",
-      "url": "https://investorshub.advfn.com/market-news/article/41701/dell-shares-fall-5-as-nvidia-plans-changes-to-ai-infrastructure-supply-model?.tsrc=rss",
+      "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+      "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:44:15 +0000"
+      "date": "Sat, 12 Dec 2026 03:35:02 +0000"
     },
     {
-      "title": "Own AMD Or Nvidia? Both Valuations Roughly Halved",
-      "url": "https://www.trefis.com/stock/amd/articles/634057/own-amd-or-nvidia-both-valuations-roughly-halved/2026-12-11?.tsrc=rss",
+      "title": "Review & Preview: Baby Bounce",
+      "url": "https://finance.yahoo.com/m/4ece2b20-e605-3106-be9d-2ddda54a8dc9/review-%26-preview%3A-baby-bounce.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:43:06 +0000"
+      "date": "Sat, 12 Dec 2026 00:55:00 +0000"
     },
     {
-      "title": "VUG Is Down 16%. How Bad Were Past Falls?",
-      "url": "https://www.trefis.com/stock/vug/articles/634239/vug-etf-is-down-how-bad-have-its-falls-been/2026-12-11?.tsrc=rss",
+      "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+      "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:34:13 +0000"
+      "date": "Fri, 11 Dec 2026 23:52:32 +0000"
     },
     {
-      "title": "Analyst predicts AI stock sell-off won’t end until mid-2027. Here’s why",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-predicts-ai-stock-sell-141026167.html?.tsrc=rss",
+      "title": "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-debt-233007481.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 14:10:26 +0000"
+      "date": "Fri, 11 Dec 2026 23:30:07 +0000"
     },
     {
-      "title": "Anthropic Stock At $116 As Its $44.6 Billion Builder Pauses. Buy Or Sell?",
-      "url": "https://www.trefis.com/stock/ant/articles/633672/anthropic-stock-at-116-as-its-44-6-billion-builder-pauses-buy-or-sell/2026-12-11?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:56:55 +0000"
+      "date": "Fri, 11 Dec 2026 22:50:02 +0000"
     },
     {
-      "title": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95",
-      "url": "https://247wallst.com/investing/2026/12/11/after-a-70-crash-leopold-aschenbrenners-5-6-stake-makes-nebius-a-buy-under-95/?.tsrc=rss",
+      "title": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-sounds-alarm-data-223005913.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:45:41 +0000"
+      "date": "Fri, 11 Dec 2026 22:30:05 +0000"
     },
     {
-      "title": "If GE Vernova Hits Its $250 Billion Backlog Target, Here's What a $10,000 Investment Could Be Worth by 2030.",
-      "url": "https://www.fool.com/investing/2026/12/11/if-ge-vernova-hits-its-usd250-billion-backlog-target-here-s-what-a-usd10-000-investment-could-be-worth-by-2030/?.tsrc=rss",
+      "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+      "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:38:01 +0000"
-    },
-    {
-      "title": "Dan Niles: OpenAI “Missing Their Revenue Targets by 20%” Is the Real AI Story. Bad News for Microsoft",
-      "url": "https://www.tikr.com/blog/dan-niles-openai-missing-their-revenue-targets-by-20-is-the-real-ai-story-bad-news-for-microsoft?ref=yahoofinance&tlnk=yf-261211-5395pjm3&.tsrc=rss",
-      "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:32:59 +0000"
-    },
-    {
-      "title": "Here Are the Top 5 Investment Moves That Americans Plan to Make in 2027",
-      "url": "https://www.fool.com/investing/2026/12/11/here-are-the-top-5-investment-moves-that-americans-plan-to-make-in-2027/?.tsrc=rss",
-      "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 14:05:02 +0000"
-    },
-    {
-      "title": "3 Social Security Myths You Can't Buy Into if You're Claiming Benefits in 2027",
-      "url": "https://www.fool.com/retirement/2026/12/11/3-social-security-myths-you-can-t-buy-into-if-you-re-claiming-benefits-in-2027/?.tsrc=rss",
-      "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:38:01 +0000"
-    },
-    {
-      "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
-      "url": "https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html?.tsrc=rss",
-      "publisher": "Yahoo",
-      "date": "Fri, 11 Dec 2026 13:47:36 +0000"
+      "date": "Fri, 11 Dec 2026 22:17:00 +0000"
     }
   ],
-  "count": 19
+  "count": 15
 }
