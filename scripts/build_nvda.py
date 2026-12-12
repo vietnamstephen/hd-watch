@@ -2,6 +2,7 @@
 """NVIDIA 研究看板生成器（复用 hd-watch 同一套 CSS / 图表框架，独立输出 dashboard/nvda.html）"""
 import os, re, json, base64, io, datetime, bisect
 import config_nvda as C
+from nvda_i18n import I18N
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data")
@@ -23,14 +24,8 @@ def _css():
 
 
 def _echarts():
-    p = os.path.join(DASH, "vendor", "echarts.min.js")
-    try:
-        js = open(p, encoding="utf-8").read()
-        if "</script" in js.lower():
-            raise ValueError("vendor 含 </script>")
-        return "<script>/* ECharts 5 · 内联 */\n" + js + "\n</script>"
-    except Exception:
-        return '<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>'
+    """外链 CDN：内联 ECharts 约 1.0MB，会让资料库上传超时；外链后单页约 270KB。"""
+    return '<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>'
 
 
 RESP_CSS = """
@@ -49,6 +44,12 @@ body{overflow-x:hidden}
   .sgrid{grid-template-columns:1fr!important}
   .ppl{grid-template-columns:1fr}
 }
+.lang-switch{display:flex;align-items:center;gap:8px;margin-left:10px}
+.lang-switch input{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.lang-switch label{cursor:pointer;padding:5px 9px;border:1px solid var(--line,#d8dfe9);border-radius:7px;font-size:12px;color:var(--muted,#6b7686);line-height:1}
+.lang-switch input:checked+label{background:var(--accent,#2f6fed);border-color:var(--accent,#2f6fed);color:#fff}
+.lang-switch input:focus-visible+label{outline:2px solid var(--accent,#2f6fed);outline-offset:2px}
+@media(max-width:760px){.ctrl{flex-wrap:wrap;justify-content:flex-end}.lang-switch{margin-left:0}}
 """
 
 TABLE_JS = """
@@ -60,6 +61,57 @@ TABLE_JS = """
   });
 }if(document.readyState!=='loading')wrap();else document.addEventListener('DOMContentLoaded',wrap);})();</script>
 """
+
+
+def _i18n_script():
+    data = json.dumps(I18N, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return r"""
+<script id="nvda-i18n" type="application/json">__DICT__</script>
+<script>
+(function(){
+  var dict=JSON.parse(document.getElementById('nvda-i18n').textContent);
+  var keys=Object.keys(dict).sort(function(a,b){return b.length-a.length;});
+  var root=document.documentElement;
+  function tr(s,lang){
+    var out=String(s==null?'':s);
+    if(lang==='zh')return out;
+    out=out.replace(/(\d+(?:\.\d+)?)\s*万/g,function(m,num){return (Number(num)*10000).toLocaleString('en-US');});
+    var idx=lang==='vi'?1:0;
+    keys.forEach(function(k){if(out.indexOf(k)!==-1)out=out.split(k).join(' '+dict[k][idx]+' ');});
+    out=out.replace(/\s+/g,' ').replace(/\s+([,.;:!?%)\]}])/g,'$1').replace(/([(\[{])\s+/g,'$1');
+    out=out.replace(/\s+"/g,'"').replace(/"\s+/g,'"');
+    return out.trim();
+  }
+  window.nvdaTr=tr;
+  var nodes=[],walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+    acceptNode:function(n){var p=n.parentNode;return p&&p.nodeName!=='SCRIPT'&&p.nodeName!=='STYLE'?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;}
+  });
+  while(walker.nextNode())nodes.push({n:walker.currentNode,o:walker.currentNode.nodeValue});
+  var attrs=[];
+  document.querySelectorAll('[aria-label],[title],[placeholder]').forEach(function(el){
+    ['aria-label','title','placeholder'].forEach(function(a){if(el.hasAttribute(a))attrs.push({el:el,a:a,o:el.getAttribute(a)});});
+  });
+  var title=document.title;
+  function apply(lang){
+    root.setAttribute('data-lang',lang);root.setAttribute('lang',lang==='zh'?'zh':lang);
+    document.title=tr(title,lang);
+    nodes.forEach(function(x){x.n.nodeValue=tr(x.o,lang);});
+    attrs.forEach(function(x){x.el.setAttribute(x.a,tr(x.o,lang));});
+    document.querySelectorAll('input[name="nv-lang"]').forEach(function(r){r.checked=r.value===lang;});
+  }
+  document.querySelectorAll('input[name="nv-lang"]').forEach(function(r){
+    r.addEventListener('change',function(){if(!r.checked)return;var y=window.scrollY;
+      try{localStorage.setItem('nv-lang',r.value);}catch(e){}
+      apply(r.value);window.dispatchEvent(new CustomEvent('nvda-lang',{detail:{lang:r.value}}));
+      requestAnimationFrame(function(){window.scrollTo(0,y);});
+    });
+  });
+  var saved='zh';try{saved=localStorage.getItem('nv-lang')||'zh';}catch(e){}
+  if(['zh','en','vi'].indexOf(saved)===-1)saved='zh';
+  apply(saved);
+})();
+</script>
+""".replace("__DICT__", data)
 
 
 def _img(key, w=320):
@@ -406,6 +458,11 @@ def build():
         <button type="button" data-v="light">浅色</button>
         <button type="button" data-v="dark">深色</button>
       </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <input type="radio" name="nv-lang" id="nv-lang-zh" value="zh" checked><label for="nv-lang-zh">中文</label>
+        <input type="radio" name="nv-lang" id="nv-lang-en" value="en"><label for="nv-lang-en">EN</label>
+        <input type="radio" name="nv-lang" id="nv-lang-vi" value="vi"><label for="nv-lang-vi">VI</label>
+      </div>
     </div>
   </div>
   <div class="badges">{badge_html}</div>
@@ -528,6 +585,7 @@ def build():
 </div>
 <script id="payload" type="application/json">{json.dumps(payload, ensure_ascii=False, separators=(',', ':'))}</script>
 {TABLE_JS}
+{_i18n_script()}
 {_echarts()}
 <script>
 (function(){{
@@ -550,6 +608,8 @@ def build():
   function render(){{
     charts.forEach(function(c){{try{{c.dispose();}}catch(e){{}}}});charts=[];
     var P=pal(),A=AX(),T=TIP();
+    var tr=window.nvdaTr||function(s){{return s;}};
+    var L=root.getAttribute('data-lang')||'zh';
     // price
     (function(){{var p=D.px;if(!p.dates)return;
       var s=[{{name:'NVDA',type:'line',data:p.close,showSymbol:false,smooth:false,
@@ -563,7 +623,7 @@ def build():
     // five years with events
     (function(){{var P5=D.px5;if(!P5||!P5.dates||!P5.dates.length)return;
       var ml=P5.events.map(function(e,i){{return {{xAxis:e.date,
-        label:{{show:true,formatter:e.label,rotate:90,position:'end',offset:[0,(i%2)*46],fontSize:9,color:cv('--ink2','#4a5568')}},
+        label:{{show:true,formatter:tr(e.label,L),rotate:90,position:'end',offset:[0,(i%2)*46],fontSize:9,color:cv('--ink2','#4a5568')}},
         lineStyle:{{color:cv('--warn','#e08b16'),type:'dashed',width:1}}}};}});
       mk('c-px5',{{tooltip:{{trigger:'axis',...T}},grid:{{left:58,right:34,top:112,bottom:32}},
         xAxis:{{type:'category',data:P5.dates,...A,axisLabel:{{...A.axisLabel,showMaxLabel:true}}}},
@@ -576,7 +636,7 @@ def build():
     // peers normalized
     (function(){{var P=D.peers;if(!P||!P.series.length)return;
       var cols=[cv('--accent','#2f6fed'),cv('--warn','#e08b16'),cv('--violet','#7a5cd6'),cv('--muted','#8a94a6'),cv('--down','#0f9d58')];
-      var ser=P.series.map(function(s,i){{return {{name:s.name,type:'line',data:s.data,showSymbol:false,
+      var ser=P.series.map(function(s,i){{return {{name:tr(s.name,L),type:'line',data:s.data,showSymbol:false,
         lineStyle:{{width:i===0?2:1.4,color:cols[i%cols.length]}}}};}});
       mk('c-peers',{{tooltip:{{trigger:'axis',...T}},legend:{{top:0,textStyle:{{fontSize:11,color:cv('--axis-label','#6b7686')}}}},
         grid:{{left:52,right:22,top:34,bottom:30}},xAxis:{{type:'category',data:P.dates,...A}},
@@ -584,7 +644,7 @@ def build():
     // anthropic since IPO
     (function(){{var P=D.ant;if(!P||!P.series.length)return;
       var cols=[cv('--violet','#7a5cd6'),cv('--accent','#2f6fed'),cv('--warn','#e08b16')];
-      var ser=P.series.map(function(s,i){{return {{name:s.name,type:'line',data:s.data,showSymbol:false,
+      var ser=P.series.map(function(s,i){{return {{name:tr(s.name,L),type:'line',data:s.data,showSymbol:false,
         lineStyle:{{width:i===0?2:1.4,color:cols[i%cols.length]}}}};}});
       mk('c-ant',{{tooltip:{{trigger:'axis',...T}},legend:{{top:0,textStyle:{{fontSize:11,color:cv('--axis-label','#6b7686')}}}},
         grid:{{left:52,right:22,top:34,bottom:30}},xAxis:{{type:'category',data:P.dates,...A}},
@@ -596,16 +656,16 @@ def build():
         xAxis:{{type:'category',data:D.rel.map(function(r){{return r[0];}}),...A}},
         yAxis:{{type:'value',scale:true,...A}},
         series:[{{name:'NVDA',type:'line',data:D.rel.map(function(r){{return r[1];}}),showSymbol:false,lineStyle:{{width:1.8,color:P.ACC}}}},
-                {{name:'纳斯达克',type:'line',data:D.rel.map(function(r){{return r[2];}}),showSymbol:false,lineStyle:{{width:1.4,color:P.MUT,type:'dashed'}}}}]}});}})();
+                {{name:tr('纳斯达克',L),type:'line',data:D.rel.map(function(r){{return r[2];}}),showSymbol:false,lineStyle:{{width:1.4,color:P.MUT,type:'dashed'}}}}]}});}})();
     // chg compare
-    (function(){{var cats=['1周','1月','3月','1年'];
+    (function(){{var cats=['1周','1月','3月','1年'].map(function(x){{return tr(x,L);}});
       var nv=[D.px.chg_1w,D.px.chg_1m,D.px.chg_3m,D.px.chg_1y];
       var ix=[D.bench.chg_1w,D.bench.chg_1m,D.bench.chg_3m,D.bench.chg_1y];
       mk('c-chg',{{tooltip:{{trigger:'axis',...T}},legend:{{top:0,textStyle:{{fontSize:11,color:cv('--axis-label','#6b7686')}}}},
         grid:{{left:44,right:16,top:34,bottom:28}},xAxis:{{type:'category',data:cats,...A}},
         yAxis:{{type:'value',...A,axisLabel:{{...A.axisLabel,formatter:'{{value}}%'}}}},
         series:[{{name:'NVDA',type:'bar',data:nv,itemStyle:{{color:function(p){{return col(p.value,P);}}}},barWidth:14}},
-                {{name:'纳指',type:'bar',data:ix,itemStyle:{{color:P.MUT}},barWidth:14}}]}});}})();
+                {{name:tr('纳指',L),type:'bar',data:ix,itemStyle:{{color:P.MUT}},barWidth:14}}]}});}})();
     // revenue
     (function(){{mk('c-rev',{{tooltip:{{trigger:'axis',...T}},grid:{{left:44,right:16,top:20,bottom:36}},
       xAxis:{{type:'category',data:D.rev.map(function(r){{return r[0].replace(' FY','\\nFY');}}),...A}},
@@ -616,8 +676,8 @@ def build():
       grid:{{left:44,right:16,top:34,bottom:36}},
       xAxis:{{type:'category',data:D.gm.map(function(r){{return r[0].replace(' FY','\\nFY');}}),...A}},
       yAxis:{{type:'value',...A,axisLabel:{{...A.axisLabel,formatter:'{{value}}%'}}}},
-      series:[{{name:'毛利率',type:'line',data:D.gm.map(function(r){{return r[1];}}),lineStyle:{{color:P.ACC,width:1.8}},itemStyle:{{color:P.ACC}},symbolSize:5}},
-              {{name:'营业利润率',type:'line',data:D.om.map(function(r){{return r[1];}}),lineStyle:{{color:P.WARN,width:1.8}},itemStyle:{{color:P.WARN}},symbolSize:5}}]}});}})();
+      series:[{{name:tr('毛利率',L),type:'line',data:D.gm.map(function(r){{return r[1];}}),lineStyle:{{color:P.ACC,width:1.8}},itemStyle:{{color:P.ACC}},symbolSize:5}},
+              {{name:tr('营业利润率',L),type:'line',data:D.om.map(function(r){{return r[1];}}),lineStyle:{{color:P.WARN,width:1.8}},itemStyle:{{color:P.WARN}},symbolSize:5}}]}});}})();
     // ai hosts
     (function(){{mk('c-ai',{{tooltip:{{trigger:'axis',...T}},grid:{{left:134,right:30,top:20,bottom:28}},
       xAxis:{{type:'value',...A,axisLabel:{{...A.axisLabel,formatter:'{{value}}'}}}},
@@ -628,10 +688,11 @@ def build():
     (function(){{mk('c-gpu',{{tooltip:{{trigger:'axis',...T}},legend:{{top:0,textStyle:{{fontSize:11,color:cv('--axis-label','#6b7686')}}}},
       grid:{{left:96,right:20,top:34,bottom:28}},xAxis:{{type:'value',...A,axisLabel:{{...A.axisLabel,formatter:'{{value}}%'}}}},
       yAxis:{{type:'category',data:D.gpu.map(function(g){{return g[0];}}),...A}},
-      series:[{{name:'美国溢价',type:'bar',data:D.gpu.map(function(g){{return g[1];}}),itemStyle:{{color:P.ACC}},barWidth:10}},
-              {{name:'中国溢价',type:'bar',data:D.gpu.map(function(g){{return g[2];}}),itemStyle:{{color:P.VIO}},barWidth:10}}]}});}})();
+      series:[{{name:tr('美国溢价',L),type:'bar',data:D.gpu.map(function(g){{return g[1];}}),itemStyle:{{color:P.ACC}},barWidth:10}},
+              {{name:tr('中国溢价',L),type:'bar',data:D.gpu.map(function(g){{return g[2];}}),itemStyle:{{color:P.VIO}},barWidth:10}}]}});}})();
   }}
   window.addEventListener('resize',function(){{charts.forEach(function(c){{try{{c.resize();}}catch(e){{}}}});}});
+  window.addEventListener('nvda-lang',render);
   function setTheme(t){{root.setAttribute('data-theme',t);try{{localStorage.setItem('nv-theme',t);}}catch(e){{}}
     document.querySelectorAll('#segTheme button').forEach(function(b){{b.classList.toggle('on',b.dataset.v===t);}});
     render();}}
