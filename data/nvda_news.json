@@ -1,123 +1,117 @@
 {
-  "asof": "2026-12-15 02:31:33",
+  "asof": "2026-12-16 02:31:23",
   "errors": [
     "yfinance 新闻失败：*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
   "items": [
     {
-      "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
-      "url": "https://www.fool.com/investing/2026/12/14/if-you-d-invested-usd10-000-in-nvidia-broadcom-and-micron-at-the-start-of-2026-here-s-what-you-d-have-now/?.tsrc=rss",
+      "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It.",
+      "url": "https://finance.yahoo.com/m/7d1d21cb-fe04-3fda-a05d-ee48a052a62c/nvidia-stock-erased-its-huang.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 18:05:02 +0000"
+      "date": "Tue, 15 Dec 2026 18:19:00 +0000"
     },
     {
-      "title": "‘The Bottom Can’t Be Predicted Yet,’ Says Steve Eisman of ‘The Big Short.’ NVIDIA Has Plunged 28% in a Month as Huang Faces Washington Scrutiny",
-      "url": "https://247wallst.com/investing/2026/12/14/the-bottom-cant-be-predicted-yet-says-steve-eisman-of-the-big-short-nvidia-has-plunged-28-in-a-month-as-huang-faces-washington-scrutiny/?.tsrc=rss",
+      "title": "Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside.",
+      "url": "https://www.ibtimes.com/nvidia-shares-fall-analysts-cut-price-targets-3810916?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:56:21 +0000"
+      "date": "Tue, 15 Dec 2026 18:05:43 +0000"
     },
     {
-      "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
-      "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/?.tsrc=rss",
+      "title": "Nvidia Gives Amazon Almost a Year to Pay for AI Chips",
+      "url": "http://videos.coindesk.com/previews/bUIt1Vg0?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:43:01 +0000"
+      "date": "Tue, 15 Dec 2026 18:04:42 +0000"
     },
     {
-      "title": "Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
-      "url": "https://finance.yahoo.com/technology/ai/articles/perplexity-ceo-unveils-35b-valuation-173418867.html?.tsrc=rss",
+      "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
+      "url": "https://finance.yahoo.com/m/97a401b5-e9ba-3118-be24-f8310a8ba170/oracle%2C-nvidia%2C-anthropic%2C.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:34:18 +0000"
+      "date": "Tue, 15 Dec 2026 18:01:00 +0000"
     },
     {
-      "title": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
-      "url": "https://247wallst.com/investing/2026/12/14/billionaire-charles-schwabs-schwab-investment-management-reported-a-774-billion-13f-portfolio-up-3-1-led-by-nvidia-apple-and-microsoft/?.tsrc=rss",
+      "title": "Update: US Equity Indexes Fall as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-financials-175815726.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:32:25 +0000"
+      "date": "Tue, 15 Dec 2026 17:58:15 +0000"
     },
     {
-      "title": "Nvidia faces custom chip competition as BofA cuts forecasts",
-      "url": "https://www.proactiveinvestors.com/companies/news/1103509/nvidia-faces-custom-chip-competition-as-bofa-cuts-forecasts-1103509.html?.tsrc=rss",
+      "title": "The Nvidia detail DeepSeek left out of its new model",
+      "url": "https://www.thestreet.com/technology/deepseek-new-model-nvidia-chip-question?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:31:00 +0000"
+      "date": "Tue, 15 Dec 2026 17:47:00 +0000"
     },
     {
-      "title": "Don’t Own Nvidia? Your Retirement Account Might",
-      "url": "https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss",
+      "title": "Buy Broadcom Under $350: Anthropic and Alphabet Orders Are Pulling Share From Nvidia—Target $410",
+      "url": "https://247wallst.com/investing/2026/12/15/buy-broadcom-under-350-anthropic-and-alphabet-orders-are-pulling-share-from-nvidia-target-410/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:00:41 +0000"
+      "date": "Tue, 15 Dec 2026 17:45:47 +0000"
     },
     {
-      "title": "NVIDIA Stocks Edge Higher as Its Own Filing Details a Widening Federal Inquiry",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-edge-higher-own-170003268.html?.tsrc=rss",
+      "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
+      "url": "https://finance.yahoo.com/m/9d106664-7d42-3dc8-8098-f3a237988a8e/nvidia-stock-hits-new-low-on.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:00:03 +0000"
+      "date": "Tue, 15 Dec 2026 17:31:18 +0000"
     },
     {
-      "title": "After Dario Amodei's 60 Minutes interview, who can really measure AI risk?",
-      "url": "https://finance.yahoo.com/video/after-dario-amodeis-60-minutes-interview-who-can-really-measure-ai-risk-182713835.html?.tsrc=rss",
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 18:27:13 +0000"
+      "date": "Tue, 15 Dec 2026 17:29:27 +0000"
     },
     {
-      "title": "AMD just delivered a massive AI demand signal, not unlike Broadcom",
-      "url": "https://finance.yahoo.com/markets/article/amd-just-delivered-a-massive-ai-demand-signal-not-unlike-broadcom-180056253.html?.tsrc=rss",
+      "title": "BofA Sees a Durable Edge at Nvidia (NVDA). What Is It?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-sees-durable-edge-nvidia-172050114.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 18:00:56 +0000"
+      "date": "Tue, 15 Dec 2026 17:20:50 +0000"
     },
     {
-      "title": "Why Shares in GE Vernova Popped Today (Hint: The AI Infrastructure Market Is Far From in Decline)",
-      "url": "https://www.fool.com/investing/2026/12/14/why-shares-in-ge-vernova-popped-today-hint-the-ai-infrastructure-market-is-far-from-in-decline/?.tsrc=rss",
+      "title": "AI in Healthcare Market Forecast to Grow from $35.10 Billion (2025) to $572.12 Billion by 2034, Profiling Microsoft, Google, NVIDIA & Other Key Players",
+      "url": "https://finance.yahoo.com/healthcare/articles/ai-healthcare-market-forecast-grow-171800211.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:20:21 +0000"
+      "date": "Tue, 15 Dec 2026 17:18:00 +0000"
     },
     {
-      "title": "If a Stock Market Crash Is Coming, This Dividend King Could Be the Smartest Place to Park Your Money",
-      "url": "https://www.fool.com/investing/2026/12/14/if-a-stock-market-crash-is-coming-this-dividend-king-could-be-the-smartest-place-to-park-your-money/?.tsrc=rss",
+      "title": "Broadcom Just Jumped And Might Be The Market’s Best Buy",
+      "url": "https://247wallst.com/videos/broadcom-just-jumped-and-might-be-the-markets-best-buy/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:20:02 +0000"
+      "date": "Tue, 15 Dec 2026 18:12:49 +0000"
     },
     {
-      "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
-      "url": "https://247wallst.com/investing/2026/12/14/intel-is-down-4-today-and-16-over-the-past-month-erasing-part-of-its-big-2026-rally-what-will-it-take-to-get-intc-stock-back-to-60/?.tsrc=rss",
+      "title": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
+      "url": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 18:02:49 +0000"
+      "date": "Tue, 15 Dec 2026 17:30:00 +0000"
     },
     {
-      "title": "The AI Boom Runs on Borrowed Money, and This Week Shows Whether the Bills Get Paid",
-      "url": "https://www.marketbeat.com/articles/the-ai-boom-runs-on-borrowed-money-and-this-week-shows-whether-the-bills-get-paid/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "title": "Strategy's weak stock close tests Saylor's patience during bitcoin bear market",
+      "url": "https://finance.yahoo.com/video/strategys-weak-stock-close-tests-180000128.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 18:00:00 +0000"
+      "date": "Tue, 15 Dec 2026 18:00:00 +0000"
     },
     {
-      "title": "IREN Has a $20.3 Billion Backlog. Could Its Stock Have More Room to Run?",
-      "url": "https://247wallst.com/investing/2026/12/14/iren-has-a-20-3-billion-backlog-could-its-stock-have-more-room-to-run/?.tsrc=rss",
+      "title": "Marvell Is Up 79% This Year, Including 3% Today. Can MRVL Stock Hit $200 Before the End of 2027?",
+      "url": "https://247wallst.com/investing/2026/12/15/marvell-is-up-79-this-year-including-3-today-can-mrvl-stock-hit-200-before-the-end-of-2027/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:17:03 +0000"
+      "date": "Tue, 15 Dec 2026 17:57:25 +0000"
     },
     {
-      "title": "Wall Street Lays Out Case For Late December Rebound. Don’t Buy it.",
-      "url": "https://finance.yahoo.com/m/2955f51a-7682-3d7f-862b-1db2997d5286/wall-street-lays-out-case-for.html?.tsrc=rss",
+      "title": "Why Did Intel Stock Fall On Monday?",
+      "url": "https://www.trefis.com/stock/intc/articles/635121/why-did-intel-stock-fall-on-monday/2026-12-15?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:14:00 +0000"
+      "date": "Tue, 15 Dec 2026 17:54:23 +0000"
     },
     {
-      "title": "David Tepper’s Appaloosa Added CoreWeave Shares Last Quarter. The Stock Has Plunged 43% This Year and Is Now Getting Cut From the Nasdaq-100",
-      "url": "https://247wallst.com/investing/2026/12/14/david-teppers-appaloosa-added-coreweave-shares-last-quarter-the-stock-has-plunged-43-this-year-and-is-now-getting-cut-from-the-nasdaq-100/?.tsrc=rss",
+      "title": "5 Best Affordable Growth Stocks to Buy for the Next 5 Years",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-affordable-growth-stocks-172101166.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 17:02:47 +0000"
+      "date": "Tue, 15 Dec 2026 17:21:01 +0000"
     },
     {
-      "title": "3 Reasons for AI Optimism: Agents, Inflation, Productivity",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-reasons-ai-optimism-agents-165800418.html?.tsrc=rss",
+      "title": "5 Stocks That Will Go to the Moon According to Reddit",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-moon-according-reddit-172042938.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 16:58:00 +0000"
-    },
-    {
-      "title": "Why BofA Loves Marvell Technology Stock After a 41% Slide",
-      "url": "https://finance.yahoo.com/m/fcefbf2c-c26c-3cdd-aa4a-d9cd2024fcb5/why-bofa-loves-marvell.html?.tsrc=rss",
-      "publisher": "Yahoo",
-      "date": "Mon, 14 Dec 2026 16:56:00 +0000"
+      "date": "Tue, 15 Dec 2026 17:20:42 +0000"
     }
   ],
-  "count": 19
+  "count": 18
 }
