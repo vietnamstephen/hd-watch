@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-16 02:00:39",
+  "asof": "2026-12-17 02:01:10",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
@@ -82,31 +82,31 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Lowe's shares plan to solve customer pain point",
+      "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
       "publisher": "Yahoo Finance",
-      "published": "Sat, 12 Dec 2026 17:17:00 +0000",
-      "url": "https://www.thestreet.com/retail/lowes-plan-to-use-ai-solve-customer-pain-point?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 16:10:52 +0000",
+      "url": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss",
+      "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
       "publisher": "Yahoo Finance",
-      "published": "Sat, 12 Dec 2026 14:37:29 +0000",
-      "url": "https://247wallst.com/investing/2026/12/12/jim-cramer-just-sold-home-depot-stock-at-a-12-loss/?.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 14:25:35 +0000",
+      "url": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot",
+      "title": "XLY ETF: How Much Rides On Amazon And Tesla?",
       "publisher": "Yahoo Finance",
-      "published": "Sat, 12 Dec 2026 09:34:56 +0000",
-      "url": "https://www.tikr.com/blog/opinion-home-prices-could-fall-30-to-50-in-places-per-a-housing-analyst-bad-news-for-home-depot?ref=yahoofinance&amp;tlnk=yf-261212-mx63gq69&amp;.tsrc=rss",
+      "published": "Wed, 16 Dec 2026 13:11:22 +0000",
+      "url": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
+      "title": "A DIY Boom Ahead?",
       "publisher": "Yahoo Finance",
-      "published": "Tue, 15 Dec 2026 17:33:09 +0000",
-      "url": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-sinks.html?.tsrc=rss",
+      "published": "Tue, 15 Dec 2026 18:49:00 +0000",
+      "url": "https://finance.yahoo.com/m/3be3384e-65ec-31c8-9b0a-a9a72a080921/a-diy-boom-ahead%3F.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
