@@ -1,9 +1,51 @@
 {
-  "asof": "2026-12-18 02:00:57",
+  "asof": "2026-12-19 02:01:07",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Home Depot vs. Lowe's: Which Retail Stock Has More Upside for 2027?",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 18 Dec 2026 16:20:00 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-lowes-retail-162000259.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Can Home Depot Stock Fall 30% Again?",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 18 Dec 2026 11:15:44 +0000",
+      "url": "https://www.trefis.com/stock/hd/articles/636245/can-home-depot-stock-fall-30-again/2026-12-18?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot (HD) Names A New CEO, Is The Stock Still Cheap?",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 18 Dec 2026 02:15:59 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-names-ceo-021559665.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot vs. Target: Which Retail Giant Show the Superior Revenue Trend?",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 17 Dec 2026 21:11:56 +0000",
+      "url": "https://www.fool.com/coverage/charts/2026/12/17/home-depot-vs-target-which-retail-giant-show-the-superior-revenue-trend/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot or Johnson &amp; Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 17 Dec 2026 20:21:13 +0000",
+      "url": "https://www.tikr.com/blog/home-depot-or-johnson-johnson-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&amp;tlnk=yf-261217-f5v55rqp&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Amazon.com vs. Home Depot: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 17 Dec 2026 18:49:51 +0000",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/17/amazoncom-vs-home-depot-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
       "publisher": "Yahoo Finance",
@@ -26,45 +68,24 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Housing Turnover Slowdown Weighed on The Home Depot (HD)",
+      "title": "Citi’s top broadlines &amp; hardlines picks for 2027",
       "publisher": "Yahoo Finance",
-      "published": "Tue, 15 Dec 2026 16:33:46 +0000",
-      "url": "https://finance.yahoo.com/real-estate/articles/housing-turnover-slowdown-weighed-home-163346477.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 17:20:10 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-broadlines-hardlines-picks-172010223.html?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Can Home Depot's Digital Investments Enhance Customer Loyalty?",
+      "title": "Should You Pick Lowe's Stock Over Its Rivals?",
       "publisher": "Yahoo Finance",
-      "published": "Tue, 15 Dec 2026 15:33:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depots-digital-investments-enhance-153300234.html?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 11:11:33 +0000",
+      "url": "https://www.trefis.com/stock/low/articles/636263/should-you-pick-lowe-s-stock-over-its-rivals/2026-12-18?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Cummins vs. Home Depot: Which Dividend Stock Pays You More in 10 Years?",
+      "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
       "publisher": "Yahoo Finance",
-      "published": "Tue, 15 Dec 2026 13:58:26 +0000",
-      "url": "https://www.tikr.com/blog/cummins-vs-home-depot-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&amp;tlnk=yf-261215-8888wxp4&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Can Home Depot (HD) Win Big When the Housing Market Finally Thaws?",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 15 Dec 2026 01:21:11 +0000",
-      "url": "https://finance.yahoo.com/real-estate/articles/home-depot-hd-win-big-012111234.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot or TC Energy: The One Dividend Stock I’d Hold for the Next 10 Years",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 14 Dec 2026 20:36:00 +0000",
-      "url": "https://www.tikr.com/blog/home-depot-or-tc-energy-the-one-dividend-stock-id-hold-for-the-next-10-years?ref=yahoofinancedividend&amp;tlnk=yf-261214-c59xm8gx&amp;.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot Is Down 20% From Its High. Here's What $10,000 Invested Pays You Each Year.",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 14 Dec 2026 18:24:02 +0000",
-      "url": "https://www.fool.com/investing/2026/12/14/home-depot-is-down-20-from-its-high-heres-what-10000-invested-pays-you-each-year/?.tsrc=rss",
+      "published": "Fri, 18 Dec 2026 13:38:28 +0000",
+      "url": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -114,27 +135,6 @@
       "publisher": "Yahoo Finance",
       "published": "Tue, 15 Dec 2026 18:49:00 +0000",
       "url": "https://finance.yahoo.com/m/3be3384e-65ec-31c8-9b0a-a9a72a080921/a-diy-boom-ahead%3F.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Nonprofit BBB National Programs Board of Directors Elects Two New Board Members and Re-Elects Four Board Members",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 15 Dec 2026 16:09:00 +0000",
-      "url": "https://finance.yahoo.com/small-business/articles/nonprofit-bbb-national-programs-board-160900250.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Jim Cramer Is Getting Out of Wells Fargo Stock",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 14 Dec 2026 15:23:20 +0000",
-      "url": "https://247wallst.com/investing/2026/12/14/jim-cramer-is-getting-out-of-wells-fargo-stock/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Olenox Extends Growth Momentum as Giant Containers Secures Approximately $1.33 Million in New and Closed Business During Q4 2026",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 14 Dec 2026 13:00:00 +0000",
-      "url": "https://finance.yahoo.com/energy/articles/olenox-extends-growth-momentum-giant-130000145.html?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
