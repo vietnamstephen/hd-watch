@@ -1,9 +1,23 @@
 {
-  "asof": "2026-12-19 02:01:07",
+  "asof": "2026-12-20 02:00:40",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 19 Dec 2026 11:38:13 +0000",
+      "url": "https://www.tikr.com/blog/mortgages-are-never-going-back-to-three-percent-says-bofas-savita-subramanian-that-could-unlock-home-depot?ref=yahoofinance&amp;tlnk=yf-261219-j3j7m7j3&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Better Dividend Stock for Retirees: Qualcomm vs. Home Depot",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 18 Dec 2026 16:21:30 +0000",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-qualcomm-vs-home-depot?ref=yahoofinancedividend&amp;tlnk=yf-261218-v44p956g&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Home Depot vs. Lowe's: Which Retail Stock Has More Upside for 2027?",
       "publisher": "Yahoo Finance",
@@ -82,7 +96,7 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
+      "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers",
       "publisher": "Yahoo Finance",
       "published": "Fri, 18 Dec 2026 13:38:28 +0000",
       "url": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/?.tsrc=rss",
@@ -121,20 +135,6 @@
       "publisher": "Yahoo Finance",
       "published": "Wed, 16 Dec 2026 14:25:35 +0000",
       "url": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "XLY ETF: How Much Rides On Amazon And Tesla?",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 16 Dec 2026 13:11:22 +0000",
-      "url": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "A DIY Boom Ahead?",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 15 Dec 2026 18:49:00 +0000",
-      "url": "https://finance.yahoo.com/m/3be3384e-65ec-31c8-9b0a-a9a72a080921/a-diy-boom-ahead%3F.html?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
