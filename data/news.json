@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-20 02:00:40",
+  "asof": "2026-12-21 02:01:11",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "3 Dividend Stocks to Buy in December and Hold Forever",
+      "publisher": "Yahoo Finance",
+      "published": "Sun, 20 Dec 2026 09:26:01 +0000",
+      "url": "https://www.fool.com/investing/2026/12/20/3-dividend-stocks-to-buy-in-december-and-hold-forever/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
       "publisher": "Yahoo Finance",
@@ -128,13 +135,6 @@
       "publisher": "Yahoo Finance",
       "published": "Wed, 16 Dec 2026 16:10:52 +0000",
       "url": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 16 Dec 2026 14:25:35 +0000",
-      "url": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],

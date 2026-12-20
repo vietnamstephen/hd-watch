@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-20 02:00:35",
+  "asof": "2026-12-21 02:01:07",
   "errors": [],
   "ticker": "HD",
   "price": {
@@ -5167,7 +5167,7 @@
   "fundamentals": {
     "market_cap": 331486527488,
     "ev": 391489519616,
-    "trailing_pe": 23.069447,
+    "trailing_pe": 22.926157,
     "forward_pe": 21.20654,
     "dividend_yield": 2.82,
     "payout_ratio": 0.6451,
