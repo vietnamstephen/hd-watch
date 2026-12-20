@@ -1,123 +1,129 @@
 {
-  "asof": "2026-12-20 02:30:46",
+  "asof": "2026-12-21 02:30:45",
   "errors": [
     "yfinance 新闻失败：*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
   "items": [
     {
-      "title": "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
-      "url": "https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss",
+      "title": "Senate passes chip export control legislation, sends package to House",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 18:08:14 +0000"
+      "date": "Sun, 20 Dec 2026 16:22:20 +0000"
     },
     {
-      "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
-      "url": "https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/?.tsrc=rss",
+      "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+      "url": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 17:53:01 +0000"
+      "date": "Sun, 20 Dec 2026 17:50:01 +0000"
     },
     {
-      "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-      "url": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+      "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
+      "url": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 15:52:08 +0000"
+      "date": "Sun, 20 Dec 2026 17:20:01 +0000"
     },
     {
-      "title": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat",
-      "url": "https://www.tikr.com/blog/nvidia-can-pay-a-50-billion-fine-per-josh-brown-a-data-center-moratorium-is-the-real-threat?ref=yahoofinance&tlnk=yf-261219-w7ccfj73&.tsrc=rss",
+      "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
+      "url": "https://www.fool.com/investing/2026/12/20/stocks-buy-before-2027-power-ai-data-centers-without-waiting-on-grid/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 15:21:38 +0000"
+      "date": "Sun, 20 Dec 2026 17:03:02 +0000"
     },
     {
-      "title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-selloff-puts-palo-alto-150932159.html?.tsrc=rss",
+      "title": "What We Learned About AI in 2026",
+      "url": "https://finance.yahoo.com/video/learned-ai-2026-151026005.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 15:09:32 +0000"
+      "date": "Sun, 20 Dec 2026 15:10:26 +0000"
     },
     {
-      "title": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
-      "url": "https://www.tikr.com/blog/ai-is-driving-a-third-of-the-growth-of-the-economy-per-rick-rieder-a-capex-pause-hits-everyone?ref=yahoofinance&tlnk=yf-261219-m9cfjwf2&.tsrc=rss",
+      "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
+      "url": "https://www.fool.com/investing/2026/12/20/history-says-nvidia-s-stock-will-be-worth-over-usd10-trillion-in-2027-if-this-one-thing-happens-it-s-worth-less-than-usd3-trillion-now/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 15:07:30 +0000"
+      "date": "Sun, 20 Dec 2026 14:51:02 +0000"
     },
     {
-      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
-      "url": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments/?.tsrc=rss",
+      "title": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
+      "url": "https://www.tikr.com/blog/chip-stocks-squeeze-smacks-of-a-bear-market-rally-per-goldmans-trading-desk-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261220-6qh9qw52&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 14:52:40 +0000"
+      "date": "Sun, 20 Dec 2026 14:37:47 +0000"
     },
     {
-      "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
-      "url": "https://www.fool.com/investing/2026/12/19/nvidia-is-having-its-worst-year-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
+      "title": "Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 14:50:02 +0000"
+      "date": "Sun, 20 Dec 2026 14:20:02 +0000"
     },
     {
-      "title": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
-      "url": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261219-54gf7p2w&.tsrc=rss",
+      "title": "5 Years After Its IPO, How Is Planet Labs Living Up to the Hype in Fiscal 2027?",
+      "url": "https://www.fool.com/investing/2026/12/20/5-years-after-its-ipo-how-is-planet-labs-living-up-to-the-hype-in-fiscal-2027/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 13:36:25 +0000"
+      "date": "Sun, 20 Dec 2026 17:03:02 +0000"
     },
     {
-      "title": "The Trading Day Doesn’t End at the Closing Bell Anymore. What's That Mean for You?",
-      "url": "https://www.fool.com/investing/2026/12/19/trading-day-doesn-t-end-closing-bell-anymore-what-that-mean-for-you/?.tsrc=rss",
+      "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
+      "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 13:20:02 +0000"
+      "date": "Sun, 20 Dec 2026 16:51:04 +0000"
     },
     {
-      "title": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later)",
-      "url": "https://www.fool.com/investing/2026/12/19/3-dividend-stocks-to-buy-in-2027-and-hold-until-2032-or-later/?.tsrc=rss",
+      "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
+      "url": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 13:20:02 +0000"
+      "date": "Sun, 20 Dec 2026 16:03:01 +0000"
     },
     {
-      "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
-      "url": "https://www.fool.com/investing/2026/12/19/what-usd6500-investment-anthropic-stock-worth-over-18-months-wall-street/?.tsrc=rss",
+      "title": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
+      "url": "https://www.tikr.com/blog/trump-xi-chip-talk-likely-means-memory-chips-for-washing-machines-per-nicholas-burns-ai-grade-memory-still-needs-a-us-license?ref=yahoofinance&tlnk=yf-261220-pg2hpc3q&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 13:50:01 +0000"
+      "date": "Sun, 20 Dec 2026 15:22:07 +0000"
     },
     {
-      "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
-      "url": "https://www.fool.com/investing/2026/12/19/rivian-catching-up-to-tesla-faster-than-you-might-think/?.tsrc=rss",
+      "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 13:50:01 +0000"
+      "date": "Sun, 20 Dec 2026 15:08:29 +0000"
     },
     {
-      "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-      "url": "https://www.fool.com/investing/2026/12/19/should-buy-bitcoin-while-under-usd50-000-answer-might-shock-you/?.tsrc=rss",
+      "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+      "url": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 13:20:02 +0000"
+      "date": "Sun, 20 Dec 2026 14:52:39 +0000"
     },
     {
-      "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
-      "url": "https://www.tikr.com/blog/metas-2027-plan-is-to-train-a-model-in-the-same-class-as-todays-leaders-metas-capex-isnt-done?ref=yahoofinance&tlnk=yf-261219-r6mj7749&.tsrc=rss",
+      "title": "Corning Is Up 31% in a Year but Down 56% From Its June High. Time to Load Up?",
+      "url": "https://www.tikr.com/blog/corning-is-up-30-in-a-year-but-down-59-from-its-june-high-time-to-load-up?ref=yahoofinance&tlnk=yf-261220-m7xfch6p&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 13:06:37 +0000"
+      "date": "Sun, 20 Dec 2026 14:39:10 +0000"
     },
     {
-      "title": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
-      "url": "https://www.fool.com/investing/2026/12/19/oracle-is-down-by-50-this-year-but-now-might-be-the-best-time-to-buy/?.tsrc=rss",
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China”",
+      "url": "https://247wallst.com/investing/2026/12/20/trump-calls-tsmcs-taiwan-chips-made-in-china/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 16:00:02 +0000"
+      "date": "Sun, 20 Dec 2026 14:37:05 +0000"
     },
     {
-      "title": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
-      "url": "https://www.fool.com/investing/2026/12/19/america-s-biggest-power-grid-just-warned-of-2027-ai-blackouts-3-dividend-stocks-getting-paid-to-keep-the-lights-on/?.tsrc=rss",
+      "title": "Is Wall Street too bullish for 2027?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-too-bullish-2027-143142299.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 15:33:02 +0000"
+      "date": "Sun, 20 Dec 2026 14:31:42 +0000"
     },
     {
-      "title": "Retiring in 2027? Your Last-Minute Checklist",
-      "url": "https://www.fool.com/retirement/2026/12/19/retiring-in-2027-your-last-minute-checklist/?.tsrc=rss",
+      "title": "CoreWeave Stock Is Up 40% in 4 Days. Short Sellers Are Still Circling",
+      "url": "https://247wallst.com/investing/2026/12/20/coreweave-stock-is-up-40-in-4-days-short-sellers-are-still-circling/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 15:29:02 +0000"
+      "date": "Sun, 20 Dec 2026 14:22:37 +0000"
     },
     {
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-breather-bust-4-5-140000221.html?.tsrc=rss",
+      "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
+      "url": "https://www.fool.com/investing/2026/12/20/didn-t-get-anthropic-shares-at-usd74-3-industrial-stocks-that-get-paid-every-time-it-spends-a-dollar-on-data-centers/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Sat, 19 Dec 2026 14:00:00 +0000"
+      "date": "Sun, 20 Dec 2026 16:03:01 +0000"
+    },
+    {
+      "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
+      "url": "https://www.fool.com/investing/2026/12/20/prediction-this-1-vanguard-etf-will-outperform-the-s-and-p-500-for-the-next-decade/?.tsrc=rss",
+      "publisher": "Yahoo",
+      "date": "Sun, 20 Dec 2026 15:05:02 +0000"
     }
   ],
-  "count": 19
+  "count": 20
 }
