@@ -1,9 +1,23 @@
 {
-  "asof": "2026-12-21 02:01:11",
+  "asof": "2026-12-22 02:01:16",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Peter Schiff Predicts a Housing Collapse Bigger Than 2008. Should You Buy Home Depot or Lowe's Stock?",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 21 Dec 2026 16:47:52 +0000",
+      "url": "https://www.fool.com/investing/2026/12/21/peter-schiff-predicts-a-housing-collapse-bigger-than-2008-should-you-buy-home-depot-or-lowe-s-stock/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot Stock in 2030: The Bull, Base, and Bear Cases",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 21 Dec 2026 04:50:02 +0000",
+      "url": "https://www.fool.com/investing/2026/12/20/home-depot-stock-in-2030-the-bull-base-and-bear-cases/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "3 Dividend Stocks to Buy in December and Hold Forever",
       "publisher": "Yahoo Finance",
@@ -121,20 +135,6 @@
       "publisher": "Yahoo Finance",
       "published": "Thu, 17 Dec 2026 11:21:40 +0000",
       "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 16 Dec 2026 20:36:24 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-rotation-alert-10-reliable-203624420.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 16 Dec 2026 16:10:52 +0000",
-      "url": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
