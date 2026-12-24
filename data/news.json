@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-24 02:00:39",
+  "asof": "2026-12-25 02:00:37",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
@@ -82,17 +82,17 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "3 Dividend Stocks to Buy in December and Hold Forever",
-      "publisher": "Yahoo Finance",
-      "published": "Sun, 20 Dec 2026 09:26:01 +0000",
-      "url": "https://www.fool.com/investing/2026/12/20/3-dividend-stocks-to-buy-in-december-and-hold-forever/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
       "publisher": "Yahoo Finance",
       "published": "Tue, 22 Dec 2026 17:01:35 +0000",
       "url": "https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
+      "publisher": "Yahoo Finance",
+      "published": "Thu, 24 Dec 2026 14:25:38 +0000",
+      "url": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
