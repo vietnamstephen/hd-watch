@@ -1,111 +1,123 @@
 {
-  "asof": "2026-12-24 02:30:43",
+  "asof": "2026-12-25 02:30:31",
   "errors": [
     "yfinance 新闻失败：*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
   "items": [
     {
-      "title": "Which cheap chip stocks are winning out",
-      "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html?.tsrc=rss",
+      "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+      "url": "https://www.fool.com/investing/2026/12/24/nvidia-may-have-a-big-problem-and-no-it-has-nothing-to-do-with-the-jensen-huang-scandal-or-violating-export-controls/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 18:15:22 +0000"
+      "date": "Thu, 24 Dec 2026 18:20:02 +0000"
     },
     {
-      "title": "Why Jensen Huang's apology tour doesn't matter",
-      "url": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html?.tsrc=rss",
+      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+      "url": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:57:03 +0000"
+      "date": "Thu, 24 Dec 2026 18:11:50 +0000"
     },
     {
-      "title": "My Top Dividend Stocks to Buy for 2027",
-      "url": "https://www.fool.com/investing/2026/12/23/my-top-dividend-stocks-to-buy-for-2027/?.tsrc=rss",
+      "title": "Better Neocloud Stock for 2027: Nebius vs. CoreWeave",
+      "url": "https://www.fool.com/investing/2026/12/24/better-neocloud-stock-for-2027-nebius-vs-coreweave/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 18:25:01 +0000"
+      "date": "Thu, 24 Dec 2026 18:10:01 +0000"
     },
     {
-      "title": "If the Stock Market Crashes in 2027, This Is the No. 1 Move Warren Buffett Said Every Investor Should Make",
-      "url": "https://www.fool.com/investing/2026/12/23/if-the-stock-market-crashes-in-2027-this-is-the-no-1-move-warren-buffett-said-every-investor-should-make/?.tsrc=rss",
+      "title": "Organigram Gets the Green Light to Buy Aurora Cannabis",
+      "url": "https://app.moby.co/home/news/news-organigram-gets-the-green-light-to-buy-aurora-cannabis?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 18:20:02 +0000"
+      "date": "Thu, 24 Dec 2026 18:02:15 +0000"
     },
     {
-      "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027?",
-      "url": "https://247wallst.com/investing/2026/12/23/nvidia-fell-4-6-and-amd-dropped-5-8-should-investors-buy-the-ai-chip-sell-off-heading-into-2027/?.tsrc=rss",
+      "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?",
+      "url": "https://www.fool.com/investing/2026/12/24/nvidia-stock-soared-33-in-january-2023-did-the-rally-last-all-year/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 18:00:54 +0000"
+      "date": "Thu, 24 Dec 2026 17:45:02 +0000"
     },
     {
-      "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process",
-      "url": "https://nypost.com/2026/12/23/business/pwc-boss-downed-whiskey-with-jensen-huang-appeared-to-slur-speech-at-fireside-chat-report/?.tsrc=rss",
+      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:54:10 +0000"
+      "date": "Thu, 24 Dec 2026 17:40:05 +0000"
     },
     {
-      "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates ‘Compelling Opportunity’",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-sees-price-target-cut-but-analyst-says-recent-valuation-compression-creates-compelling-opportunity/cNdKMznRaeU?.tsrc=rss",
+      "title": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-climbs-chipmaker-scores-173751927.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:52:17 +0000"
+      "date": "Thu, 24 Dec 2026 17:37:51 +0000"
     },
     {
-      "title": "Arista Networks Soars 19% in a Week on Jabil’s AI Outlook and Nvidia’s Rebound. Take Profits, or Buy More?",
-      "url": "https://www.tikr.com/blog/arista-networks-soars-19-in-a-week-on-jabils-ai-outlook-and-nvidias-rebound-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-6hr7m933&.tsrc=rss",
+      "title": "How 2026 Became the Year of AI Discomfort",
+      "url": "https://finance.yahoo.com/video/2026-became-ai-discomfort-170100629.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:50:24 +0000"
+      "date": "Thu, 24 Dec 2026 17:01:00 +0000"
     },
     {
-      "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html?.tsrc=rss",
+      "title": "Cloud firm Megaspeed accused of smuggling Nvidia chips faces two charges in Singapore",
+      "url": "https://nypost.com/2026/12/24/tech/cloud-firm-megaspeed-faces-two-charges-in-singapore/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:40:21 +0000"
+      "date": "Thu, 24 Dec 2026 16:57:58 +0000"
     },
     {
-      "title": "Jensen Huang Drank Whiskey Onstage With US Boss of Nvidia’s Auditor Weeks Before Scandal: FT",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64412142/jensen-huang-pwc-whiskey?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:31:06 +0000"
+      "date": "Thu, 24 Dec 2026 16:54:12 +0000"
     },
     {
-      "title": "Realty Income Is Making a Big Change in 2027. Here's What It Could Mean for Your Passive Income.",
-      "url": "https://www.fool.com/investing/2026/12/23/realty-income-is-making-a-big-change-in-2027-here-s-what-it-could-mean-for-your-passive-income/?.tsrc=rss",
+      "title": "SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year",
+      "url": "https://247wallst.com/investing/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:53:01 +0000"
+      "date": "Thu, 24 Dec 2026 16:42:30 +0000"
     },
     {
-      "title": "A $500 Investment in Micron Could Be Worth This Much by the End of 2027",
-      "url": "https://www.fool.com/investing/2026/12/23/a-usd500-investment-in-micron-could-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "title": "Is Now the Time to Buy MercadoLibre Stock?",
+      "url": "https://www.fool.com/investing/2026/12/24/is-now-the-time-to-buy-mercadolibre-stock/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:53:01 +0000"
+      "date": "Thu, 24 Dec 2026 17:46:02 +0000"
     },
     {
-      "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
-      "url": "https://247wallst.com/investing/2026/12/23/amd-ceo-lisa-su-sold-16-million-of-stock-last-week-shares-have-climbed-14-in-a-week-and-are-up-121-this-year/?.tsrc=rss",
+      "title": "Marvell's $6.1 Billion Data Center Business Fuels AI Growth",
+      "url": "https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:50:12 +0000"
+      "date": "Thu, 24 Dec 2026 17:37:27 +0000"
     },
     {
-      "title": "Why SpaceX Shares Popped Higher Today",
-      "url": "https://www.fool.com/investing/2026/12/23/why-spacex-shares-popped-higher-today/?.tsrc=rss",
+      "title": "Hold IonQ at $31: Niccolo de Masi’s $2B Raise Sets the Bar — Wait for $28, Stop Under $24",
+      "url": "https://247wallst.com/investing/2026/12/24/hold-ionq-at-31-niccolo-de-masis-2b-raise-sets-the-bar-wait-for-28-stop-under-24/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:36:07 +0000"
+      "date": "Thu, 24 Dec 2026 17:31:04 +0000"
     },
     {
-      "title": "3 Consumer Growth Stocks That Could Double by 2031",
-      "url": "https://www.fool.com/investing/2026/12/23/3-consumer-growth-stocks-that-could-double-by-2031/?.tsrc=rss",
+      "title": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry?",
+      "url": "https://www.fool.com/investing/2026/12/24/a-bitcoin-pioneer-just-made-a-5-word-prediction-about-satoshi-nakamoto-s-estimated-usd50-billion-fortune-should-investors-worry/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 18:25:01 +0000"
+      "date": "Thu, 24 Dec 2026 16:42:02 +0000"
     },
     {
-      "title": "Why Did Marvell Stock Fall On Tuesday?",
-      "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23?.tsrc=rss",
+      "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+      "url": "https://www.fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 18:10:04 +0000"
+      "date": "Thu, 24 Dec 2026 17:56:02 +0000"
     },
     {
-      "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
-      "url": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/?.tsrc=rss",
+      "title": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 23 Dec 2026 17:51:01 +0000"
+      "date": "Thu, 24 Dec 2026 17:38:47 +0000"
+    },
+    {
+      "title": "Super Micro Rises 1%, Dell Up 2% as U.S. and China Extend Trade Truce Six Months",
+      "url": "https://www.tikr.com/blog/super-micro-rises-1-dell-up-2-as-u-s-and-china-extend-trade-truce-six-months?ref=yahoofinance&tlnk=yf-261224-v8r64qr7&.tsrc=rss",
+      "publisher": "Yahoo",
+      "date": "Thu, 24 Dec 2026 16:50:31 +0000"
+    },
+    {
+      "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+      "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
+      "publisher": "Yahoo",
+      "date": "Thu, 24 Dec 2026 18:29:18 +0000"
     }
   ],
-  "count": 17
+  "count": 19
 }
