@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-25 02:30:29",
+  "asof": "2026-12-26 02:30:57",
   "ticker": "NVDA",
   "benchmark": "^IXIC",
   "errors": [],
@@ -1042,7 +1042,7 @@
     "currentPrice": 141.83,
     "trailingPE": 15.234157,
     "forwardPE": 8.523114,
-    "dividendYield": 0.73,
+    "dividendYield": 0.71,
     "fiftyTwoWeekHigh": 243.37,
     "fiftyTwoWeekLow": 118.25,
     "targetMeanPrice": 233.3939,
@@ -1056,8 +1056,8 @@
     "earningsGrowth": 1.077,
     "recommendationKey": "buy",
     "numberOfAnalystOpinions": 59,
-    "fiftyDayAverage": 168.7996,
-    "twoHundredDayAverage": 198.28955,
+    "fiftyDayAverage": 167.2102,
+    "twoHundredDayAverage": 198.06854,
     "sharesOutstanding": 24000000000
   },
   "bench": {
