@@ -1,9 +1,30 @@
 {
-  "asof": "2026-12-25 02:00:37",
+  "asof": "2026-12-26 02:01:09",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 25 Dec 2026 16:30:05 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-says-1-trillion-163005255.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 25 Dec 2026 13:28:02 +0000",
+      "url": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Opinion: Mortgage Rates Will “Stay Above 7% in 2027.” Home Depot’s Housing Rebound Will Have to Wait",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 25 Dec 2026 12:19:06 +0000",
+      "url": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&amp;tlnk=yf-261225-4x8qx5vv&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
       "publisher": "Yahoo Finance",
@@ -58,27 +79,6 @@
       "publisher": "Yahoo Finance",
       "published": "Tue, 22 Dec 2026 08:13:02 +0000",
       "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-identifies-key-opportunities-risks-081302369.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot's Roofing Business Faces Pressure: Can SRS Rebound?",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 21 Dec 2026 16:58:00 +0000",
-      "url": "https://finance.yahoo.com/real-estate/articles/home-depots-roofing-business-faces-165800557.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Peter Schiff Predicts a Housing Collapse Bigger Than 2008. Should You Buy Home Depot or Lowe's Stock?",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 21 Dec 2026 16:47:52 +0000",
-      "url": "https://www.fool.com/investing/2026/12/21/peter-schiff-predicts-a-housing-collapse-bigger-than-2008-should-you-buy-home-depot-or-lowe-s-stock/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot Stock in 2030: The Bull, Base, and Bear Cases",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 21 Dec 2026 04:50:02 +0000",
-      "url": "https://www.fool.com/investing/2026/12/20/home-depot-stock-in-2030-the-bull-base-and-bear-cases/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
