@@ -1,9 +1,30 @@
 {
-  "asof": "2026-12-26 02:01:09",
+  "asof": "2026-12-27 02:00:31",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 26 Dec 2026 17:20:02 +0000",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/26/home-depot-vs-uber-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot or Kimberly-Clark: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 26 Dec 2026 14:07:21 +0000",
+      "url": "https://www.tikr.com/blog/home-depot-or-kimberly-clark-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&amp;tlnk=yf-261226-6vq4gcfw&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot (HD) Stock Looks Fully Valued Following Its 8% Five Year Slide",
+      "publisher": "Yahoo Finance",
+      "published": "Fri, 25 Dec 2026 19:07:59 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-stock-looks-190759794.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Return",
       "publisher": "Yahoo Finance",
@@ -68,20 +89,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Loyalty And AI Focus Might Change The Case For Investing In Home Depot Stock",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 10:07:51 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/loyalty-ai-focus-might-change-100751458.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Jefferies identifies key opportunities and risks for hardlines retailers in 2027",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 08:13:02 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-identifies-key-opportunities-risks-081302369.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
       "publisher": "Yahoo Finance",
       "published": "Tue, 22 Dec 2026 17:01:35 +0000",
@@ -115,21 +122,7 @@
       "published": "Tue, 22 Dec 2026 12:53:59 +0000",
       "url": "https://www.trefis.com/stock/nvda/articles/637441/nvidia-stock-bargain-or-governance-trap/2026-12-22?.tsrc=rss",
       "src": "yahoo-rss"
-    },
-    {
-      "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 21 Dec 2026 19:58:42 +0000",
-      "url": "https://www.kiplinger.com/investing/best-blue-chip-dividend-stocks-to-buy?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "How Much You Need Invested to Collect $1,000 a Month From These Dividend Stocks",
-      "publisher": "Yahoo Finance",
-      "published": "Mon, 21 Dec 2026 18:00:48 +0000",
-      "url": "https://247wallst.com/investing/2026/12/21/how-much-you-need-invested-to-collect-1000-a-month-from-these-dividend-stocks/?.tsrc=rss",
-      "src": "yahoo-rss"
     }
   ],
-  "count": 18
+  "count": 17
 }
