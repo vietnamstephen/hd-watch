@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-28 02:00:53",
+  "asof": "2026-12-29 02:00:45",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "ONEOK or Home Depot: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 10:10:52 +0000",
+      "url": "https://www.tikr.com/blog/oneok-or-home-depot-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&amp;tlnk=yf-261228-8p3xgp98&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Dorian LPG or Home Depot: Only One Gets My Dividend Dollars for the Next 10 Years",
       "publisher": "Yahoo Finance",
@@ -86,13 +93,6 @@
       "publisher": "Yahoo Finance",
       "published": "Tue, 22 Dec 2026 14:39:00 +0000",
       "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-floor-decor-143900687.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Retirees Can Lock In 2.8% Above Inflation With TIPS. Here’s How That Compares With Dividend Growers Like Home Depot",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 13:47:03 +0000",
-      "url": "https://247wallst.com/investing/2026/12/22/retirees-can-lock-in-2-8-above-inflation-with-tips-heres-how-that-compares-with-dividend-growers-like-home-depot/?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
