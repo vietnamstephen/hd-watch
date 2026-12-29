@@ -1,9 +1,30 @@
 {
-  "asof": "2026-12-29 02:00:45",
+  "asof": "2026-12-30 02:00:26",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Home Depot's Repair &amp; Maintenance Sales Rise: Is It Sustainable?",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 29 Dec 2026 12:59:00 +0000",
+      "url": "https://finance.yahoo.com/real-estate/articles/home-depots-repair-maintenance-sales-125900286.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Opinion: Home Prices Stay “Very Range Bound,” Rising Just 1% to 2.5%. Home Depot Can’t Count on Richer Homeowners",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 29 Dec 2026 10:17:15 +0000",
+      "url": "https://www.tikr.com/blog/opinion-home-prices-stay-very-range-bound-rising-just-1-to-2-5-home-depot-cant-count-on-richer-homeowners?ref=yahoofinance&amp;tlnk=yf-261229-xf59jm3x&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+      "publisher": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 21:55:07 +0000",
+      "url": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "ONEOK or Home Depot: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
       "publisher": "Yahoo Finance",
@@ -82,24 +103,10 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Here’s What $100,000 in Home Depot Pays Retirees Every Year, Even as the Stock Goes Nowhere",
+      "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
       "publisher": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 14:47:30 +0000",
-      "url": "https://247wallst.com/investing/2026/12/22/heres-what-100000-in-home-depot-pays-retirees-every-year-even-as-the-stock-goes-nowhere/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Home Depot vs. Floor &amp; Decor: Which Stock Has More Growth Potential?",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 14:39:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-floor-decor-143900687.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 17:01:35 +0000",
-      "url": "https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go/?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 13:10:16 +0000",
+      "url": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -117,12 +124,12 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "The Dogs of the Dow Buys the Dow’s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
+      "title": "Chasing the Dogs of the Dow in 2027? You Could Be Barking Up the Wrong Tree",
       "publisher": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 14:05:10 +0000",
-      "url": "https://247wallst.com/personal-finance/2026/12/22/the-dogs-of-the-dow-buys-the-dows-10-highest-yielders-once-a-year-and-ignores-everything-else-would-that-pay-a-retiree-enough-on-300000/?.tsrc=rss",
+      "published": "Mon, 28 Dec 2026 15:30:00 +0000",
+      "url": "https://www.marketbeat.com/articles/chasing-the-dogs-of-the-dow-in-2027-you-could-be-barking-up-the-wrong-tree/?utm_source=yahoofinance&amp;utm_medium=yahoofinance&amp;.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
-  "count": 17
+  "count": 18
 }
