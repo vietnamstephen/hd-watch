@@ -1,9 +1,44 @@
 {
-  "asof": "2026-12-30 02:00:26",
+  "asof": "2026-12-31 02:00:45",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Home Depot (HD) Detracted in Q3 Amid Frozen Housing Market Conditions",
+      "publisher": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 16:22:32 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-detracted-q3-162232107.html?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "The Home Depot Has Fallen 4% This Year: TD Cowen Says 27% Gains to Come in 2027",
+      "publisher": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 12:31:23 +0000",
+      "url": "https://247wallst.com/investing/2026/12/30/the-home-depot-has-fallen-4-this-year-td-cowen-says-27-gains-to-come-in-2027/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot Stock Needs Sales, Not A Housing Rebound",
+      "publisher": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 12:10:14 +0000",
+      "url": "https://www.trefis.com/stock/hd/articles/640301/home-depot-stock-needs-sales-not-a-housing-rebound/2026-12-30?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Better Dividend Stock for Retirees: Altria vs. Home Depot",
+      "publisher": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 11:07:49 +0000",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-altria-vs-home-depot?ref=yahoofinancedividend&amp;tlnk=yf-261230-fxqvjv4g&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "Home Depot Pays a Bigger Dividend but Lowe’s Is Growing Its Payout More Than Twice as Fast",
+      "publisher": "Yahoo Finance",
+      "published": "Tue, 29 Dec 2026 19:17:40 +0000",
+      "url": "https://247wallst.com/investing/2026/12/29/home-depot-pays-a-bigger-dividend-but-lowes-is-growing-its-payout-more-than-twice-as-fast/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Home Depot's Repair &amp; Maintenance Sales Rise: Is It Sustainable?",
       "publisher": "Yahoo Finance",
@@ -68,38 +103,24 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
+      "title": "Buy, Sell Or Hold Lowe's Stock At $220?",
       "publisher": "Yahoo Finance",
-      "published": "Fri, 25 Dec 2026 13:28:02 +0000",
-      "url": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/?.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 13:35:35 +0000",
+      "url": "https://www.trefis.com/stock/low/articles/639888/buy-sell-or-hold-lowe-s-stock-at-220/2026-12-30?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Opinion: Mortgage Rates Will “Stay Above 7% in 2027.” Home Depot’s Housing Rebound Will Have to Wait",
+      "title": "$1 Million In Consumer Fund XLY Fell To $410,000 By 2009. It Healed Before The S&amp;P 500",
       "publisher": "Yahoo Finance",
-      "published": "Fri, 25 Dec 2026 12:19:06 +0000",
-      "url": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&amp;tlnk=yf-261225-4x8qx5vv&amp;.tsrc=rss",
+      "published": "Wed, 30 Dec 2026 12:05:12 +0000",
+      "url": "https://www.trefis.com/stock/xly/articles/640042/1-million-in-consumer-fund-xly-fell-to-410-000-by-2009-it-healed-before-the-s-p-500/2026-12-30?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
-      "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
+      "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
       "publisher": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 13:00:06 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Why Did Home Depot Go Quiet On This Issue?",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 12:30:43 +0000",
-      "url": "https://www.trefis.com/stock/hd/articles/637983/why-did-home-depot-go-quiet-on-this-issue/2026-12-23?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "The Home Depot Opportunity Wall Street May Be Overlooking",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 12:17:59 +0000",
-      "url": "https://247wallst.com/investing/2026/12/23/the-home-depot-opportunity-wall-street-may-be-overlooking/?.tsrc=rss",
+      "published": "Tue, 29 Dec 2026 17:36:11 +0000",
+      "url": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in?.tsrc=rss",
       "src": "yahoo-rss"
     },
     {
@@ -110,20 +131,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks",
-      "publisher": "Yahoo Finance",
-      "published": "Thu, 24 Dec 2026 14:25:38 +0000",
-      "url": "https://247wallst.com/investing/2026/12/24/dow-jones-today-china-trade-truce-lifts-tech-but-chip-bill-could-sink-stocks/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
-      "publisher": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 16:52:47 +0000",
-      "url": "https://247wallst.com/investing/2026/12/23/this-dividend-king-lagged-the-market-in-2026-heres-why-2027-could-be-different/?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "Chasing the Dogs of the Dow in 2027? You Could Be Barking Up the Wrong Tree",
       "publisher": "Yahoo Finance",
       "published": "Mon, 28 Dec 2026 15:30:00 +0000",
@@ -131,5 +138,5 @@
       "src": "yahoo-rss"
     }
   ],
-  "count": 18
+  "count": 19
 }
