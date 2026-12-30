@@ -1,111 +1,117 @@
 {
-  "asof": "2026-12-30 02:30:56",
+  "asof": "2026-12-31 02:31:07",
   "errors": [
     "yfinance 新闻失败：*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
   "items": [
     {
-      "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-      "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html?.tsrc=rss",
+      "title": "Nvidia’s AI dominance will be tested as Jensen Huang battles mounting political troubles",
+      "url": "https://nypost.com/2026/12/30/business/nvidias-ai-dominance-will-be-tested-as-jensen-huang-battles-mounting-political-troubles/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:58:55 +0000"
+      "date": "Wed, 30 Dec 2026 18:11:30 +0000"
     },
     {
-      "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030?",
-      "url": "https://247wallst.com/investing/2026/12/29/10000-in-nvidia-stock-vs-10000-in-broadcom-which-could-be-worth-more-by-2030/?.tsrc=rss",
+      "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
+      "url": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 18:03:44 +0000"
+      "date": "Wed, 30 Dec 2026 17:52:32 +0000"
     },
     {
-      "title": "Moderna Is Having the Best Year of Any S&P 500 Stock This Century",
-      "url": "https://app.moby.co/home/news/news-moderna-is-having-the-best-year-of-any-sp-500-stock-this-century?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace",
+      "url": "https://www.tikr.com/blog/opinion-the-chip-slice-of-sp-earnings-is-overstated-as-ai-data-centers-get-pushed-out-nvidia-holders-should-brace?ref=yahoofinance&tlnk=yf-261230-mvxr7v4r&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:51:14 +0000"
+      "date": "Wed, 30 Dec 2026 17:51:00 +0000"
     },
     {
-      "title": "Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget",
-      "url": "https://www.tikr.com/blog/opinion-expect-a-trillion-and-a-half-of-capex-spending-next-year-nvidias-bears-are-fighting-the-budget?ref=yahoofinance&tlnk=yf-261229-8c56pqx9&.tsrc=rss",
+      "title": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-oracle-chip-financing-deal-171117014.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:36:52 +0000"
+      "date": "Wed, 30 Dec 2026 17:11:17 +0000"
     },
     {
-      "title": "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140",
-      "url": "https://247wallst.com/investing/2026/12/29/trump-let-the-chip-export-bill-move-forward-why-im-still-buying-nvidia-around-140/?.tsrc=rss",
+      "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
+      "url": "https://247wallst.com/investing/2026/12/30/nvidia-micron-or-broadcom-where-would-1000-go-the-furthest/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:36:13 +0000"
+      "date": "Wed, 30 Dec 2026 17:03:10 +0000"
     },
     {
-      "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
-      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-says-ai-bubble-173201946.html?.tsrc=rss",
+      "title": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic",
+      "url": "https://www.tikr.com/blog/companies-have-shifted-to-token-minimization-on-ai-bills-per-dan-niles-thats-bad-news-for-nvidia-and-anthropic?ref=yahoofinance&tlnk=yf-261230-qq4368q4&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:32:01 +0000"
+      "date": "Wed, 30 Dec 2026 16:52:30 +0000"
     },
     {
-      "title": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027",
-      "url": "https://www.fool.com/investing/2026/12/29/nvidia-bull-vs-bear-what-has-to-go-right-or-wrong-for-the-stock-in-2027/?.tsrc=rss",
+      "title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:27:01 +0000"
+      "date": "Wed, 30 Dec 2026 16:51:11 +0000"
     },
     {
-      "title": "‘Everyone Has a Tax Loss,’ Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here’s What It Means for a 65-Year-Old With $200,000 in NVDA",
-      "url": "https://247wallst.com/investing/2026/12/29/everyone-has-a-tax-loss-says-jim-cramer-of-nvidia-the-stock-has-tumbled-24-this-year-heres-what-it-means-for-a-65-year-old-with-200000-in-nvda/?.tsrc=rss",
+      "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
+      "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:02:29 +0000"
+      "date": "Wed, 30 Dec 2026 16:35:01 +0000"
     },
     {
-      "title": "Here’s What Solidifies NVIDIA’s (NVDA) Position in AI Workloads",
-      "url": "https://finance.yahoo.com/technology/ai/articles/solidifies-nvidia-nvda-position-ai-164255552.html?.tsrc=rss",
+      "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 16:42:55 +0000"
+      "date": "Wed, 30 Dec 2026 18:11:53 +0000"
     },
     {
-      "title": "Nvidia Will Move to Recurring Revenue “Just Like Apple Did,” per Brad Gerstner. Its Balance Sheet Pays for the Shift",
-      "url": "https://www.tikr.com/blog/nvidia-will-move-to-recurring-revenue-just-like-apple-did-per-brad-gerstner-its-balance-sheet-pays-for-the-shift?ref=yahoofinance&tlnk=yf-261229-9x97r6r5&.tsrc=rss",
+      "title": "Did The Market Get Marvell Stock Right?",
+      "url": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 16:36:35 +0000"
+      "date": "Wed, 30 Dec 2026 18:10:04 +0000"
     },
     {
-      "title": "Without Open Source, AI Labs Would Have Almost “Infinite Pricing Power,” Says Hugging Face’s CEO. Regulators Will Read That Closely",
-      "url": "https://www.tikr.com/blog/without-open-source-ai-labs-would-have-almost-infinite-pricing-power-says-hugging-faces-ceo-regulators-will-read-that-closely?ref=yahoofinance&tlnk=yf-261229-hg2xgrx4&.tsrc=rss",
+      "title": "Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position",
+      "url": "https://247wallst.com/investing/2026/12/30/hold-intel-at-57-even-warren-buffett-would-demand-one-specific-cash-flow-signal-before-turning-this-turnaround-into-a-core-position/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 16:35:23 +0000"
+      "date": "Wed, 30 Dec 2026 17:55:02 +0000"
     },
     {
-      "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
-      "url": "https://247wallst.com/investing/2026/12/29/cathie-wood-and-jim-cramer-are-both-buying-anthropic-the-stock-has-soared-69-in-a-month-should-you-follow-them-in/?.tsrc=rss",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:52:53 +0000"
+      "date": "Wed, 30 Dec 2026 17:46:32 +0000"
     },
     {
-      "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-      "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/?.tsrc=rss",
+      "title": "Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?",
+      "url": "https://www.fool.com/investing/2026/12/30/cisco-systems-just-hit-a-new-all-time-high-is-the-stock-a-buy-for-2027/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:50:02 +0000"
+      "date": "Wed, 30 Dec 2026 17:24:02 +0000"
     },
     {
-      "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
-      "url": "https://247wallst.com/investing/2026/12/29/broadcom-ceo-hock-tan-sold-17-million-of-stock-last-week-the-shares-have-surged-29-in-a-month-should-investors-worry/?.tsrc=rss",
+      "title": "SpaceX Is Down 32% From Its June High. What Will It Take to Get Back to $220?",
+      "url": "https://www.tikr.com/blog/spacex-is-down-32-from-its-june-high-what-will-it-take-to-get-back-to-220?ref=yahoofinance&tlnk=yf-261230-j7c3x25w&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:02:31 +0000"
+      "date": "Wed, 30 Dec 2026 17:09:52 +0000"
     },
     {
-      "title": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027.",
-      "url": "https://www.fool.com/investing/2026/12/29/prediction-sandisk-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
+      "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
+      "url": "https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 16:50:02 +0000"
+      "date": "Wed, 30 Dec 2026 18:16:00 +0000"
     },
     {
-      "title": "Quantum Computing Stocks Are Rising After a Brutal 2026. Is the Sell-Off Finally Over?",
-      "url": "https://www.fool.com/investing/2026/12/29/quantum-computing-stocks-are-rising-after-a-brutal-2026-is-the-sell-off-finally-over/?.tsrc=rss",
+      "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 18:09:07 +0000"
+      "date": "Wed, 30 Dec 2026 18:15:51 +0000"
     },
     {
-      "title": "Why Intel could be 'the most important American company' if China moves on Taiwan",
-      "url": "https://finance.yahoo.com/video/why-intel-could-be-the-most-important-american-company-if-china-moves-on-taiwan-175846701.html?.tsrc=rss",
+      "title": "How to Build a $100-a-Month Dividend Portfolio in 2027 With 3 Stocks That Pay Quarterly",
+      "url": "https://www.fool.com/investing/2026/12/30/how-to-build-a-usd100-a-month-dividend-portfolio-in-2027-with-3-stocks-that-pay-quarterly/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Tue, 29 Dec 2026 17:58:46 +0000"
+      "date": "Wed, 30 Dec 2026 17:20:02 +0000"
+    },
+    {
+      "title": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
+      "url": "https://247wallst.com/investing/2026/12/30/nebius-is-worth-27-billion-and-wants-to-spend-up-to-45-billion-next-year-buy-or-sell/?.tsrc=rss",
+      "publisher": "Yahoo",
+      "date": "Wed, 30 Dec 2026 16:42:36 +0000"
     }
   ],
-  "count": 17
+  "count": 18
 }
