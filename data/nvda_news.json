@@ -1,117 +1,129 @@
 {
-  "asof": "2026-12-31 02:31:07",
+  "asof": "2027-01-01 02:30:38",
   "errors": [
     "yfinance 新闻失败：*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   ],
   "items": [
     {
-      "title": "Nvidia’s AI dominance will be tested as Jensen Huang battles mounting political troubles",
-      "url": "https://nypost.com/2026/12/30/business/nvidias-ai-dominance-will-be-tested-as-jensen-huang-battles-mounting-political-troubles/?.tsrc=rss",
+      "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 18:11:30 +0000"
+      "date": "Thu, 31 Dec 2026 18:07:16 +0000"
     },
     {
-      "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
-      "url": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/?.tsrc=rss",
+      "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:52:32 +0000"
+      "date": "Thu, 31 Dec 2026 17:32:07 +0000"
     },
     {
-      "title": "Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace",
-      "url": "https://www.tikr.com/blog/opinion-the-chip-slice-of-sp-earnings-is-overstated-as-ai-data-centers-get-pushed-out-nvidia-holders-should-brace?ref=yahoofinance&tlnk=yf-261230-mvxr7v4r&.tsrc=rss",
+      "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
+      "url": "https://www.fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:51:00 +0000"
+      "date": "Thu, 31 Dec 2026 17:30:02 +0000"
     },
     {
-      "title": "Broadcom-Oracle Chip Financing Deal May Add Pressure on Nvidia, Wedbush Says",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-oracle-chip-financing-deal-171117014.html?.tsrc=rss",
+      "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
+      "url": "https://www.fool.com/investing/2026/12/31/2-things-nvidia-has-to-do-in-2027-to-hit-wall-street-s-usd217-price-target/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:11:17 +0000"
+      "date": "Thu, 31 Dec 2026 17:05:01 +0000"
     },
     {
-      "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
-      "url": "https://247wallst.com/investing/2026/12/30/nvidia-micron-or-broadcom-where-would-1000-go-the-furthest/?.tsrc=rss",
+      "title": "The 4 Best Dividend Stocks to Buy for 2027 With Yields Above 5%",
+      "url": "https://www.fool.com/investing/2026/12/31/the-4-best-dividend-stocks-to-buy-for-2027-with-yields-above-5/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:03:10 +0000"
+      "date": "Thu, 31 Dec 2026 16:42:01 +0000"
     },
     {
-      "title": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic",
-      "url": "https://www.tikr.com/blog/companies-have-shifted-to-token-minimization-on-ai-bills-per-dan-niles-thats-bad-news-for-nvidia-and-anthropic?ref=yahoofinance&tlnk=yf-261230-qq4368q4&.tsrc=rss",
+      "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
+      "url": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 16:52:30 +0000"
+      "date": "Thu, 31 Dec 2026 16:37:42 +0000"
     },
     {
-      "title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
-      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html?.tsrc=rss",
+      "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands",
+      "url": "https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 16:51:11 +0000"
+      "date": "Thu, 31 Dec 2026 16:30:52 +0000"
     },
     {
-      "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
-      "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
+      "title": "My Top 3 Under-the-Radar AI Stocks for 2027",
+      "url": "https://www.fool.com/investing/2026/12/31/my-top-3-under-the-radar-ai-stocks-for-2027/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 16:35:01 +0000"
+      "date": "Thu, 31 Dec 2026 16:21:02 +0000"
     },
     {
-      "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
-      "url": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
+      "title": "CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-looks-bargain-180748477.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 18:11:53 +0000"
+      "date": "Thu, 31 Dec 2026 18:07:48 +0000"
     },
     {
-      "title": "Did The Market Get Marvell Stock Right?",
-      "url": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30?.tsrc=rss",
+      "title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
+      "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-just-did-something-unprecedented-at-the-end-of-2026-and-history-says-its-clear-what-comes-next-for-stocks-in-2027/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 18:10:04 +0000"
+      "date": "Thu, 31 Dec 2026 17:55:02 +0000"
     },
     {
-      "title": "Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position",
-      "url": "https://247wallst.com/investing/2026/12/30/hold-intel-at-57-even-warren-buffett-would-demand-one-specific-cash-flow-signal-before-turning-this-turnaround-into-a-core-position/?.tsrc=rss",
+      "title": "Ford's Biggest Headache Could Become a Little Less Painful",
+      "url": "https://www.fool.com/investing/2026/12/31/fords-biggest-headache-could-become-a-little-less-painful/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:55:02 +0000"
+      "date": "Thu, 31 Dec 2026 17:05:01 +0000"
     },
     {
-      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok?.tsrc=rss",
+      "title": "‘Big Short’ Investor Steve Eisman Warned CoreWeave Could Go Bankrupt. Today the Stock Is Sliding 4%, Deepening Its 28% Loss for 2026",
+      "url": "https://247wallst.com/investing/2026/12/31/big-short-investor-steve-eisman-warned-coreweave-could-go-bankrupt-today-the-stock-is-sliding-4-deepening-its-28-loss-for-2026/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:46:32 +0000"
+      "date": "Thu, 31 Dec 2026 16:51:54 +0000"
     },
     {
-      "title": "Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?",
-      "url": "https://www.fool.com/investing/2026/12/30/cisco-systems-just-hit-a-new-all-time-high-is-the-stock-a-buy-for-2027/?.tsrc=rss",
+      "title": "Ken Fisher and 12 Other Big Funds Bought Quanta Services Last Quarter, While 5 Sold. Who’s Right?",
+      "url": "https://www.tikr.com/blog/ken-fisher-and-12-other-big-funds-bought-quanta-services-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-mwc2c3x4&.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:24:02 +0000"
+      "date": "Thu, 31 Dec 2026 16:21:40 +0000"
     },
     {
-      "title": "SpaceX Is Down 32% From Its June High. What Will It Take to Get Back to $220?",
-      "url": "https://www.tikr.com/blog/spacex-is-down-32-from-its-june-high-what-will-it-take-to-get-back-to-220?ref=yahoofinance&tlnk=yf-261230-j7c3x25w&.tsrc=rss",
+      "title": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
+      "url": "https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:09:52 +0000"
+      "date": "Thu, 31 Dec 2026 16:21:02 +0000"
     },
     {
-      "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
-      "url": "https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/?.tsrc=rss",
+      "title": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 18:16:00 +0000"
+      "date": "Thu, 31 Dec 2026 18:11:04 +0000"
     },
     {
-      "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html?.tsrc=rss",
+      "title": "Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 18:15:51 +0000"
+      "date": "Thu, 31 Dec 2026 18:02:20 +0000"
     },
     {
-      "title": "How to Build a $100-a-Month Dividend Portfolio in 2027 With 3 Stocks That Pay Quarterly",
-      "url": "https://www.fool.com/investing/2026/12/30/how-to-build-a-usd100-a-month-dividend-portfolio-in-2027-with-3-stocks-that-pay-quarterly/?.tsrc=rss",
+      "title": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 17:20:02 +0000"
+      "date": "Thu, 31 Dec 2026 17:58:37 +0000"
     },
     {
-      "title": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
-      "url": "https://247wallst.com/investing/2026/12/30/nebius-is-worth-27-billion-and-wants-to-spend-up-to-45-billion-next-year-buy-or-sell/?.tsrc=rss",
+      "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+      "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
       "publisher": "Yahoo",
-      "date": "Wed, 30 Dec 2026 16:42:36 +0000"
+      "date": "Thu, 31 Dec 2026 17:55:08 +0000"
+    },
+    {
+      "title": "Cathie Wood’s ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
+      "url": "https://247wallst.com/investing/2026/12/31/cathie-woods-ark-owns-about-1-6-million-anthropic-shares-today-the-stock-is-falling-7-cutting-into-its-34-one-month-rally/?.tsrc=rss",
+      "publisher": "Yahoo",
+      "date": "Thu, 31 Dec 2026 17:54:08 +0000"
+    },
+    {
+      "title": "Apple Near Its High: Too Late To Buy?",
+      "url": "https://www.trefis.com/stock/aapl/articles/640891/apple-stock-is-near-its-high-too-late-to-buy/2026-12-31?.tsrc=rss",
+      "publisher": "Yahoo",
+      "date": "Thu, 31 Dec 2026 16:30:04 +0000"
     }
   ],
-  "count": 18
+  "count": 20
 }
