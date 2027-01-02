@@ -1,9 +1,23 @@
 {
-  "asof": "2027-01-02 02:01:02",
+  "asof": "2027-01-03 02:00:31",
   "errors": [
     "yfinance 新闻失败：YFDataException"
   ],
   "items": [
+    {
+      "title": "Better Dividend Stock for Retirees: Home Depot vs. Eastman Chemical",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 02 Jan 2027 11:20:48 +0000",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-home-depot-vs-eastman-chemical?ref=yahoofinancedividend&amp;tlnk=yf-270102-8679frjc&amp;.tsrc=rss",
+      "src": "yahoo-rss"
+    },
+    {
+      "title": "3 Top Consumer Stocks to Buy in January and Hold for 10 Years",
+      "publisher": "Yahoo Finance",
+      "published": "Sat, 02 Jan 2027 06:35:02 +0000",
+      "url": "https://www.fool.com/investing/2027/01/02/3-top-consumer-stocks-to-buy-in-january-and-hold-for-10-years/?.tsrc=rss",
+      "src": "yahoo-rss"
+    },
     {
       "title": "Home Depot and Lowe’s Stocks Haven’t Had Back-to-Back Down Years Like This Since 2008",
       "publisher": "Yahoo Finance",
@@ -89,13 +103,6 @@
       "src": "yahoo-rss"
     },
     {
-      "title": "Home Depot's Repair &amp; Maintenance Sales Rise: Is It Sustainable?",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 29 Dec 2026 12:59:00 +0000",
-      "url": "https://finance.yahoo.com/real-estate/articles/home-depots-repair-maintenance-sales-125900286.html?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
       "title": "What Are the Dogs of the Dow for 2027?",
       "publisher": "Yahoo Finance",
       "published": "Thu, 31 Dec 2026 21:38:42 +0000",
@@ -135,13 +142,6 @@
       "publisher": "Yahoo Finance",
       "published": "Tue, 29 Dec 2026 17:36:11 +0000",
       "url": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in?.tsrc=rss",
-      "src": "yahoo-rss"
-    },
-    {
-      "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
-      "publisher": "Yahoo Finance",
-      "published": "Tue, 29 Dec 2026 13:10:16 +0000",
-      "url": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29?.tsrc=rss",
       "src": "yahoo-rss"
     }
   ],
